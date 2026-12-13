@@ -46,6 +46,272 @@
             to { opacity: 1; transform: translateY(0); }
         }
     </style>
+    <script id="gk-theme-init">
+        (() => {
+            try {
+                if (localStorage.getItem('gk_theme_mode') === 'dark') {
+                    document.documentElement.classList.add('gk-dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <style id="gk-theme-styles">
+        body,
+        nav#gk-nav-bar,
+        nav#gk-nav-bar > div,
+        #gk-nav-drawer,
+        header,
+        .sticky,
+        .question-card,
+        #empty-filter-msg,
+        #result-section,
+        footer,
+        .option-btn {
+            transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        html.gk-dark body {
+            background: radial-gradient(circle at top center, #1e2431 0%, #171c26 48%, #131720 100%) fixed !important;
+            color: #E5E9F0 !important;
+        }
+
+        html.gk-dark ::-webkit-scrollbar-track {
+            background: #171c26;
+        }
+        html.gk-dark ::-webkit-scrollbar-thumb {
+            background: #3b465c;
+        }
+        html.gk-dark ::-webkit-scrollbar-thumb:hover {
+            background: #52607d;
+        }
+
+        html.gk-dark nav#gk-nav-bar {
+            background-color: rgba(23, 28, 38, 0.92) !important;
+            border-color: #2d3648 !important;
+        }
+
+        html.gk-dark nav#gk-nav-bar > div,
+        html.gk-dark header,
+        html.gk-dark .question-card,
+        html.gk-dark #empty-filter-msg,
+        html.gk-dark #result-section,
+        html.gk-dark footer {
+            background-color: #1F2532 !important;
+            border-color: #323B4E !important;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28) !important;
+        }
+
+        html.gk-dark .sticky {
+            background-color: rgba(29, 35, 48, 0.94) !important;
+            border-color: #323B4E !important;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28) !important;
+        }
+
+        html.gk-dark #gk-nav-drawer {
+            background-color: #252C3B !important;
+            border-color: #384359 !important;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45) !important;
+        }
+
+        html.gk-dark .text-slate-900,
+        html.gk-dark .text-slate-800 {
+            color: #E5E9F0 !important;
+        }
+
+        html.gk-dark .text-slate-700,
+        html.gk-dark .text-slate-600 {
+            color: #C2CAD8 !important;
+        }
+
+        html.gk-dark .text-slate-500,
+        html.gk-dark .text-slate-400 {
+            color: #8F9BB0 !important;
+        }
+
+        html.gk-dark .border-slate-100,
+        html.gk-dark .border-slate-200,
+        html.gk-dark .border-slate-200\/90,
+        html.gk-dark .border-slate-200\/80,
+        html.gk-dark .border-slate-200\/70,
+        html.gk-dark .border-slate-200\/60 {
+            border-color: #323B4E !important;
+        }
+
+        html.gk-dark .bg-slate-50,
+        html.gk-dark .bg-slate-50\/60,
+        html.gk-dark .bg-slate-100 {
+            background-color: #252C3B !important;
+            border-color: #353F54 !important;
+        }
+
+        html.gk-dark .bg-slate-100:hover,
+        html.gk-dark .hover\:bg-slate-200:hover,
+        html.gk-dark .hover\:bg-slate-200\/80:hover {
+            background-color: #2F384B !important;
+        }
+
+        html.gk-dark .bg-indigo-50 {
+            background-color: rgba(99, 102, 241, 0.16) !important;
+            border-color: rgba(129, 140, 248, 0.32) !important;
+        }
+
+        html.gk-dark .text-indigo-700 {
+            color: #A5B4FC !important;
+        }
+
+        html.gk-dark .bg-blue-50 {
+            background-color: rgba(59, 130, 246, 0.15) !important;
+            color: #93C5FD !important;
+        }
+
+        html.gk-dark .bg-amber-100 {
+            background-color: rgba(245, 158, 11, 0.18) !important;
+            color: #FCD34D !important;
+        }
+
+        html.gk-dark .bg-amber-50 {
+            background-color: rgba(245, 158, 11, 0.14) !important;
+            border-color: rgba(245, 158, 11, 0.32) !important;
+            color: #FDE68A !important;
+        }
+
+        html.gk-dark .text-amber-700,
+        html.gk-dark .text-amber-900 {
+            color: #FCD34D !important;
+        }
+
+        html.gk-dark .bg-emerald-50 {
+            background-color: rgba(16, 185, 129, 0.14) !important;
+            border-color: rgba(52, 211, 153, 0.32) !important;
+        }
+
+        html.gk-dark .text-emerald-700,
+        html.gk-dark .text-emerald-900 {
+            color: #6EE7B7 !important;
+        }
+
+        html.gk-dark .bg-rose-50 {
+            background-color: rgba(244, 63, 94, 0.14) !important;
+            border-color: rgba(251, 113, 133, 0.32) !important;
+        }
+
+        html.gk-dark .text-rose-700 {
+            color: #FDA4AF !important;
+        }
+
+        /* Nav strip & drawer active vs inactive in dark mode */
+        html.gk-dark #gk-nav-strip a[data-active="true"],
+        html.gk-dark #gk-nav-drawer a[aria-current="page"] {
+            background-color: #4F46E5 !important;
+            color: #FFFFFF !important;
+            border-color: #6366F1 !important;
+        }
+
+        html.gk-dark #gk-nav-strip a:not([data-active="true"]) {
+            background-color: #252C3B !important;
+            color: #C2CAD8 !important;
+            border-color: #353F54 !important;
+        }
+
+        html.gk-dark #gk-nav-strip a:not([data-active="true"]):hover {
+            background-color: #2F384B !important;
+            color: #FFFFFF !important;
+            border-color: #6366F1 !important;
+        }
+
+        /* Filter active button */
+        html.gk-dark .filter-btn.bg-slate-800 {
+            background-color: #4F46E5 !important;
+            color: #FFFFFF !important;
+        }
+
+        html.gk-dark .filter-btn.bg-slate-100 {
+            background-color: #252C3B !important;
+            color: #C2CAD8 !important;
+            border: 1px solid #353F54 !important;
+        }
+
+        /* Quiz option buttons */
+        html.gk-dark .option-btn {
+            background-color: #252C3B !important;
+            border-color: #353F54 !important;
+        }
+
+        html.gk-dark .option-btn:not(:disabled):hover {
+            background-color: #2D3648 !important;
+            border-color: #6366F1 !important;
+        }
+
+        html.gk-dark .option-btn .opt-badge {
+            background-color: #1B212C !important;
+            border-color: #3B465C !important;
+            color: #CBD5E1 !important;
+        }
+
+        html.gk-dark .option-btn .opt-text {
+            color: #E5E9F0 !important;
+        }
+
+        /* Answered card borders & option feedback */
+        html.gk-dark .question-card.border-emerald-300 {
+            border-color: rgba(52, 211, 153, 0.45) !important;
+        }
+
+        html.gk-dark .question-card.border-rose-300 {
+            border-color: rgba(244, 63, 94, 0.45) !important;
+        }
+
+        html.gk-dark .option-btn.bg-emerald-50 {
+            background-color: rgba(16, 185, 129, 0.16) !important;
+            border-color: rgba(52, 211, 153, 0.55) !important;
+        }
+
+        html.gk-dark .option-btn.bg-emerald-50 .opt-badge {
+            background-color: #059669 !important;
+            border-color: #10B981 !important;
+            color: #ECFDF5 !important;
+        }
+
+        html.gk-dark .option-btn.bg-emerald-50 .opt-text {
+            color: #D1FAE5 !important;
+        }
+
+        html.gk-dark .option-btn.bg-rose-50 {
+            background-color: rgba(244, 63, 94, 0.16) !important;
+            border-color: rgba(251, 113, 133, 0.55) !important;
+        }
+
+        html.gk-dark .option-btn.bg-rose-50 .opt-badge {
+            background-color: #E11D48 !important;
+            border-color: #F43F5E !important;
+            color: #FFF1F2 !important;
+        }
+
+        html.gk-dark .option-btn.bg-rose-50 .opt-text {
+            color: #FFE4E6 !important;
+        }
+
+        html.gk-dark .option-btn.opacity-60 {
+            background-color: rgba(31, 37, 50, 0.55) !important;
+            border-color: #2B3344 !important;
+            opacity: 0.55 !important;
+        }
+
+        /* Explanation box */
+        html.gk-dark [id^="exp-box-"].bg-emerald-50\/80 {
+            background-color: rgba(16, 185, 129, 0.12) !important;
+            border-color: rgba(52, 211, 153, 0.32) !important;
+        }
+
+        html.gk-dark [id^="exp-box-"].bg-rose-50\/80 {
+            background-color: rgba(244, 63, 94, 0.12) !important;
+            border-color: rgba(251, 113, 133, 0.32) !important;
+        }
+
+        html.gk-dark [id^="exp-box-"] p {
+            color: #CBD5E1 !important;
+        }
+    </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
@@ -59,6 +325,9 @@
                     <span class="inline-flex items-center px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/80 text-indigo-700 text-xs font-bold">ટેસ્ટ ૪ / ૨૭</span>
                 </div>
                 <div class="flex items-center gap-2 flex-wrap">
+                    <button type="button" id="gk-theme-toggle" title="લાઈટ અથવા ડાર્ક મોડ બદલો" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition cursor-pointer whitespace-nowrap">
+                        <span id="gk-theme-label">🌙 ડાર્ક મોડ</span>
+                    </button>
                     <a href="Test 3.html" title="પાછલા ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>← પાછલો ટેસ્ટ</span></a>
                     <button type="button" id="gk-nav-drawer-btn" aria-expanded="false" aria-controls="gk-nav-drawer" title="બધા ૨૭ ટેસ્ટની યાદી ખોલો અથવા બંધ કરો" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer whitespace-nowrap">
                         <span>બધા ટેસ્ટ (૨૭)</span>
@@ -1065,6 +1334,7 @@
     <script id="gk-nav-script">
         (() => {
             const CURRENT_TEST = 4;
+            const THEME_KEY = 'gk_theme_mode';
             const GU_DIGITS = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
             const toGu = (n) => String(n).replace(/\d/g, d => GU_DIGITS[d]);
 
@@ -1074,6 +1344,37 @@
             const drawerBtn = document.getElementById('gk-nav-drawer-btn');
             const drawerClose = document.getElementById('gk-nav-drawer-close');
             const drawerArrow = document.getElementById('gk-nav-drawer-arrow');
+            const themeBtn = document.getElementById('gk-theme-toggle');
+            const themeLabel = document.getElementById('gk-theme-label');
+
+            function applyTheme(mode) {
+                const isDark = mode === 'dark';
+                document.documentElement.classList.toggle('gk-dark', isDark);
+                if (themeLabel) {
+                    themeLabel.textContent = isDark ? '☀️ લાઈટ મોડ' : '🌙 ડાર્ક મોડ';
+                }
+                if (themeBtn) {
+                    themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+                }
+            }
+
+            function initTheme() {
+                let saved = 'light';
+                try {
+                    saved = localStorage.getItem(THEME_KEY) === 'dark' ? 'dark' : 'light';
+                } catch (e) {}
+                applyTheme(saved);
+            }
+
+            if (themeBtn) {
+                themeBtn.addEventListener('click', () => {
+                    const nextMode = document.documentElement.classList.contains('gk-dark') ? 'light' : 'dark';
+                    try {
+                        localStorage.setItem(THEME_KEY, nextMode);
+                    } catch (e) {}
+                    applyTheme(nextMode);
+                });
+            }
 
             function centerActivePill() {
                 if (!strip) return;
@@ -1172,6 +1473,8 @@
                     setDrawerOpen(false);
                 }
             });
+
+            initTheme();
 
             if (document.readyState === 'loading') {
                 document.addEventListener('DOMContentLoaded', () => {
