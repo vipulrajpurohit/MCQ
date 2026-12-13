@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gujarat GK - MCQ Test 9 (પ્રકરણ ૩: પ્રશ્ન 245 થી 344)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Gujarati & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Smooth custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .option-btn {
+            transition: all 0.15s ease-in-out;
+        }
+        .option-btn:not(:disabled):hover {
+            transform: translateY(-1px);
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Common Gujarati Navigation Bar -->
+    <nav id="gk-nav-bar" aria-label="ટેસ્ટ નેવિગેશન" class="relative z-40 bg-slate-50/90 border-b border-slate-200/80 py-3 sm:py-4 px-3 sm:px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200/90 shadow-sm p-3.5 sm:p-4">
+            <!-- Top Row: Title, Active Badge & Quick Navigation Controls -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div class="flex items-center gap-2.5 flex-wrap">
+                    <span class="text-sm sm:text-base font-bold text-slate-900 tracking-tight">📚 ગુજરાત સામાન્ય જ્ઞાન</span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/80 text-indigo-700 text-xs font-bold">ટેસ્ટ ૯ / ૨૭</span>
+                </div>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <a href="Test 8.html" title="પાછલા ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>← પાછલો ટેસ્ટ</span></a>
+                    <button type="button" id="gk-nav-drawer-btn" aria-expanded="false" aria-controls="gk-nav-drawer" title="બધા ૨૭ ટેસ્ટની યાદી ખોલો અથવા બંધ કરો" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer whitespace-nowrap">
+                        <span>બધા ટેસ્ટ (૨૭)</span>
+                        <span id="gk-nav-drawer-arrow" aria-hidden="true">▾</span>
+                    </button>
+                    <a href="test 10.html" title="આગળના ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>આગળનો ટેસ્ટ →</span></a>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrollable Pill Strip -->
+            <div class="relative mt-3 pt-3 border-t border-slate-100">
+                <div id="gk-nav-strip" class="flex items-center gap-2 overflow-x-auto pb-1.5 px-1 scroll-smooth">
+                    <a href="Test 1.html" data-test-num="1" title="ટેસ્ટ ૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧</span><span data-pill-dot="1" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 2.html" data-test-num="2" title="ટેસ્ટ ૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨</span><span data-pill-dot="2" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 3.html" data-test-num="3" title="ટેસ્ટ ૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૩</span><span data-pill-dot="3" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 4.html" data-test-num="4" title="ટેસ્ટ ૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૪</span><span data-pill-dot="4" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 5.html" data-test-num="5" title="ટેસ્ટ ૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૫</span><span data-pill-dot="5" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 6.html" data-test-num="6" title="ટેસ્ટ ૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૬</span><span data-pill-dot="6" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 7.html" data-test-num="7" title="ટેસ્ટ ૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૭</span><span data-pill-dot="7" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 8.html" data-test-num="8" title="ટેસ્ટ ૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૮</span><span data-pill-dot="8" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 9.html" data-active="true" data-test-num="9" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૯)" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm whitespace-nowrap shrink-0"><span>ટેસ્ટ ૯</span><span data-pill-dot="9" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-300"></span></a>
+                    <a href="test 10.html" data-test-num="10" title="ટેસ્ટ ૧૦ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૦</span><span data-pill-dot="10" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 11.html" data-test-num="11" title="ટેસ્ટ ૧૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૧</span><span data-pill-dot="11" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 12.html" data-test-num="12" title="ટેસ્ટ ૧૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૨</span><span data-pill-dot="12" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 13.html" data-test-num="13" title="ટેસ્ટ ૧૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૩</span><span data-pill-dot="13" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 14.html" data-test-num="14" title="ટેસ્ટ ૧૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૪</span><span data-pill-dot="14" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 15.html" data-test-num="15" title="ટેસ્ટ ૧૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૫</span><span data-pill-dot="15" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 16.html" data-test-num="16" title="ટેસ્ટ ૧૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૬</span><span data-pill-dot="16" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 17.html" data-test-num="17" title="ટેસ્ટ ૧૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૭</span><span data-pill-dot="17" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 18.html" data-test-num="18" title="ટેસ્ટ ૧૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૮</span><span data-pill-dot="18" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 19.html" data-test-num="19" title="ટેસ્ટ ૧૯ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૯</span><span data-pill-dot="19" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 20.html" data-test-num="20" title="ટેસ્ટ ૨૦ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૦</span><span data-pill-dot="20" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 21.html" data-test-num="21" title="ટેસ્ટ ૨૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૧</span><span data-pill-dot="21" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 22.html" data-test-num="22" title="ટેસ્ટ ૨૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૨</span><span data-pill-dot="22" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 23.html" data-test-num="23" title="ટેસ્ટ ૨૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૩</span><span data-pill-dot="23" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 24.html" data-test-num="24" title="ટેસ્ટ ૨૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૪</span><span data-pill-dot="24" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 25.html" data-test-num="25" title="ટેસ્ટ ૨૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૫</span><span data-pill-dot="25" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 26.html" data-test-num="26" title="ટેસ્ટ ૨૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૬</span><span data-pill-dot="26" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 27.html" data-test-num="27" title="ટેસ્ટ ૨૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૭</span><span data-pill-dot="27" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spacious 27-Test Grid Drawer -->
+        <div id="gk-nav-drawer" class="hidden absolute left-3 right-3 sm:left-6 sm:right-6 top-[calc(100%-0.5rem)] z-50 max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b border-slate-100">
+                <div class="flex flex-wrap items-center gap-3">
+                    <span class="text-sm font-bold text-slate-900">કુલ ૨૭ ટેસ્ટમાંથી પસંદ કરો</span>
+                    <div class="flex items-center gap-3 text-[11px] font-medium text-slate-500">
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-indigo-600"></span>સક્રિય</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ચાલુ</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>પૂર્ણ</span>
+                    </div>
+                </div>
+                <button type="button" id="gk-nav-drawer-close" title="યાદી બંધ કરો" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition cursor-pointer">
+                    બંધ કરો ✕
+                </button>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2.5 max-h-[60vh] overflow-y-auto pr-1">
+                <a href="Test 1.html" data-drawer-test="1" title="ટેસ્ટ ૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧</span><span data-drawer-status="1" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 2.html" data-drawer-test="2" title="ટેસ્ટ ૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨</span><span data-drawer-status="2" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 3.html" data-drawer-test="3" title="ટેસ્ટ ૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૩</span><span data-drawer-status="3" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 4.html" data-drawer-test="4" title="ટેસ્ટ ૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૪</span><span data-drawer-status="4" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 5.html" data-drawer-test="5" title="ટેસ્ટ ૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૫</span><span data-drawer-status="5" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 6.html" data-drawer-test="6" title="ટેસ્ટ ૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૬</span><span data-drawer-status="6" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 7.html" data-drawer-test="7" title="ટેસ્ટ ૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૭</span><span data-drawer-status="7" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 8.html" data-drawer-test="8" title="ટેસ્ટ ૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૮</span><span data-drawer-status="8" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 9.html" data-drawer-test="9" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૯)" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm transition"><span>ટેસ્ટ ૯</span><span data-drawer-status="9" class="text-[11px] font-medium text-indigo-100">સક્રિય</span></a>
+                    <a href="test 10.html" data-drawer-test="10" title="ટેસ્ટ ૧૦ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૦</span><span data-drawer-status="10" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 11.html" data-drawer-test="11" title="ટેસ્ટ ૧૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૧</span><span data-drawer-status="11" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 12.html" data-drawer-test="12" title="ટેસ્ટ ૧૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૨</span><span data-drawer-status="12" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 13.html" data-drawer-test="13" title="ટેસ્ટ ૧૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૩</span><span data-drawer-status="13" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 14.html" data-drawer-test="14" title="ટેસ્ટ ૧૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૪</span><span data-drawer-status="14" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 15.html" data-drawer-test="15" title="ટેસ્ટ ૧૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૫</span><span data-drawer-status="15" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 16.html" data-drawer-test="16" title="ટેસ્ટ ૧૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૬</span><span data-drawer-status="16" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 17.html" data-drawer-test="17" title="ટેસ્ટ ૧૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૭</span><span data-drawer-status="17" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 18.html" data-drawer-test="18" title="ટેસ્ટ ૧૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૮</span><span data-drawer-status="18" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 19.html" data-drawer-test="19" title="ટેસ્ટ ૧૯ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૯</span><span data-drawer-status="19" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 20.html" data-drawer-test="20" title="ટેસ્ટ ૨૦ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૦</span><span data-drawer-status="20" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 21.html" data-drawer-test="21" title="ટેસ્ટ ૨૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૧</span><span data-drawer-status="21" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 22.html" data-drawer-test="22" title="ટેસ્ટ ૨૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૨</span><span data-drawer-status="22" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 23.html" data-drawer-test="23" title="ટેસ્ટ ૨૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૩</span><span data-drawer-status="23" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 24.html" data-drawer-test="24" title="ટેસ્ટ ૨૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૪</span><span data-drawer-status="24" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 25.html" data-drawer-test="25" title="ટેસ્ટ ૨૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૫</span><span data-drawer-status="25" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 26.html" data-drawer-test="26" title="ટેસ્ટ ૨૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૬</span><span data-drawer-status="26" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 27.html" data-drawer-test="27" title="ટેસ્ટ ૨૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૭</span><span data-drawer-status="27" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Header Banner -->
+    <header class="bg-white border-b border-slate-200 pt-5 pb-4 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+                <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold mb-1.5">
+                    <span>📚 ગુજરાત સામાન્ય જ્ઞાન (ટેસ્ટ ૯)</span>
+                </div>
+                <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                    ૩. ગુજરાતમાં પંચાયતી રાજની ભૂમિકા (પ્રશ્ન 245 થી 344)
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+                    દરેક રિફ્રેશ પર પ્રશ્નો અને વિકલ્પોનો ક્રમ બદલાશે • વિકલ્પ પર ક્લિક કરતા જ સાચો જવાબ અને સમજૂતી મળશે
+                </p>
+            </div>
+            <div class="flex items-center gap-2 self-start sm:self-center">
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Score & Filter Bar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm px-4 py-2.5">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+            <!-- Live Score Counters -->
+            <div class="flex items-center justify-between md:justify-start gap-2 sm:gap-4 text-xs sm:text-sm">
+                <div class="flex items-center gap-1.5 bg-slate-100 px-2.5 py-1.5 rounded-lg font-medium text-slate-700">
+                    <span>કુલ:</span>
+                    <span id="stat-total" class="font-bold text-slate-900">100</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-blue-50 px-2.5 py-1.5 rounded-lg font-medium text-blue-700">
+                    <span>આપેલ:</span>
+                    <span id="stat-attempted" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-emerald-50 px-2.5 py-1.5 rounded-lg font-medium text-emerald-700">
+                    <span>સાચા:</span>
+                    <span id="stat-right" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-rose-50 px-2.5 py-1.5 rounded-lg font-medium text-rose-700">
+                    <span>ખોટા:</span>
+                    <span id="stat-wrong" class="font-bold">0</span>
+                </div>
+            </div>
+
+            <!-- Filter Buttons & Result Scroll -->
+            <div class="flex items-center justify-between md:justify-end gap-1.5 overflow-x-auto pb-0.5 md:pb-0">
+                <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap">
+                    બધા (100)
+                </button>
+                <button onclick="setFilter('unattempted')" id="filter-unattempted" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    બાકી (100)
+                </button>
+                <button onclick="setFilter('right')" id="filter-right" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    સાચા (0)
+                </button>
+                <button onclick="setFilter('wrong')" id="filter-wrong" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    ખોટા (0)
+                </button>
+                <button onclick="scrollToResult()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-100 text-amber-800 hover:bg-amber-200 transition cursor-pointer whitespace-nowrap">
+                    પરિણામ જુઓ ↓
+                </button>
+            </div>
+        </div>
+        <!-- Thin Progress Bar -->
+        <div class="max-w-4xl mx-auto mt-2 bg-slate-100 h-1.5 rounded-full overflow-hidden">
+            <div id="progress-bar" class="bg-indigo-600 h-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+    </div>
+
+    <!-- Main Quiz Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6">
+        <div id="quiz-container" class="space-y-5">
+            <!-- Questions will be dynamically injected here -->
+        </div>
+
+        <!-- Empty Filter Message -->
+        <div id="empty-filter-msg" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <p class="text-slate-500 text-base font-medium">આ વિભાગમાં હાલ કોઈ પ્રશ્ન નથી.</p>
+            <button onclick="setFilter('all')" class="mt-3 px-4 py-2 rounded-xl bg-indigo-50 text-indigo-700 text-sm font-semibold hover:bg-indigo-100 transition cursor-pointer">
+                બધા પ્રશ્નો જુઓ
+            </button>
+        </div>
+
+        <!-- Final Result Summary Card -->
+        <section id="result-section" class="mt-10 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">📊 ટેસ્ટ પરિણામ સારાંશ</h2>
+                    <p class="text-sm text-slate-500 mt-1">ટેસ્ટ ૯ • ગુજરાતમાં પંચાયતી રાજની ભૂમિકા (પ્રશ્ન 245 થી 344)</p>
+                </div>
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-6">
+                <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-slate-500">કુલ પ્રશ્નો</div>
+                    <div class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">100</div>
+                </div>
+                <div class="bg-emerald-50 border border-emerald-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-emerald-700">સાચા જવાબ</div>
+                    <div id="res-right" class="text-2xl sm:text-3xl font-bold text-emerald-700 mt-1">0</div>
+                </div>
+                <div class="bg-rose-50 border border-rose-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-rose-700">ખોટા જવાબ</div>
+                    <div id="res-wrong" class="text-2xl sm:text-3xl font-bold text-rose-700 mt-1">0</div>
+                </div>
+                <div class="bg-indigo-50 border border-indigo-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-indigo-700">ટકાવારી (%)</div>
+                    <div id="res-percent" class="text-2xl sm:text-3xl font-bold text-indigo-700 mt-1">0%</div>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100 text-sm text-slate-600">
+                <div>બાકી રહેલા પ્રશ્નો: <span id="res-unattempted" class="font-bold text-slate-900">100</span></div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="reviewFiltered('right')" class="px-3.5 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-semibold text-xs transition cursor-pointer">
+                        સાચા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('wrong')" class="px-3.5 py-1.5 rounded-lg bg-rose-50 text-rose-700 hover:bg-rose-100 font-semibold text-xs transition cursor-pointer">
+                        ખોટા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('all')" class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold text-xs transition cursor-pointer">
+                        બધા પ્રશ્નો પર જાઓ ↑
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500 mt-8">
+        ગુજરાત સામાન્ય જ્ઞાન પ્રશ્નોત્તરી શ્રેણી • ટેસ્ટ ૯ (પ્રકરણ ૩: પ્રશ્ન 245 થી 344)
+    </footer>
+
+    <!-- Quiz Data & Logic -->
+    <script>
+        // Complete verbatim dataset: Chapter 3 (Q. 245 to 344)
+        const RAW_QUESTIONS = [
+            {
+                id: 245,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 245",
+                q: "મહાનગરપાલિકાને નીચેનામાંથી કયા નામે ઓળખવામાં આવે છે ?",
+                options: ["મ્યુનિસિપલ કંપની", "મ્યુનિસિપલ બોર્ડ", "મ્યુનિસિપલ કોર્પોરેશન", "મ્યુનિસિપલ ખંડ"],
+                answer: "મ્યુનિસિપલ કોર્પોરેશન",
+                explanation: "મોટા શહેરોમાં સ્થાનિક સ્વરાજ્યની સર્વોચ્ચ સંસ્થા એટલે કે મહાનગરપાલિકાને અંગ્રેજીમાં 'મ્યુનિસિપલ કોર્પોરેશન' (Municipal Corporation) તરીકે ઓળખવામાં આવે છે."
+            },
+            {
+                id: 246,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 246",
+                q: "પંચાયત અને ગ્રામ ગૃહનિર્માણ વિભાગ સાથે નીચેનામાંથી કોણ સંબંધિત છે?",
+                options: ["જિલ્લા વિકાસ અધિકારી", "નાયબ જિલ્લા વિકાસ અધિકારી", "તાલુકા વિકાસ અધિકારી", "ઉપરોક્ત ત્રણેય"],
+                answer: "ઉપરોક્ત ત્રણેય",
+                explanation: "પંચાયત અને ગ્રામ ગૃહનિર્માણ વિભાગ હેઠળ જિલ્લા કક્ષાએ જિલ્લા વિકાસ અધિકારી (DDO) અને નાયબ જિલ્લા વિકાસ અધિકારી (Dy. DDO) તથા તાલુકા કક્ષાએ તાલુકા વિકાસ અધિકારી (TDO) એમ ત્રણેય અધિકારીઓ સંબંધિત છે."
+            },
+            {
+                id: 247,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 247",
+                q: "જિલ્લા પંચાયત સેવા પસંદગી સમિતિમાં નીચેનામાંથી કોનો સમાવેશ થશે ?",
+                options: ["સરપંચ", "જિલ્લાના જિલ્લા પંચાયતના પ્રમુખ", "મામલતદાર", "તાલુકા વિકાસ અધિકારી"],
+                answer: "જિલ્લાના જિલ્લા પંચાયતના પ્રમુખ",
+                explanation: "જિલ્લા પંચાયત સેવા પસંદગી સમિતિમાં સંબંધિત જિલ્લાના જિલ્લા પંચાયતના પ્રમુખનો સભ્ય તરીકે સમાવેશ કરવામાં આવે છે."
+            },
+            {
+                id: 248,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 248",
+                q: "કઈ કલમ હેઠળ જમીન મહેસૂલ અને બીજી લેણી રકમોની ઉઘરાણીને લગતાં કાર્યો અને ફરજો પંચાયતને સોંપવામાં આવ્યાં હોય છે?",
+                options: ["કલમ 168 (ઉપ-કર સહિત)", "કલમ 170 (વસૂલાત માટે)", "કલમ 180 (દેવા માફ કરવા માટે)", "કલમ 190 (ઉઘરાણી માટે"],
+                answer: "કલમ 168 (ઉપ-કર સહિત)",
+                explanation: "ગુજરાત પંચાયત અધિનિયમની કલમ 168 મુજબ રાજ્ય સરકાર જાહેરનામા દ્વારા જમીન મહેસૂલ (ઉપકર સહિત) અને અન્ય લેણી રકમોની ઉઘરાણીની ફરજો ગ્રામ પંચાયતને સોંપે છે."
+            },
+            {
+                id: 249,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 249",
+                q: "કલમ-59 પ્રમાણે મહેસૂલની પહોંચ ન આપે તો દંડ કરવાની સત્તા કોને છે ?",
+                options: ["મામલતદારને", "સચિવને", "કલેક્ટરને", "નાયબ કલેક્ટરને"],
+                answer: "કલેક્ટરને",
+                explanation: "જમીન મહેસૂલ અધિનિયમની કલમ-59 મુજબ મહેસૂલ વસૂલ કર્યા બાદ નાગરિકને પહોંચ ન આપનાર જવાબદાર વ્યક્તિ સામે દંડ કરવાની સત્તા 'કલેક્ટરને' આપવામાં આવી છે."
+            },
+            {
+                id: 250,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 250",
+                q: "પંચાયતની કઈ કલમ પ્રમાણે ચાલુ સાલનું જમીન મહેસૂલ ન ભરાય ત્યાં સુધી જમીનમાંથી પાક લેવા દેવો નહિ?",
+                options: ["કલમ 142 પ્રમાણે", "કલમ 420 પ્રમાણે", "કલમ 140 પ્રમાણે", "કલમ 302 પ્રમાણે"],
+                answer: "કલમ 140 પ્રમાણે",
+                explanation: "મહેસૂલી કાયદાની કલમ 140 મુજબ ચાલુ વર્ષનું બાકી જમીન મહેસૂલ ભરપાઈ ન થાય ત્યાં સુધી જમીન પરના ઊભા પાકની કાપણી કે ઉપાડ પર નિયંત્રણ મૂકી શકાય છે."
+            },
+            {
+                id: 251,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 251",
+                q: "ગ્રામ પંચાયતમાં આવતી બધી ટપાલ આવકોની નોંધણી શેમાં કરવામાં આવે છે ?",
+                options: ["આવકનોંધ રજિસ્ટર", "કાચીનોંધમાં", "શાળામાં", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "આવકનોંધ રજિસ્ટર",
+                explanation: "કચેરી કાર્યપદ્ધતિ મુજબ ગ્રામ પંચાયત કચેરીમાં આવતી તમામ ટપાલો અને અરજીઓની તારીખવાર નોંધણી 'આવકનોંધ રજિસ્ટર' (Inward Register)માં કરવામાં આવે છે."
+            },
+            {
+                id: 252,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 252",
+                q: "ગ્રામ પંચાયતના આખરે એક જ પ્રકારના પ્રકરણ બાબત સાચું શું છે ?",
+                options: ["એક સાથે રાખવા", "અલગ-અલગ રાખવા", "ખાનાં રાખવા", "ફાઈલ કરવી નહીં."],
+                answer: "એક સાથે રાખવા",
+                explanation: "દફતર વ્યવસ્થાપનના નિયમ મુજબ એક જ વિષય કે એક જ પ્રકારના પ્રકરણોને 'એક સાથે રાખવા' જોઈએ, જેથી જરૂર પડ્યે ઝડપથી સંદર્ભ મળી શકે."
+            },
+            {
+                id: 253,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 253",
+                q: "પંચાયતના કામોનું આયોજન કયા વિચારવામાં આવે છે?",
+                options: ["શાળામાં", "ગ્રામ પંચાયતમાં", "કલેકટર કચેરીમાં", "મામલતદાર કચેરીમાં"],
+                answer: "ગ્રામ પંચાયતમાં",
+                explanation: "ગામના સ્થાનિક વિકાસ કાર્યોનું આયોજન સ્થાનિક જરૂરિયાતોને ધ્યાનમાં રાખીને 'ગ્રામ પંચાયતમાં' (અને ગ્રામસભામાં) વિચારવામાં આવે છે."
+            },
+            {
+                id: 254,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 254",
+                q: "પંચાયતના કર્મચારીના કામની તપાસણી ક્યારે કરવામાં આવે છે ?",
+                options: ["દર માસે", "દર વર્ષે", "દર ત્રણ વર્ષે", "દર દસ વર્ષે"],
+                answer: "દર વર્ષે",
+                explanation: "વહીવટી કાર્યક્ષમતા જળવાઈ રહે તે માટે પંચાયતના કર્મચારીઓની કામગીરીની વાર્ષિક તપાસણી (ઇન્સ્પેક્શન) 'દર વર્ષે' કરવામાં આવે છે."
+            },
+            {
+                id: 255,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 255",
+                q: "પંચાયતની ઉપલી કચેરીના પડતર પ્રકરણોનો નિકાલ થયો છે કે નહીં તેની ચકાસણી ક્યારે કરવામાં આવે છે?",
+                options: ["દર મહિનાની 10મી તારીખ", "દર મહિનાની 20મી તારીખ", "દર મહિનાની 30મી તારીખ", "દર મહિનાની 1લી તથા 16મી તારીખ"],
+                answer: "દર મહિનાની 1લી તથા 16મી તારીખ",
+                explanation: "પડતર (પેન્ડિંગ) કાગળો અને પ્રકરણોના ઝડપી નિકાલ માટે દર પખવાડિયે એટલે કે 'દર મહિનાની 1લી તથા 16મી તારીખ'ના રોજ ચકાસણી કરવામાં આવે છે."
+            },
+            {
+                id: 256,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 256",
+                q: "પંચાયત રેકર્ડ, પુસ્તક, દસ્તાવેજ, આલેખ, આકૃતિ, રેખાકૃતિ વગેરેનો નાશ કરતાં પહેલા શું કરવું જરૂરી છે?",
+                options: ["મામલતદારની મંજૂરી", "રાજ્ય દફતર ભંડાર નિયામકશ્રીની મંજૂરી લેવી. (ગાંધીનગર)", "કલેક્ટરની મંજૂરી", "મુખ્યમંત્રીની મંજૂરી"],
+                answer: "રાજ્ય દફતર ભંડાર નિયામકશ્રીની મંજૂરી લેવી. (ગાંધીનગર)",
+                explanation: "ઐતિહાસિક અને કાયદાકીય મહત્વના દસ્તાવેજો સચવાઈ રહે તે માટે કોઈપણ રેકર્ડનો નાશ કરતા પહેલા 'રાજ્ય દફતર ભંડાર નિયામકશ્રીની મંજૂરી લેવી. (ગાંધીનગર)' ફરજિયાત છે."
+            },
+            {
+                id: 257,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 257",
+                q: "પંચાયતમાં બંધ થયેલા પ્રકરણ અને નમૂનાઓને યોગ્ય પ્રકારના મથળા ઉપરાંત શું આપવામાં આવે છે ?",
+                options: ["બિનક્રમાંક નંબરો", "ત્રિવર્ણવાળા ક્રમાંક નંબરો", "સિક્કાઓ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ત્રિવર્ણવાળા ક્રમાંક નંબરો",
+                explanation: "દફતર વર્ગીકરણ પદ્ધતિ મુજબ બંધ થયેલા પ્રકરણોને વિષયના મથાળા ઉપરાંત ત્રણ અક્ષરના સંકેત એટલે કે 'ત્રિવર્ણવાળા ક્રમાંક નંબરો' આપવામાં આવે છે."
+            },
+            {
+                id: 258,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 258",
+                q: "મહેકમની બાબતો માટે ત્રિવર્ણ શું છે ?",
+                options: ["સિક્કો", "કાગળ", "પ્રકાર", "મકમ"],
+                answer: "મકમ",
+                explanation: "સરકારી અને પંચાયતી દફતર વર્ગીકરણમાં કર્મચારીઓના મહેકમ અંગેની બાબતો દર્શાવવા માટે 'મકમ' ત્રિવર્ણ સંકેત વપરાય છે."
+            },
+            {
+                id: 259,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 259",
+                q: "દફતરોની બાબતો માટે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["ગફતર", "ભફતર", "મફતર", "દફતર"],
+                answer: "દફતર",
+                explanation: "કચેરીના દફતરો (રેકોર્ડ્સ) અને ફાઈલોની જાળવણીને લગતી બાબતો માટે 'દફતર' ત્રિવર્ણ શબ્દ વપરાય છે."
+            },
+            {
+                id: 260,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 260",
+                q: "જમીન અંગેની બાબતો માટે શબ્દ કયો છે ?",
+                options: ["જમન", "મજમ", "તફબ", "નમજ"],
+                answer: "જમન",
+                explanation: "જમીન અને મહેસૂલને લગતા પ્રકરણોના વર્ગીકરણ માટે ત્રણ અક્ષરનો સંકેત 'જમન' નિર્ધારિત કરવામાં આવ્યો છે."
+            },
+            {
+                id: 261,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 261",
+                q: "સમિતિઓની કામગીરી બાબતે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["પસમ", "મસત", "ગસપ", "સમત"],
+                answer: "સમત",
+                explanation: "પંચાયતની વિવિધ સમિતિઓની રચના અને કામગીરીને લગતા દફતર માટે 'સમત' ત્રિવર્ણ શબ્દ વપરાય છે."
+            },
+            {
+                id: 262,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 262",
+                q: "ચૂંટણી અંગેની બાબતો માટે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["મગન", "ચપણ", "મફસ", "ચટણ"],
+                answer: "ચટણ",
+                explanation: "પંચાયતની સામાન્ય અને પેટા ચૂંટણીઓને લગતી ફાઈલો માટે 'ચટણ' ત્રિવર્ણ સંકેતનો ઉપયોગ થાય છે."
+            },
+            {
+                id: 263,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 263",
+                q: "અરજીઓ માટે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["અમલ", "અગપ", "અરજ", "અવસ"],
+                answer: "અરજ",
+                explanation: "નાગરિકો તરફથી મળતી વિવિધ અરજીઓ અને ફરિયાદોના નિકાલના પ્રકરણો માટે 'અરજ' ત્રિવર્ણ શબ્દ વપરાય છે."
+            },
+            {
+                id: 264,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 264",
+                q: "વાહનો અંગે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["ગમપ", "વલમ", "વમન", "વહન"],
+                answer: "વહન",
+                explanation: "પંચાયત કચેરીના સરકારી વાહનો, તેના નિભાવ અને લોગબુક અંગેના દફતર માટે 'વહન' ત્રિવર્ણ શબ્દ વપરાય છે."
+            },
+            {
+                id: 265,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 265",
+                q: "વહીવટી વ્યવસ્થા અંગે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["વહમ", "વહલ", "વહટ", "વપખ"],
+                answer: "વહટ",
+                explanation: "કચેરીની સામાન્ય વહીવટી વ્યવસ્થા અને સંચાલનને લગતી બાબતો માટે 'વહટ' ત્રિવર્ણ સંકેત નિર્ધારિત છે."
+            },
+            {
+                id: 266,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 266",
+                q: "કચેરીની કાર્યપદ્ધતિ અંગે ત્રિવર્ણ શબ્દ શું છે ?",
+                options: ["ગમસ", "રમપ", "લવટ", "કકપ"],
+                answer: "કકપ",
+                explanation: "'કચેરી કાર્યપદ્ધતિ' (ક-ક-પ)ને લગતા પરિપત્રો અને પ્રકરણો માટે 'કકપ' ત્રિવર્ણ શબ્દનો ઉપયોગ થાય છે."
+            },
+            {
+                id: 267,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 267",
+                q: "કાનૂની કાર્યવાહી અંગે ત્રિવર્ણ શબ્દ કયો છે ?",
+                options: ["નન", "મકમ", "કનમ", "ગનમ"],
+                answer: "કનમ",
+                explanation: "કાયદાકીય બાબતો, અદાલતી દાવા અને કાનૂની કાર્યવાહીના દફતર માટે 'કનમ' ત્રિવર્ણ શબ્દ વપરાય છે."
+            },
+            {
+                id: 268,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 268",
+                q: "મકમ-1081માં 81 શું દર્શાવે છે?",
+                options: ["વર્ષ 1981", "વર્ષ 1991", "વર્ષ 2005", "વર્ષ 1991"],
+                answer: "વર્ષ 1981",
+                explanation: "સરકારી ફાઈલ ક્રમાંક 'મકમ-1081' માં છેલ્લા બે અંક '81' તે પ્રકરણ શરૂ થયાનું વર્ષ એટલે કે 'વર્ષ 1981' દર્શાવે છે."
+            },
+            {
+                id: 269,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 269",
+                q: "મકમ-1081માં 10 શું દર્શાવે છે?",
+                options: ["મહિનો", "ક્રમાંક", "સાલ", "વર્ષ"],
+                answer: "ક્રમાંક",
+                explanation: "ફાઈલ નંબર 'મકમ-1081' માં '10' એ જે તે વિષય હેઠળ નોંધાયેલી ફાઈલનો અનુક્રમ નંબર એટલે કે 'ક્રમાંક' દર્શાવે છે."
+            },
+            {
+                id: 270,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 270",
+                q: "મકમ-1081માં “મકમ” શું સૂચવે છે ?",
+                options: ["પંચાયતની બાબતો", "મહેકમ અંગેની બાબતો", "સરકારની બાબતો", "મામલતદારની બાબતો"],
+                answer: "મહેકમ અંગેની બાબતો",
+                explanation: "ફાઈલ નંબરની શરૂઆતમાં આવેલો ત્રિવર્ણ 'મકમ' એ ફાઈલનો વિષય એટલે કે 'મહેકમ અંગેની બાબતો' સૂચવે છે."
+            },
+            {
+                id: 271,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 271",
+                q: "પંચાયતો માટે કયા વિભાગની વર્ગીકરણ યાદી અપનાવવામાં આવે છે ?",
+                options: ["ગૃહવિભાગ", "નાણાં વિભાગ", "આરોગ્ય વિભાગ", "મહેસૂલ વિભાગ"],
+                answer: "મહેસૂલ વિભાગ",
+                explanation: "દફતર વર્ગીકરણ અને જાળવણી માટે પંચાયતોમાં 'મહેસૂલ વિભાગ'ની પ્રમાણિત વર્ગીકરણ યાદી (અ, બ, ક, ડ / ક, ખ, ગ, ઘ) અપનાવવામાં આવે છે."
+            },
+            {
+                id: 272,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 272",
+                q: "જાળવણીની મુદત માટે વર્ગ (ક) શું સૂચવે છે?",
+                options: ["અનિશ્ચિત મુદત સુધી", "5 વર્ષની મુદત સુધી", "10 વર્ષની મુદત", "15 વર્ષની મુદત"],
+                answer: "અનિશ્ચિત મુદત સુધી",
+                explanation: "દફતર જાળવણીના નિયમો મુજબ વર્ગ (ક) અથવા A-ક્લાસ એટલે કાયમી મહત્વના રેકોર્ડ કે જેને 'અનિશ્ચિત મુદત સુધી' સાચવી રાખવાના હોય છે."
+            },
+            {
+                id: 273,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 273",
+                q: "પંચાયતમાં જાળવણીની મુદત માટે વર્ગ (ખ) શું સૂચવે છે?",
+                options: ["2 વર્ષ સુધી", "5 વર્ષ સુધી", "3 વર્ષ સુધી", "15 થી 30 વર્ષ સુધી"],
+                answer: "15 થી 30 વર્ષ સુધી",
+                explanation: "વર્ગ (ખ) ના દફતરો લાંબા ગાળાની ઉપયોગિતા ધરાવતા હોવાથી તેમને '15 થી 30 વર્ષ સુધી' જાળવી રાખવાની મુદત નિર્ધારિત છે."
+            },
+            {
+                id: 274,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 274",
+                q: "પંચાયતમાં જાળવણીની મુદત માટે વર્ગ (ખ-1) શું સૂચવે છે ?",
+                options: ["15 વર્ષની મુદત", "10 વર્ષની મુદત", "3 વર્ષની મુદત", "5 થી વધુ 15 વર્ષ સુધી"],
+                answer: "5 થી વધુ 15 વર્ષ સુધી",
+                explanation: "વર્ગ (ખ-1) હેઠળ આવતા દફતરોને પ્રકરણ બંધ થયા બાદ '5 થી વધુ 15 વર્ષ સુધી' જાળવી રાખવાના હોય છે."
+            },
+            {
+                id: 275,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 275",
+                q: "પંચાયતમાં જાળવણીની મુદત માટે વર્ગ (ગ) શું સૂચવે છે?",
+                options: ["15 વર્ષની મુદત", "10 વર્ષની મુદત", "3 વર્ષની મુદત", "5 વર્ષની મુદત સુધી"],
+                answer: "5 વર્ષની મુદત સુધી",
+                explanation: "વર્ગ (ગ) ના દફતરો મધ્યમ ગાળાના વહીવટી સંદર્ભ માટે '5 વર્ષની મુદત સુધી' સાચવવામાં આવે છે."
+            },
+            {
+                id: 276,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 276",
+                q: "પંચાયતમાં જાળવણીની મુદત માટે વર્ગ (ઘ) શું સૂચવે છે?",
+                options: ["સાત વર્ષ સુધી", "પાંચ વર્ષ સુધી", "1 વર્ષ સુધી", "છ વર્ષ સુધી"],
+                answer: "1 વર્ષ સુધી",
+                explanation: "વર્ગ (ઘ) અથવા D-ક્લાસ એટલે સામાન્ય ટપાલ કે ટૂંકા ગાળાના કાગળો, જેને માત્ર '1 વર્ષ સુધી' જાળવી રાખીને ત્યારબાદ નાશ કરી શકાય છે."
+            },
+            {
+                id: 277,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 277",
+                q: "પંચાયતીરાજમાં જાળવણીમાં મુદત ક્યાંથી ગણીને વર્ગીકરણ કરવામાં આવે છે ?",
+                options: ["પ્રકરણ બંધ થયા બાદ વર્ગીકરણ કરીને", "જૂના પ્રકરણથી", "આગળના પ્રકરણથી", "શરૂઆતના પ્રકરણથી"],
+                answer: "પ્રકરણ બંધ થયા બાદ વર્ગીકરણ કરીને",
+                explanation: "કોઈપણ દફતરની જાળવણીની મુદત ફાઈલ શરૂ થયાથી નહીં પરંતુ 'પ્રકરણ બંધ થયા બાદ વર્ગીકરણ કરીને' ગણવામાં આવે છે."
+            },
+            {
+                id: 278,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 278",
+                q: "દફતરોનું વર્ગીકરણ અને જાળવણીની જે કાર્યવાહી બાકી હોય તે પૂરી કરી લેવા સરકારશ્રી દ્વારા કયો સમય સૂચવ્યો છે ?",
+                options: ["એપ્રિલથી જૂન", "જાન્યુઆરીથી માર્ચ", "જુલાઈથી ઓગસ્ટ", "સપ્ટેમ્બરથી ઓક્ટોબર"],
+                answer: "જાન્યુઆરીથી માર્ચ",
+                explanation: "નાણાકીય વર્ષ પૂરું થાય તે પહેલાં દફતર વર્ગીકરણ અને જૂના રેકર્ડના નિકાલની બાકી કામગીરી 'જાન્યુઆરીથી માર્ચ' દરમિયાન પૂર્ણ કરવા સૂચના અપાઈ છે."
+            },
+            {
+                id: 279,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 279",
+                q: "દફતરોના નાશ કરવા બાબતે શું ના કરી શકાય ?",
+                options: ["વેચી શકાય", "હરાજી કરી શકાય", "ફાડીને કે બાળીને વેચી શકાય નહીં", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ફાડીને કે બાળીને વેચી શકાય નહીં",
+                explanation: "મંજૂરી વગર કે અનધિકૃત રીતે સરકારી દફતરોને ફાડીને કે બાળીને તેનો નિકાલ કરી શકાતો નથી; નિયમ મુજબ તેનો પલ્પ (માવો) બનાવીને જ નિકાલ થાય છે."
+            },
+            {
+                id: 280,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 280",
+                q: "પંચાયતની હદના ફેરફારનો વિષય કયો છે ?",
+                options: ["વહીવટી", "ગેરકાનૂની", "આરોગ્યવિષયક", "કાનૂની"],
+                answer: "કાનૂની",
+                explanation: "પંચાયત વિસ્તારની હદમાં વધારો, ઘટાડો કે ફેરફાર કરવો એ કાયદાકીય જાહેરનામા હેઠળ થતી 'કાનૂની' બાબત છે."
+            },
+            {
+                id: 281,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 281",
+                q: "પંચાયતે કરેલા નિયમો, પેટાનિયમો, મૂળ જાહેરનામાં સહિતના પ્રકરણો શું છે ?",
+                options: ["બિનકાનૂની", "ગેરકાનૂની", "કાનૂની", "ગેર-પંચાયતી"],
+                answer: "કાનૂની",
+                explanation: "પંચાયત દ્વારા ઘડાયેલા નિયમો, પેટાનિયમો અને જાહેરનામાં કાયદાકીય જોગવાઈઓનો ભાગ હોવાથી તે 'કાનૂની' પ્રકરણો ગણાય છે."
+            },
+            {
+                id: 282,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 282",
+                q: "મિલકતો, બાંધકામો માટે મેળવેલ મંજુરીઓ, હુકમો, સનદો એ કેવી બાબતો છે ?",
+                options: ["આરોગ્યવિષયક", "બાંધકામ વિષયક", "કાનૂની", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "કાનૂની",
+                explanation: "મિલકતના માલિકી હક્ક, સનદો અને બાંધકામ મંજૂરીના હુકમો કાયદેસરના પુરાવા હોવાથી તે 'કાનૂની' બાબતો ગણાય છે."
+            },
+            {
+                id: 283,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 283",
+                q: "મિલકતો અંગેના પંચાયતે કરેલા હુકમો એ શું છે ?",
+                options: ["કાનૂની બાબત", "બિનકાનૂની બાબત", "બંધારણીય બાબત", "ગેરબંધારણીય બાબત"],
+                answer: "કાનૂની બાબત",
+                explanation: "પંચાયતની સ્થાવર કે જંગમ મિલકતો અંગે પસાર કરાયેલા ઠરાવો અને હુકમો કાયમી મહત્વની 'કાનૂની બાબત' ગણાય છે."
+            },
+            {
+                id: 284,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 284",
+                q: "કર્મચારીઓની ભરતી/નિમણૂક/બઢતી/પ્રોવિડન્ડ ફંડના નિયમો કેવા વિષયના છે ?",
+                options: ["બાંધકામ વિષયના", "સ્ટેશનરીના વિષયના", "કાનૂની વિષયના", "આરોગ્ય વિષયના"],
+                answer: "કાનૂની વિષયના",
+                explanation: "સેવાકીય નિયમો, ભરતી, બઢતી અને પ્રોવિડન્ડ ફંડ અંગેના નિયમો વૈધાનિક હોવાથી તે 'કાનૂની વિષયના' ગણાય છે."
+            },
+            {
+                id: 285,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 285",
+                q: "પંચાયતની ચૂંટણી અને પુનઃરચના એ કેવી બાબત છે ?",
+                options: ["માત્ર જરૂરી બાબત", "ગેરલાયક બાબત", "કાનૂની બાબત છે", "બિનજરૂરી બાબત"],
+                answer: "કાનૂની બાબત છે",
+                explanation: "ચૂંટણી પંચ અને પંચાયત અધિનિયમની જોગવાઈઓ અનુસાર થતી ચૂંટણી અને પંચાયતની પુનઃરચના એ 'કાનૂની બાબત છે'."
+            },
+            {
+                id: 286,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 286",
+                q: "પંચાયતની નિમણૂકના આદેશો નોકરીમાં હાજર થવા માટે કોણ કરે છે ?",
+                options: ["સરપંચ", "મામલતદાર", "મહેકમ", "મુખ્યમંત્રી"],
+                answer: "મહેકમ",
+                explanation: "પંચાયત સેવાના કર્મચારીઓની નિમણૂક અને નોકરીમાં હાજર થવાના આદેશોની કામગીરી કચેરીની 'મહેકમ' શાખા દ્વારા કરવામાં આવે છે."
+            },
+            {
+                id: 287,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 287",
+                q: "પંચાયતમાં રાજીનામા તથા છૂટા કરવાના આદેશો બાબતના નિયમોનો શેમાં સમાવેશ થાય છે ?",
+                options: ["મહેકમ", "બેન્ક", "ખાનગી કંપની", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મહેકમ",
+                explanation: "કર્મચારીઓની નિમણૂક, રાજીનામા, બરતરફી કે છૂટા કરવા અંગેના તમામ સેવાકીય આદેશોનો સમાવેશ 'મહેકમ' શાખામાં થાય છે."
+            },
+            {
+                id: 288,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 288",
+                q: "પંચાયતના ઈજાફાના હુકમો શેની અંદર વિસ્તારપૂર્વક જોવા મળે છે ?",
+                options: ["બૅન્ક", "મહેકમ", "પેઢી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મહેકમ",
+                explanation: "કર્મચારીઓના વાર્ષિક પગારવધારા (ઈજાફા) અંગેના હુકમો અને સેવાપોથીની નોંધો 'મહેકમ' વિભાગમાં જોવા મળે છે."
+            },
+            {
+                id: 289,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 289",
+                q: "ગુજરાતમાં પંચાયતીરાજમાં પેન્શન/ગ્રેજ્યુઈટીફંડ/ પ્રોવિડન્ડ ફંડ/છૂટા થનારને ચૂકવવાના પ્રકરણોનો શેમાં સમાવેશ થાય છે ?",
+                options: ["ટ્રેઝરી ઓફિસ", "બેન્કમાં", "કલેક્ટર ઓફિસ", "મહેકમમાં"],
+                answer: "મહેકમમાં",
+                explanation: "નિવૃત્ત થતા કે છૂટા થતા કર્મચારીઓના પેન્શન, ગ્રેજ્યુઈટી અને પ્રોવિડન્ડ ફંડના કેસોનો સમાવેશ 'મહેકમમાં' થાય છે."
+            },
+            {
+                id: 290,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 290",
+                q: "પંચાયતના કર્મચારીઓની સેવાઓ બાબતે નીચેનામાંથી કોણ સંબંધિત છે ?",
+                options: ["મહેકમ", "બેન્ક", "પેઢી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મહેકમ",
+                explanation: "પંચાયતના કર્મચારીઓની સેવાકીય બાબતો, રજાઓ, બદલી અને બઢતીનું સંચાલન 'મહેકમ' શાખા સાથે સંબંધિત છે."
+            },
+            {
+                id: 291,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 291",
+                q: "પંચાયતના/વાઉચર/પહોંચની સ્થળ પ્રતો/ચલણો/પહોંચપત્રકો/મસ્ટરો/ઓક્ટ્રોય/સેલ કે બીજા વેરાના ચલણો વગેરે કઈ શાખા સાથે સંબંધિત છે ?",
+                options: ["કાનૂની શાખા", "હિસાબી શાખા", "બિનકાનૂની શાખા", "વહીવટી શાખા"],
+                answer: "હિસાબી શાખા",
+                explanation: "નાણાંની આવક-જાવક, વાઉચરો, ચલણો, મસ્ટરો અને વેરાની પહોંચોનું સંચાલન અને ઓડિટ 'હિસાબી શાખા' સાથે સંબંધિત છે."
+            },
+            {
+                id: 292,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 292",
+                q: "ડેડસ્ટોક રજિસ્ટર કોની સાથે સંબંધિત છે ?",
+                options: ["બેન્કની બાબત સાથે", "ખાનગી પેઢીની બાબત સાથે", "ઉપરોક્ત બંને", "હિસાબી બાબત સાથે"],
+                answer: "હિસાબી બાબત સાથે",
+                explanation: "પંચાયતની કાયમી ચીજવસ્તુઓ અને સાધનોની નોંધ રાખતું ડેડસ્ટોક રજિસ્ટર 'હિસાબી બાબત સાથે' સંબંધિત છે."
+            },
+            {
+                id: 293,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 293",
+                q: "પંચાયતમાં હરાજીના કાગળો માટે જાળવણીની મુદત કેટલી હોય છે ?",
+                options: ["3 વર્ષ સુધી", "5 થી વધુ 15 વર્ષ સુધી", "1 વર્ષ સુધી", "ચાર વર્ષ સુધી"],
+                answer: "3 વર્ષ સુધી",
+                explanation: "પંચાયત દ્વારા કરવામાં આવતી જાહેર હરાજીના કાગળો અને દસ્તાવેજો '3 વર્ષ સુધી' જાળવી રાખવાની મુદત નિર્ધારિત છે."
+            },
+            {
+                id: 294,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 294",
+                q: "પંચાયતમાં ઢોર ડબ્બાના પત્રકો તથા નમૂનાઓ જાળવણીની મુદત કેટલી હોય છે ?",
+                options: ["3 વર્ષ", "4 વર્ષ", "1 વર્ષ સુધી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "3 વર્ષ",
+                explanation: "ગ્રામ પંચાયત સંચાલિત ઢોર ડબ્બા (કૉન્ડ હાઉસ)ના રજિસ્ટરો, પત્રકો અને નમૂનાઓ '3 વર્ષ' સુધી સાચવવાના રહે છે."
+            },
+            {
+                id: 295,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 295",
+                q: "પંચાયતની હદમાં રહેતી વ્યક્તિએ લગ્નની નોંધણી ન કરાવી હોય તો તે લગ્ન કાયદેસર ગણાશે કે નહીં ?",
+                options: ["પ્રતિલોભ લગ્ન ગણાશે.", "અનુલોભ લગ્ન ગણાશે.", "ગાંધર્વ લગ્ન ગણાશે.", "ગેરકાયદેસર ગણાશે નહીં."],
+                answer: "ગેરકાયદેસર ગણાશે નહીં.",
+                explanation: "લગ્ન નોંધણી ફરજિયાત હોવા છતાં, માત્ર નોંધણી ન કરાવવાના કારણે વિધિવત થયેલા લગ્ન 'ગેરકાયદેસર ગણાશે નહીં.' (જોકે નિયત દંડ ભરી નોંધણી કરાવવી જરૂરી છે)."
+            },
+            {
+                id: 296,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 296",
+                q: "પંચાયત વતી વસૂલાતની રકમની પહોંચ કોણે આપવાની હોય છે ?",
+                options: ["મામલતદાર", "તલાટી-કમ-મંત્રીએ", "કલેક્ટર", "સરપંચ"],
+                answer: "તલાટી-કમ-મંત્રીએ",
+                explanation: "ગ્રામ પંચાયતમાં વેરા કે મહેસૂલ પેટે ભરવામાં આવતી રકમની સત્તાવાર પહોંચ આપવાની ફરજ 'તલાટી-કમ-મંત્રીએ' બજાવવાની હોય છે."
+            },
+            {
+                id: 297,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 297",
+                q: "પંચાયત ધારાની કલમ 114(2)(ખ) મુજબ પંચાયત વતી પંચાયત મંત્રીએ મેળવેલ નાણાંની રકમ બદલ શું કરવું જોઈએ ?",
+                options: ["સરપંચની સહીવાળી પહોંચ આપવી", "ટીકીટ આપવી", "પોતાની સહીવાળી પહોંચ આપવી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "પોતાની સહીવાળી પહોંચ આપવી",
+                explanation: "કલમ 114(2)(ખ) મુજબ પંચાયત વતી કોઈપણ નાણાં સ્વીકાર્યા બદલ પંચાયત મંત્રીએ (તલાટીએ) 'પોતાની સહીવાળી પહોંચ આપવી' ફરજિયાત છે."
+            },
+            {
+                id: 298,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 298",
+                q: "ગ્રામપંચાયતમાં જમીન-મહેસૂલ કયાં અને કોને આપવું ?",
+                options: ["ગ્રામસેવકને", "મામલતદારને", "તલાટી-કમ-મંત્રીને પંચાયતમાં", "સરપંચને"],
+                answer: "તલાટી-કમ-મંત્રીને પંચાયતમાં",
+                explanation: "ગામના ખેડૂતો અને ખાતેદારોએ પોતાનું જમીન મહેસૂલ ગ્રામ પંચાયત કચેરીમાં 'તલાટી-કમ-મંત્રીને પંચાયતમાં' જમા કરાવવાનું હોય છે."
+            },
+            {
+                id: 299,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 299",
+                q: "વસૂલાતની ઉઘરાણી ફરજો કોણે કોણે બજાવવાની હોય છે?",
+                options: ["સરપંચ", "તલાટી-કમ-મંત્રી", "સભ્યો", "ઉપરોક્ત ત્રણેય"],
+                answer: "તલાટી-કમ-મંત્રી",
+                explanation: "પંચાયતની લેણી રકમો અને વેરાની વસૂલાત તથા ઉઘરાણીની વહીવટી ફરજો મુખ્યત્વે 'તલાટી-કમ-મંત્રી' દ્વારા બજાવવામાં આવે છે."
+            },
+            {
+                id: 300,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 300",
+                q: "જ્યારે કોઈ સ્થાવર કે જંગમ મિલકતના વેચાણના પંચાયતને સુપરત થયેલા અધિકારો અન્વયે હુકમ કરવામાં આવે ત્યારે કઈ ભાષામાં જાહેરાત કરવામાં આવે છે ?",
+                options: ["જિલ્લાની સ્થાનિક ભાષામાં", "માત્ર અંગ્રેજીમાં", "માત્ર દેશની ભાષામાં", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "જિલ્લાની સ્થાનિક ભાષામાં",
+                explanation: "ગામના સામાન્ય નાગરિકો સરળતાથી વાંચી અને સમજી શકે તે માટે મિલકતના વેચાણ/હરાજીની જાહેરાત 'જિલ્લાની સ્થાનિક ભાષામાં' (ગુજરાતીમાં) કરવામાં આવે છે."
+            },
+            {
+                id: 301,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 301",
+                q: "જંગમ મિલકતના વેચાણના કિસ્સામાં શું દર્શાવવું જરૂરી છે ? (પંચાયત દ્વારા)",
+                options: ["ટિકિટો", "વેચાણ મંજૂરીની પાત્રતા", "કોલમો", "રૂપિયા"],
+                answer: "વેચાણ મંજૂરીની પાત્રતા",
+                explanation: "જંગમ મિલકતની હરાજી કે વેચાણની જાહેરાતમાં મિલકતની વિગત સાથે 'વેચાણ મંજૂરીની પાત્રતા' અને શરતો દર્શાવવી જરૂરી છે."
+            },
+            {
+                id: 302,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 302",
+                q: "મહેસૂલ ભરવામાં આવતું હોય તેવી જમીનના વેચાણના કિસ્સામાં જાહેરાતમાં શું દર્શાવવું જરૂરી છે?",
+                options: ["આકારવામાં આવતું મહેસૂલ", "જમીનનું માપ", "જમીનનો નકશો", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "આકારવામાં આવતું મહેસૂલ",
+                explanation: "મહેસૂલી જમીનના વેચાણની જાહેરાતમાં તે જમીન પર 'આકારવામાં આવતું મહેસૂલ' (આકાર) સ્પષ્ટપણે દર્શાવવું જરૂરી છે."
+            },
+            {
+                id: 303,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 303",
+                q: "તલાટીએ કયા કયા રજિસ્ટરો, હિસાબો અને દફતરો રાખવા પડશે તે કોણ નક્કી કરે છે ?",
+                options: ["મુખ્યમંત્રી", "કલેક્ટર", "મામલતદાર", "આરોગ્યમંત્રી"],
+                answer: "કલેક્ટર",
+                explanation: "મહેસૂલી વહીવટના વડા તરીકે 'કલેક્ટર' નક્કી કરે છે કે તલાટીએ કયા કયા ગામના નમૂના, રજિસ્ટરો, હિસાબો અને દફતરો નિભાવવાના રહેશે."
+            },
+            {
+                id: 304,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 304",
+                q: "તલાટીએ કયા કયા રજિસ્ટરો, હિસાબો અને દફતરો રાખવા પડશે તે કલેક્ટર શેને આધીન રહીને નક્કી કરે છે ?",
+                options: ["રાજ્ય સરકાર તથા કમિશ્નરશ્રીના સામાન્ય હુકમોને આધીન", "સરપંચના હુકમો", "મામલતદારના હુકમો", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "રાજ્ય સરકાર તથા કમિશ્નરશ્રીના સામાન્ય હુકમોને આધીન",
+                explanation: "કલેક્ટર 'રાજ્ય સરકાર તથા કમિશ્નરશ્રીના સામાન્ય હુકમોને આધીન' રહીને તલાટીએ નિભાવવાના દફતરો અને રજિસ્ટરો નક્કી કરે છે."
+            },
+            {
+                id: 305,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 305",
+                q: "ગામ તથા નગર પંચાયતોને સોંપેલ ગામના નમૂના, રજિસ્ટરો, હિસાબો વગેરે જાળવવા એ પંચાયતોની કઈ બાબત છે ?",
+                options: ["અધિકારની બાબત", "ફરજ બાબત", "બંન્ને", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ફરજ બાબત",
+                explanation: "સરકાર દ્વારા સોંપવામાં આવેલા ગામના નમૂના, રજિસ્ટરો અને હિસાબો વ્યવસ્થિત જાળવવા એ પંચાયતોની વૈધાનિક 'ફરજ બાબત' છે."
+            },
+            {
+                id: 306,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 306",
+                q: "પંચાયત વતી નમૂના, રજિસ્ટરો, હિસાબો જાળવવાની ફરજ કોની છે ?",
+                options: ["પંચાયત મંત્રી", "સરપંચ", "ગ્રામ સેવક", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "પંચાયત મંત્રી",
+                explanation: "ગ્રામ પંચાયત વતી તમામ હિસાબો, ગામના નમૂના અને રજિસ્ટરો નિભાવવાની મુખ્ય ફરજ 'પંચાયત મંત્રી' (તલાટી-કમ-મંત્રી)ની છે."
+            },
+            {
+                id: 307,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 307",
+                q: "ગામોની હદ કોણે નક્કી કરવાની હોય છે ?",
+                options: ["મામલતદાર", "ટી.ડી.ઓ.", "સર્વે અમલદારોએ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "સર્વે અમલદારોએ",
+                explanation: "મહેસૂલી અને જમીન માપણીના નિયમો અનુસાર ગામોની સીમા અને હદ નક્કી કરવાની કામગીરી 'સર્વે અમલદારોએ' કરવાની હોય છે."
+            },
+            {
+                id: 308,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 308",
+                q: "ગ્રામપંચાયતના હદની ખેતરની હદ કોણ નક્કી કરે છે ?",
+                options: ["સર્વે અમલદાર", "કલેક્ટરશ્રી", "મામલતદાર", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "સર્વે અમલદાર",
+                explanation: "ખેતરોની માપણી અને હદ નિશાન નક્કી કરવાની સત્તા જમીન દફતર વિભાગના 'સર્વે અમલદાર' પાસે હોય છે."
+            },
+            {
+                id: 309,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 309",
+                q: "ગ્રામપંચાયતમાં હદ નિશાની જાળવવાની જવાબદારી કોની છે ?",
+                options: ["પંચાયતની", "સરપંચની", "ગ્રામસેવકની", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "પંચાયતની",
+                explanation: "ગામની સીમમાં મૂકવામાં આવેલા હદ નિશાન (સીમાડાના પથ્થરો/ખૂંટ)નું રક્ષણ અને જાળવણી કરવાની જવાબદારી જે તે 'પંચાયતની' હોય છે."
+            },
+            {
+                id: 310,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 310",
+                q: "પોતાના તાલુકા-મહાલની સમુદ્રની ખાડી, નદી કે નાળાના પટમાંથી કે સરકારી બિન આખરી પડતર જમીનમાંથી કોઈ પણ ખેડૂતને કૂવો બાંધવા કે બીજા ખેતીના ઉપયોગ માટે (રેતી, પથ્થર) લઈ જવા માટે પ્રથમ કોની મંજૂરી મેળવવી પડે છે ?",
+                options: ["કલેક્ટરશ્રી", "ટી.ડી.ઓ", "મામલતદાર", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મામલતદાર",
+                explanation: "ખેડૂતને પોતાના ખેતીના ઉપયોગ કે કૂવો બાંધવા માટે સ્થાનિક નદી-નાળામાંથી રેતી કે પથ્થર લઈ જવા માટે પ્રથમ તાલુકાના 'મામલતદાર'ની મંજૂરી મેળવવી પડે છે."
+            },
+            {
+                id: 311,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 311",
+                q: "બંદર વિસ્તારમાંથી રેતી કે પથ્થર બિનવેચાણ માટે લઈ જવા માટે કોની મંજૂરી મેળવવી પડે છે ?",
+                options: ["જુનિયર ક્લાર્ક", "સોલ્ટ રેવન્યુ કલેક્ટર", "તલાટી-કમ-મંત્રી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "સોલ્ટ રેવન્યુ કલેક્ટર",
+                explanation: "દરિયાકાંઠા કે બંદર વિસ્તારમાંથી રેતી કે પથ્થર લઈ જવા માટે સંબંધિત બંદર અધિકારી અથવા 'સોલ્ટ રેવન્યુ કલેક્ટર'ની પૂર્વ મંજૂરી લેવી પડે છે."
+            },
+            {
+                id: 312,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 312",
+                q: "બાંધેલા તળાવના બાંધકામના પાયાથી કેટલા અંતર સુધી ખોદકામ કરી શકાય નહીં?",
+                options: ["5 મીટર", "10 મીટર", "20 મીટર", "100 મીટર"],
+                answer: "5 મીટર",
+                explanation: "તળાવની પાળ અને બાંધકામને નુકસાન ન પહોંચે તે માટે બાંધેલા તળાવના પાયાથી ઓછામાં ઓછા '5 મીટર' અંતર સુધી ખોદકામ કરવા પર પ્રતિબંધ છે."
+            },
+            {
+                id: 313,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 313",
+                q: "કોઈપણ લીલામ કઈ કલમોને અનુસરીને કરવામાં આવે છે ?",
+                options: ["165 અને 166", "180", "170 થી 177", "ઉપરોકત ત્રણેય"],
+                answer: "165 અને 166",
+                explanation: "જમીન મહેસૂલ અધિનિયમની કલમ '165 અને 166' માં દર્શાવેલી જાહેરનામા અને કાર્યરીતિને અનુસરીને કોઈપણ જાહેર લીલામ (હરાજી) કરવામાં આવે છે."
+            },
+            {
+                id: 314,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 314",
+                q: "રેકર્ડ તથા દસ્તાવેજ જે ગ્રામપંચાયતના હવાલામાં હોય તેની શોધ માટેની ફી પંચાયત લઈ શકે કે કેમ?",
+                options: ["બીજા દ્વારા લઈ શકે.", "લેવા ભલામણ કરી શકે.", "ના લઈ શકે.", "લઈ શકે."],
+                answer: "લઈ શકે.",
+                explanation: "નિયત દર મુજબ ગ્રામ પંચાયત પોતાના હવાલામાં રહેલા જૂના રેકર્ડ કે દસ્તાવેજોની શોધખોળ (Search) અને નકલ આપવા માટે ફી 'લઈ શકે.'"
+            },
+            {
+                id: 315,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 315",
+                q: "પંચાયત દ્વારા તળાવ સુકાઈ જાય ત્યારે ખાલી પડેલી જગ્યા કેટલી મુદત સુધી ખેતી માટે ભાડા પેટે આપી શકાય છે ?",
+                options: ["ત્રણ વર્ષ સુધી", "પાંચ વર્ષ સુધી", "10 વર્ષ સુધી", "એક વર્ષથી ઓછી"],
+                answer: "એક વર્ષથી ઓછી",
+                explanation: "ચોમાસામાં ફરી પાણી ભરાઈ શકે તે માટે તળાવ સુકાઈ જાય ત્યારે તેના તળિયાની ખાલી જમીન માત્ર એક મોસમ એટલે કે 'એક વર્ષથી ઓછી' મુદત માટે જ ભાડાપટ્ટે આપી શકાય છે."
+            },
+            {
+                id: 316,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 316",
+                q: "કૂવા કે તળાવોના પાણીના ઉપયોગ માટે પંચાયત શું કરવા હકદાર છે ?",
+                options: ["તળાવ પૂરી દેવા માટે", "તળાવને બગાડવા માટે", "તળાવ ગંદુ કરવા માટે", "ફી લેવા માટે"],
+                answer: "ફી લેવા માટે",
+                explanation: "પંચાયત હસ્તકના કૂવા કે તળાવોના પાણીની જાળવણી અને વ્યવસ્થા માટે તેના ઉપયોગ બદલ પંચાયત નિયત 'ફી લેવા માટે' હકદાર છે."
+            },
+            {
+                id: 317,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 317",
+                q: "ગ્રામપંચાયતો ગામતળની ખૂલ્લી જમીન એકસામટી ભાડા પેટે આપી શકે છે ?",
+                options: ["190", "365 દિવસ", "30 દિવસ સુધી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "30 દિવસ સુધી",
+                explanation: "મેળા, પ્રસંગ કે હંગામી ઉપયોગ માટે ગ્રામ પંચાયત ગામતળની ખુલ્લી જમીન એકસામટી વધુમાં વધુ '30 દિવસ સુધી' ભાડાપટ્ટે આપી શકે છે."
+            },
+            {
+                id: 318,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 318",
+                q: "નદીના ભાંઠાની જમીન પંચાયતમાં નિહિત કરવામાં આવે છે કે કેમ ?",
+                options: ["નિહીત નથી કરવામાં આવતી", "હા", "ભલામણ કરવામાં આવે.", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "નિહીત નથી કરવામાં આવતી",
+                explanation: "નદીના પટ કે ભાંઠાની જમીન પૂર અને વહેણની દૃષ્ટિએ સંવેદનશીલ હોવાથી તે પંચાયતમાં 'નિહીત નથી કરવામાં આવતી'."
+            },
+            {
+                id: 319,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 319",
+                q: "ખેતી હેઠળ લાવી શકાય તેવી જમીનો પંચાયતમાં નિહીત કરવામાં આવે છે કે કેમ ?",
+                options: ["ભાલમણ કરવામાં આવે છે", "નિહીત નથી કરવામાં આવતી", "ના", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "નિહીત નથી કરવામાં આવતી",
+                explanation: "જે સરકારી પડતર જમીન ખેતી હેઠળ લાવી શકાય તેમ હોય તે જમીન સાંથણી માટે અનામત રખાતી હોવાથી પંચાયતમાં 'નિહીત નથી કરવામાં આવતી'."
+            },
+            {
+                id: 320,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 320",
+                q: "બિન વનવિસ્તારમાં ગામતળ બહારની કેટલી જમીન પંચાયતમાં નિહિત કરવામાં આવે છે ?",
+                options: ["100 ઢોર દીઠ 40 એકર", "500 ઢોર દીઠ 20 એકર", "600 ઢોર દીઠ 10 એકર", "700 ઢોર દીઠ 25 એકર"],
+                answer: "100 ઢોર દીઠ 40 એકર",
+                explanation: "ગૌચરના ધોરણ મુજબ બિન-વનવિસ્તારમાં ગામના પશુઓના ચરાણ માટે '100 ઢોર દીઠ 40 એકર' જમીન પંચાયતમાં નિહિત કરવામાં આવે છે."
+            },
+            {
+                id: 321,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 321",
+                q: "વનવિસ્તારમાં ગામતળ બહારની કેટલી જમીન પંચાયતમાં નિહિત કરવામાં આવે છે ?",
+                options: ["200 ઢોર દીઠ 10 એકર", "300 ઢોર દીઠ 10 એકર", "ઉપરોક્ત બંને", "100 ઢોર દીઠ 20 એકર"],
+                answer: "100 ઢોર દીઠ 20 એકર",
+                explanation: "વનવિસ્તાર ધરાવતા ગામોમાં જંગલ વિસ્તારમાં ચરાણ ઉપલબ્ધ હોવાથી '100 ઢોર દીઠ 20 એકર' જમીન પંચાયતમાં નિહિત કરવામાં આવે છે."
+            },
+            {
+                id: 322,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 322",
+                q: "પંચાયતને વૃક્ષો કાપવા બાબત શું અધિકાર છે?",
+                options: ["લીલા કાપી શકે", "માત્ર મહુડો કાપી શકે", "કાપી શકે.", "કાપી શકે નહીં."],
+                answer: "કાપી શકે નહીં.",
+                explanation: "પર્યાવરણ સંરક્ષણના નિયમો મુજબ સક્ષમ અધિકારીની પૂર્વ મંજૂરી સિવાય પંચાયત પોતાની મેળે લીલા વૃક્ષો 'કાપી શકે નહીં.'"
+            },
+            {
+                id: 323,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 323",
+                q: "કૂવા, તળાવોની અંદર અને આસપાસ આવેલા વૃક્ષો કાપવા પંચાયતે શું કરવું જરૂરી છે ?",
+                options: ["સરપંચની પરવાનગી", "તલાટીની પરવાનગી", "ઉપરોક્ત બંને", "કલેક્ટરની લેખિત પરવાનગી"],
+                answer: "કલેક્ટરની લેખિત પરવાનગી",
+                explanation: "કૂવા કે તળાવોની આસપાસ આવેલા વૃક્ષો કાપવાની અનિવાર્યતા ઊભી થાય તો પંચાયતે 'કલેક્ટરની લેખિત પરવાનગી' મેળવવી જરૂરી છે."
+            },
+            {
+                id: 324,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 324",
+                q: "કેવી મિલકત કલેક્ટરને લાગે તો તે પંચાયતના નિહીત કર્યા સિવાય સરકાર હસ્તક રાખી શકે છે ?",
+                options: ["લાલ જમીન", "કાળી જમીન", "પથરાળ જમીન", "કોઈ પણ મિલકત"],
+                answer: "કોઈ પણ મિલકત",
+                explanation: "જાહેર હિત કે સરકારી જરૂરિયાત માટે યોગ્ય જણાય તો 'કોઈ પણ મિલકત' પંચાયતમાં નિહિત કર્યા સિવાય કલેક્ટર સરકાર હસ્તક રાખી શકે છે."
+            },
+            {
+                id: 325,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 325",
+                q: "પંચાયતમાં નિહિત કરવા પહેલા શું કરવું પડે?",
+                options: ["દબાણ દૂર કરવું નહીં.", "દબાણના રૂપિયા ચૂકવવા.", "દબાણ દૂર કરવું.", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "દબાણ દૂર કરવું.",
+                explanation: "સરકારી જમીન પંચાયતને સોંપતા (નિહિત કરતા) પહેલા તે જમીન પર કોઈ અનધિકૃત કબજો હોય તો તે 'દબાણ દૂર કરવું.' જરૂરી છે."
+            },
+            {
+                id: 326,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 326",
+                q: "જમીન પર દબાણ ન થવા દેવું એની જવાબદારી કોની છે ?",
+                options: ["પંચાયતની", "મામલતદારની", "કલેક્ટરની", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "પંચાયતની",
+                explanation: "ગ્રામ પંચાયતમાં નિહિત થયેલી ગૌચર અને ગામતળની જમીન પર કોઈ ગેરકાયદેસર દબાણ ન થાય તે જોવાની પ્રાથમિક જવાબદારી 'પંચાયતની' છે."
+            },
+            {
+                id: 327,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 327",
+                q: "નિહીત કરેલી જમીન સરકાર ક્યારે પરત મેળવી શકે ?",
+                options: ["ગમે ત્યારે", "માત્ર જાન્યુઆરી મહિનામાં", "માત્ર ચૈત્ર મહિનામાં", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ગમે ત્યારે",
+                explanation: "પંચાયત અધિનિયમની કલમ 108(4) મુજબ રાજ્ય સરકારને જાહેર હેતુ માટે જરૂર જણાય ત્યારે પંચાયતને નિહિત કરેલી જમીન 'ગમે ત્યારે' પરત મેળવવાની સત્તા છે."
+            },
+            {
+                id: 328,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 328",
+                q: "ગામની ગૌચર જમીનમાં ઢોર ચરાવવાનો હક્ક કોને છે?",
+                options: ["સરપંચને", "ગ્રામસેવકને", "તલાટી-કમ-મંત્રીને", "ફક્ત ગામના ઢોરોને જ"],
+                answer: "ફક્ત ગામના ઢોરોને જ",
+                explanation: "ગામની ગૌચર જમીન ગામના પશુધનના નિભાવ માટે અનામત હોવાથી તેમાં 'ફક્ત ગામના ઢોરોને જ' ચરાવવાનો હક્ક છે."
+            },
+            {
+                id: 329,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 329",
+                q: "ઢોર ચરાવવાના સદરહુ હક્ક સબંધી કલેક્ટરનો નિર્ણય કેવો ગણાય છે ?",
+                options: ["કલેક્ટરનો નિર્ણય આખરી ગણાય છે.", "આખરી ગણાતો નથી.", "ઉપરોક્ત બંને", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "કલેક્ટરનો નિર્ણય આખરી ગણાય છે.",
+                explanation: "ગૌચર જમીનમાં ઢોર ચરાવવાના હક્ક અંગે કોઈ વિવાદ ઊભો થાય તો તે બાબતમાં 'કલેક્ટરનો નિર્ણય આખરી ગણાય છે.'"
+            },
+            {
+                id: 330,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 330",
+                q: "ભટકતા માલધારી લોકો માટે ગૌચરની જમીન બાબતે શું છે ?",
+                options: ["ઢોર ચરાવી શકે છે.", "જમીન ખરીદી શકે છે.", "ઢોર ચરાવી શકે નહીં.", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ઢોર ચરાવી શકે નહીં.",
+                explanation: "ગામની ગૌચર જમીન માત્ર જે તે ગામના કાયમી રહીશોના ઢોર માટે હોવાથી બહારના ભટકતા માલધારીઓ મંજૂરી વિના તેમાં 'ઢોર ચરાવી શકે નહીં.'"
+            },
+            {
+                id: 331,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 331",
+                q: "ધંધાદારી ચરાવનારા ઢોર માટે ગૌચરનો વિસ્તાર નક્કી કરવા ધ્યાનમાં લઈ શકાય કે કેમ ?",
+                options: ["લઈ શકાય.", "ન લઈ શકાય.", "ઉપરોક્ત બંને", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "ન લઈ શકાય.",
+                explanation: "ગૌચર વિસ્તારની ગણતરી માત્ર ગામના ખેડૂતો અને રહીશોના પાળેલા પશુઓ માટે થાય છે; ધંધાદારી પશુઓ માટે તે 'ન લઈ શકાય.'"
+            },
+            {
+                id: 332,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 332",
+                q: "વનવિભાગ તરફથી સામાજિક વનીકરણની યોજના અંગે ગૌચર કે પડતર જમીનની માંગણી થઈ શકે?",
+                options: ["માત્ર 1 એકર માટે", "ના થઈ શકે.", "હા થઈ શકે.", "માત્ર 2 એકર માટે"],
+                answer: "હા થઈ શકે.",
+                explanation: "પર્યાવરણ સુધારણા અને વૃક્ષારોપણ માટે વનવિભાગ તરફથી સામાજિક વનીકરણ યોજના હેઠળ ગૌચર કે પડતર જમીનની માંગણી 'હા થઈ શકે.'"
+            },
+            {
+                id: 333,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 333",
+                q: "વનવિભાગ તરફથી સામાજિક વનીકરણ યોજના અંગે જમીનની માંગણી આવે ત્યારે પંચાયતે શું કરવું?",
+                options: ["અમલ કરવો જ નહીં.", "બાર મહિના પછી અમલ કરવો.", "છ મહિના પછી અમલ કરવો.", "તાત્કાલિક અમલ કરવો."],
+                answer: "તાત્કાલિક અમલ કરવો.",
+                explanation: "સામાજિક વનીકરણ જેવી લોકહિતની યોજના માટે વનવિભાગ તરફથી દરખાસ્ત આવે ત્યારે પંચાયતે ઠરાવ કરીને તેનો 'તાત્કાલિક અમલ કરવો.' જોઈએ."
+            },
+            {
+                id: 334,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 334",
+                q: "પંચાયત ઠરાવ કરી વનખાતાને સોંપી શકે ?",
+                options: ["2 હેક્ટર સુધી", "5 હેક્ટર સુધી", "20 હેક્ટર સુધી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "2 હેક્ટર સુધી",
+                explanation: "સામાજિક વનીકરણ યોજના હેઠળ વૃક્ષારોપણ માટે ગ્રામ પંચાયત ઠરાવ કરીને '2 હેક્ટર સુધી'ની જમીન વનખાતાને સોંપી શકે છે."
+            },
+            {
+                id: 335,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 335",
+                q: "ગામતળ વધારાની કાર્યવાહી કોણે કરવાની હોય છે ?",
+                options: ["તલાટી-કમ-મંત્રીએ", "મામલતદાર", "સરપંચે", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મામલતદાર",
+                explanation: "ગામની વધતી વસ્તીને રહેઠાણની જમીન પૂરી પાડવા માટે 'ગામતળ વધારાની' પ્રાથમિક મહેસૂલી કાર્યવાહી તાલુકાના 'મામલતદાર' દ્વારા કરવામાં આવે છે."
+            },
+            {
+                id: 336,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 336",
+                q: "ઘર થાળની જરૂરિયાત અંગેની અરજી ગામલોકોએ કોને કરવાની હોય છે ?",
+                options: ["મામલતદાર", "કલેક્ટરે", "તલાટીએ", "સરપંચે"],
+                answer: "મામલતદાર",
+                explanation: "ઘરથાળના પ્લોટની ફાળવણી માટે જરૂરિયાતમંદ ગ્રામજનોએ નિયત નમૂનામાં તાલુકાના 'મામલતદાર'ને અરજી કરવાની હોય છે."
+            },
+            {
+                id: 337,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 337",
+                q: "ગામતળની જગ્યાની પસંદગી છેવટે કોને કરવાની રહે છે?",
+                options: ["ટી.ડી.ઓ.", "ડી.ડી.ઓ.", "સરપંચ", "મામલતદાર"],
+                answer: "મામલતદાર",
+                explanation: "તમામ સ્થળ તપાસ અને અભિપ્રાયો બાદ ગામતળ માટે યોગ્ય જગ્યાની આખરી પસંદગી 'મામલતદાર' દ્વારા કરવામાં આવે છે."
+            },
+            {
+                id: 338,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 338",
+                q: "ઘરથાળ માટે જગ્યા પસંદ કરવાની અને ઘરથાળ માટે અરજીઓ મંગાવવાની વિધિ કેટલા સમયમાં પૂરી કરવાની હોય છે ?",
+                options: ["60 દિવસ", "20 દિવસ", "ત્રણ દિવસ", "ચાર દિવસ"],
+                answer: "60 દિવસ",
+                explanation: "ઘરથાળ યોજના હેઠળ લાભાર્થીઓને ઝડપથી પ્લોટ મળે તે માટે જગ્યા પસંદગી અને અરજીઓ મંગાવવાની પ્રક્રિયા '60 દિવસ'માં પૂર્ણ કરવાની હોય છે."
+            },
+            {
+                id: 339,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 339",
+                q: "ઘરથાળ માટે ખાનગી માલિકીની જમીન સંપાદન કરવાની હોય તો કાર્યવાહી કેવી રીતે કરવી ?",
+                options: ["સરપંચની સલાહ મુજબ", "તલાટીની સલાહ મુજબ", "ગ્રામસેવકની સલાહ મુજબ", "“અરજન્સી ક્લોઝ” પ્રમાણે"],
+                answer: "“અરજન્સી ક્લોઝ” પ્રમાણે",
+                explanation: "જો સરકારી પડતર જમીન ઉપલબ્ધ ન હોય અને ખાનગી જમીન સંપાદન કરવી પડે તેમ હોય તો જમીન સંપાદન કાયદાની “અરજન્સી ક્લોઝ” પ્રમાણે ઝડપી કાર્યવાહી કરાય છે."
+            },
+            {
+                id: 340,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 340",
+                q: "ઘરથાળ માટે જમીન સંપાદન વિધિ કેટલા સમયમાં પૂરી કરવાની હોય છે ?",
+                options: ["45 દિવસ", "30 દિવસ", "15 દિવસ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "45 દિવસ",
+                explanation: "અરજન્સી ક્લોઝ હેઠળ ઘરથાળ માટેની જમીન સંપાદન વિધિ '45 દિવસ'ની સમયમર્યાદામાં પૂર્ણ કરવાની જોગવાઈ છે."
+            },
+            {
+                id: 341,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 341",
+                q: "સરકારી જમીન ગામતળમાં ઉમેરી પ્લોટો વહેંચવાની કામગીરી કેટલા સમયમાં પૂરી કરવી જોઈએ ?",
+                options: ["10 માસમાં", "20 માસમાં", "5 માસમાં", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "5 માસમાં",
+                explanation: "સરકારી પડતર જમીન ગામતળમાં ભેળવીને લાભાર્થીઓને પ્લોટ ફાળવવાની સમગ્ર કામગીરી '5 માસમાં' પૂર્ણ કરવાની હોય છે."
+            },
+            {
+                id: 342,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 342",
+                q: "સંપ્રાપ્ત જમીન અથવા ખાનગી માલિકીની જમીન સંપાદન કરી ગામતળમાં ઉમેરી પ્લોટ વહેંચવાની કામગીરી કેટલા સમયમાં પૂરી કરવી જોઈએ ?",
+                options: ["6½ માસમાં", "20 માસમાં", "30 માસમાં", "40 માસમાં"],
+                answer: "6½ માસમાં",
+                explanation: "ખાનગી જમીન સંપાદન કરીને ગામતળમાં ઉમેરી પ્લોટ વહેંચવાની પ્રક્રિયામાં સંપાદન વિધિ સામેલ હોવાથી તે '6½ માસમાં' (સાડા છ માસમાં) પૂરી કરવી જોઈએ."
+            },
+            {
+                id: 343,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 343",
+                q: "ખેડૂતો અને ખેતમજૂરોને કેટલા સુધી જમીન આપવાનું ધોરણ છે ?",
+                options: ["25 ગુંઠા", "202 ચો.મીટર(2 ગુંઠા)", "50 ગુંઠા", "20 ગુંઠા"],
+                answer: "202 ચો.મીટર(2 ગુંઠા)",
+                explanation: "ઘરથાળ યોજના હેઠળ ગ્રામીણ ખેતમજૂરો અને નાના કારીગરોને રહેઠાણનું મકાન બાંધવા માટે '202 ચો.મીટર(2 ગુંઠા)' જમીનનો પ્લોટ મફત આપવાનું ધોરણ છે."
+            },
+            {
+                id: 344,
+                refLabel: "પ્રકરણ ૩ • પ્રશ્ન 344",
+                q: "જાહેર જગ્યાઓ ભાડે રાખનાર વ્યક્તિ જો ભાડું ભરવાનું ચૂકે અથવા નુકસાન કે ખર્ચ કરાવેલ સમયમાં ભરવાનું ચૂકે તો કલેક્ટર કેવી રીતે વસૂલ કરવાની કાર્યવાહી કરશે?",
+                options: ["માત્ર ચેક દ્વારા", "માત્ર ડી. ડી. દ્વારા", "જમીન-મહેસૂલની બાકી તરીકે", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "જમીન-મહેસૂલની બાકી તરીકે",
+                explanation: "જાહેર જગ્યાનું બાકી ભાડું કે નુકસાનીની રકમ સમયસર ન ભરાય તો કલેક્ટર તે રકમ 'જમીન-મહેસૂલની બાકી તરીકે' (Arrears of Land Revenue) વસૂલ કરવાની કાર્યવાહી કરે છે."
+            }
+        ];
+
+        // State management
+        let activeQuestions = [];
+        let userAnswers = {};
+        let currentFilter = 'all';
+        const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+
+        // Fisher-Yates (Knuth) Shuffle Algorithm
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+
+        // Per-test persistent storage key
+        const GK_STORAGE_KEY = 'gk_quiz_state_test_9';
+
+        function saveQuizState() {
+            try {
+                const optionsOrder = {};
+                activeQuestions.forEach(q => {
+                    optionsOrder[q.id] = q.shuffledOptions;
+                });
+                const payload = {
+                    order: activeQuestions.map(q => q.id),
+                    optionsOrder: optionsOrder,
+                    userAnswers: userAnswers,
+                    currentFilter: currentFilter,
+                    totalQuestions: activeQuestions.length
+                };
+                localStorage.setItem(GK_STORAGE_KEY, JSON.stringify(payload));
+                if (typeof window.gkUpdateNavProgress === 'function') {
+                    window.gkUpdateNavProgress();
+                }
+            } catch (e) {}
+        }
+
+        function loadQuizState() {
+            try {
+                const raw = localStorage.getItem(GK_STORAGE_KEY);
+                if (!raw) return false;
+                const saved = JSON.parse(raw);
+                if (!saved || !Array.isArray(saved.order) || saved.order.length !== RAW_QUESTIONS.length) return false;
+                if (!saved.optionsOrder || typeof saved.optionsOrder !== 'object') return false;
+
+                const byId = new Map(RAW_QUESTIONS.map(item => [item.id, item]));
+                const restored = [];
+                for (let idx = 0; idx < saved.order.length; idx++) {
+                    const qId = saved.order[idx];
+                    const item = byId.get(qId);
+                    const opts = saved.optionsOrder[qId];
+                    if (!item || !Array.isArray(opts) || opts.length !== item.options.length) return false;
+                    restored.push({
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: opts
+                    });
+                }
+
+                activeQuestions = restored;
+                userAnswers = (saved.userAnswers && typeof saved.userAnswers === 'object') ? saved.userAnswers : {};
+                const validFilters = ['all', 'unattempted', 'right', 'wrong'];
+                currentFilter = validFilters.includes(saved.currentFilter) ? saved.currentFilter : 'all';
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        // Initialize or Restore Test State
+        function initQuiz() {
+            const restored = loadQuizState();
+            if (!restored) {
+                userAnswers = {};
+                currentFilter = 'all';
+
+                // Shuffle questions AND shuffle options within each question
+                const shuffledQs = shuffleArray(RAW_QUESTIONS);
+                activeQuestions = shuffledQs.map((item, idx) => {
+                    return {
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: shuffleArray(item.options)
+                    };
+                });
+                saveQuizState();
+            }
+
+            renderQuiz();
+
+            // Re-apply answered states if restored from localStorage
+            activeQuestions.forEach((qObj) => {
+                const ans = userAnswers[qObj.id];
+                if (ans && ans.selectedOption !== undefined) {
+                    const selectedIdx = qObj.shuffledOptions.indexOf(ans.selectedOption);
+                    if (selectedIdx !== -1) {
+                        applyAnsweredCardUI(qObj.id, selectedIdx);
+                    }
+                }
+            });
+
+            setFilter(currentFilter, false);
+            updateStatsAndFilters();
+            if (typeof window.gkUpdateNavProgress === 'function') {
+                window.gkUpdateNavProgress();
+            }
+        }
+
+        function resetAndShuffleTest() {
+            try {
+                localStorage.removeItem(GK_STORAGE_KEY);
+            } catch (e) {}
+            initQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Render all 100 questions efficiently in one DocumentFragment
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+            const fragment = document.createDocumentFragment();
+
+            activeQuestions.forEach((qObj) => {
+                const card = document.createElement('article');
+                card.id = `q-card-${qObj.id}`;
+                card.className = 'question-card bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 transition-all';
+                card.dataset.status = 'unattempted';
+
+                const headerHtml = `
+                    <div class="flex items-start justify-between gap-3 mb-3.5">
+                        <div class="flex items-start gap-3">
+                            <span class="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 text-indigo-700 font-bold text-sm border border-indigo-100">
+                                ${qObj.displayNum}
+                            </span>
+                            <h3 class="text-base sm:text-lg font-semibold text-slate-900 leading-snug pt-0.5">
+                                ${escapeHtml(qObj.q)}
+                            </h3>
+                        </div>
+                        <span class="shrink-0 text-[11px] font-medium text-slate-500 bg-slate-50 px-2.5 py-0.5 rounded-md border border-slate-200/70" title="મૂળ પ્રશ્ન ક્રમાંક">
+                            ${escapeHtml(qObj.refLabel)}
+                        </span>
+                    </div>
+                `;
+
+                let optionsHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4" id="options-wrap-${qObj.id}">`;
+                qObj.shuffledOptions.forEach((optText, optIdx) => {
+                    const label = OPTION_LABELS[optIdx];
+                    optionsHtml += `
+                        <button type="button"
+                            data-qid="${qObj.id}"
+                            data-opt-idx="${optIdx}"
+                            class="option-btn w-full text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 hover:bg-indigo-50/60 hover:border-indigo-300 flex items-start gap-3 cursor-pointer group">
+                            <span class="opt-badge shrink-0 w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-700 group-hover:border-indigo-300 group-hover:text-indigo-700 font-bold text-xs flex items-center justify-center transition">
+                                ${label}
+                            </span>
+                            <span class="opt-text text-sm sm:text-[15px] font-medium text-slate-800 leading-snug pt-0.5">
+                                ${escapeHtml(optText)}
+                            </span>
+                        </button>
+                    `;
+                });
+                optionsHtml += `</div>`;
+
+                const expHtml = `
+                    <div id="exp-box-${qObj.id}" class="hidden mt-4 p-4 rounded-xl border text-sm leading-relaxed fade-in">
+                        <div class="flex items-center gap-2 font-bold mb-1" id="exp-status-${qObj.id}"></div>
+                        <p class="text-slate-700"><span class="font-semibold text-slate-900">સમજૂતી:</span> ${escapeHtml(qObj.explanation)}</p>
+                    </div>
+                `;
+
+                card.innerHTML = headerHtml + optionsHtml + expHtml;
+                fragment.appendChild(card);
+            });
+
+            container.appendChild(fragment);
+            applyFilterVisibility();
+        }
+
+        // Event delegation for ultra-fast click handling
+        document.getElementById('quiz-container').addEventListener('click', function(e) {
+            const btn = e.target.closest('.option-btn');
+            if (!btn || btn.disabled) return;
+
+            const qId = parseInt(btn.dataset.qid, 10);
+            const optIdx = parseInt(btn.dataset.optIdx, 10);
+            handleOptionSelect(qId, optIdx);
+        });
+
+        function applyAnsweredCardUI(qId, selectedOptIdx) {
+            const qObj = activeQuestions.find(item => item.id === qId);
+            const ans = userAnswers[qId];
+            if (!qObj || !ans) return;
+            const isCorrect = !!ans.isCorrect;
+
+            // Update card status
+            const card = document.getElementById(`q-card-${qId}`);
+            card.dataset.status = isCorrect ? 'right' : 'wrong';
+            card.classList.remove('border-slate-200/90');
+            card.classList.add(isCorrect ? 'border-emerald-300' : 'border-rose-300');
+
+            // Style all 4 option buttons and disable them
+            const optionsWrap = document.getElementById(`options-wrap-${qId}`);
+            const buttons = optionsWrap.querySelectorAll('.option-btn');
+
+            buttons.forEach((button, idx) => {
+                button.disabled = true;
+                button.classList.remove('hover:bg-indigo-50/60', 'hover:border-indigo-300', 'cursor-pointer', 'bg-slate-50/60', 'border-slate-200');
+                button.classList.add('cursor-default');
+
+                const optText = qObj.shuffledOptions[idx];
+                const badge = button.querySelector('.opt-badge');
+                const textEl = button.querySelector('.opt-text');
+
+                if (optText === qObj.answer) {
+                    // Highlight correct option in green
+                    button.classList.add('bg-emerald-50', 'border-emerald-500', 'ring-1', 'ring-emerald-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-emerald-600', 'border-emerald-600', 'text-white');
+                    textEl.classList.add('text-emerald-950', 'font-semibold');
+                } else if (idx === selectedOptIdx && !isCorrect) {
+                    // Highlight wrong selected option in red
+                    button.classList.add('bg-rose-50', 'border-rose-500', 'ring-1', 'ring-rose-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-rose-600', 'border-rose-600', 'text-white');
+                    textEl.classList.add('text-rose-950', 'font-semibold');
+                } else {
+                    // Dim unselected non-correct options
+                    button.classList.add('bg-slate-50/40', 'border-slate-200/70', 'opacity-60');
+                }
+            });
+
+            // Reveal explanation box immediately
+            const expBox = document.getElementById(`exp-box-${qId}`);
+            const expStatus = document.getElementById(`exp-status-${qId}`);
+            expBox.classList.remove('hidden');
+
+            if (isCorrect) {
+                expBox.classList.add('bg-emerald-50/80', 'border-emerald-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-emerald-700';
+                expStatus.innerHTML = `<span>✅ સાચો જવાબ!</span>`;
+            } else {
+                expBox.classList.add('bg-rose-50/80', 'border-rose-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-rose-700';
+                expStatus.innerHTML = `<span>❌ ખોટો જવાબ! સાચો જવાબ: <span class="underline">${escapeHtml(qObj.answer)}</span></span>`;
+            }
+        }
+
+        function handleOptionSelect(qId, selectedOptIdx) {
+            // Prevent re-answering
+            if (userAnswers[qId]) return;
+
+            const qObj = activeQuestions.find(item => item.id === qId);
+            if (!qObj) return;
+
+            const selectedText = qObj.shuffledOptions[selectedOptIdx];
+            const isCorrect = (selectedText === qObj.answer);
+
+            userAnswers[qId] = {
+                selectedOption: selectedText,
+                isCorrect: isCorrect
+            };
+
+            applyAnsweredCardUI(qId, selectedOptIdx);
+            updateStatsAndFilters();
+            saveQuizState();
+        }
+
+        function updateStatsAndFilters() {
+            const total = activeQuestions.length;
+            let right = 0;
+            let wrong = 0;
+
+            Object.values(userAnswers).forEach(ans => {
+                if (ans.isCorrect) right++;
+                else wrong++;
+            });
+
+            const attempted = right + wrong;
+            const unattempted = total - attempted;
+            const percent = total > 0 ? Math.round((right / total) * 100) : 0;
+
+            document.getElementById('stat-total').textContent = total;
+            document.getElementById('stat-attempted').textContent = attempted;
+            document.getElementById('stat-right').textContent = right;
+            document.getElementById('stat-wrong').textContent = wrong;
+
+            document.getElementById('filter-all').textContent = `બધા (${total})`;
+            document.getElementById('filter-unattempted').textContent = `બાકી (${unattempted})`;
+            document.getElementById('filter-right').textContent = `સાચા (${right})`;
+            document.getElementById('filter-wrong').textContent = `ખોટા (${wrong})`;
+
+            document.getElementById('progress-bar').style.width = `${(attempted / total) * 100}%`;
+
+            document.getElementById('res-right').textContent = right;
+            document.getElementById('res-wrong').textContent = wrong;
+            document.getElementById('res-unattempted').textContent = unattempted;
+            document.getElementById('res-percent').textContent = `${percent}%`;
+        }
+
+        function setFilter(filterType, shouldSave = true) {
+            currentFilter = filterType;
+
+            // Update active button styling
+            const filterIds = ['all', 'unattempted', 'right', 'wrong'];
+            filterIds.forEach(type => {
+                const btn = document.getElementById(`filter-${type}`);
+                if (type === filterType) {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap';
+                } else {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap';
+                }
+            });
+
+            applyFilterVisibility();
+            if (shouldSave) {
+                saveQuizState();
+            }
+        }
+
+        function applyFilterVisibility() {
+            const cards = document.querySelectorAll('.question-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const status = card.dataset.status;
+                if (currentFilter === 'all' || status === currentFilter) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            const emptyMsg = document.getElementById('empty-filter-msg');
+            if (visibleCount === 0) {
+                emptyMsg.classList.remove('hidden');
+            } else {
+                emptyMsg.classList.add('hidden');
+            }
+        }
+
+        function scrollToResult() {
+            document.getElementById('result-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function reviewFiltered(type) {
+            setFilter(type);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        window.addEventListener('DOMContentLoaded', initQuiz);
+    </script>
+    <script id="gk-nav-script">
+        (() => {
+            const CURRENT_TEST = 9;
+            const GU_DIGITS = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
+            const toGu = (n) => String(n).replace(/\d/g, d => GU_DIGITS[d]);
+
+            const navBar = document.getElementById('gk-nav-bar');
+            const strip = document.getElementById('gk-nav-strip');
+            const drawer = document.getElementById('gk-nav-drawer');
+            const drawerBtn = document.getElementById('gk-nav-drawer-btn');
+            const drawerClose = document.getElementById('gk-nav-drawer-close');
+            const drawerArrow = document.getElementById('gk-nav-drawer-arrow');
+
+            function centerActivePill() {
+                if (!strip) return;
+                const active = strip.querySelector('[data-active="true"]');
+                if (!active) return;
+                const targetLeft = active.offsetLeft - (strip.clientWidth / 2) + (active.clientWidth / 2);
+                strip.scrollLeft = Math.max(0, targetLeft);
+            }
+
+            function setDrawerOpen(open) {
+                if (!drawer || !drawerBtn) return;
+                drawer.classList.toggle('hidden', !open);
+                drawerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (drawerArrow) drawerArrow.textContent = open ? '▴' : '▾';
+                if (open) updateNavProgress();
+            }
+
+            function updateNavProgress() {
+                for (let i = 1; i <= 27; i++) {
+                    let answered = 0;
+                    let total = 0;
+                    try {
+                        const raw = localStorage.getItem('gk_quiz_state_test_' + i);
+                        if (raw) {
+                            const data = JSON.parse(raw);
+                            if (data && data.userAnswers) {
+                                answered = Object.keys(data.userAnswers).length;
+                            }
+                            if (data && typeof data.totalQuestions === 'number') {
+                                total = data.totalQuestions;
+                            }
+                        }
+                    } catch (e) {}
+
+                    const pillDot = document.querySelector(`[data-pill-dot="${i}"]`);
+                    if (pillDot) {
+                        pillDot.classList.toggle('hidden', answered === 0);
+                    }
+
+                    const card = document.querySelector(`[data-drawer-test="${i}"]`);
+                    const statusEl = document.querySelector(`[data-drawer-status="${i}"]`);
+                    if (!card || !statusEl) continue;
+
+                    if (i === CURRENT_TEST) {
+                        statusEl.textContent = answered > 0 && total > 0
+                            ? `સક્રિય • ${toGu(answered)}/${toGu(total)}`
+                            : 'સક્રિય';
+                        continue;
+                    }
+
+                    card.classList.remove(
+                        'bg-slate-50', 'text-slate-700', 'border-slate-200/80',
+                        'bg-amber-50', 'text-amber-900', 'border-amber-200',
+                        'bg-emerald-50', 'text-emerald-900', 'border-emerald-200'
+                    );
+                    statusEl.classList.remove('text-slate-400', 'text-amber-700', 'text-emerald-700');
+
+                    if (answered > 0 && total > 0 && answered >= total) {
+                        card.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
+                        statusEl.classList.add('text-emerald-700');
+                        statusEl.textContent = `✓ ${toGu(answered)}/${toGu(total)}`;
+                    } else if (answered > 0 && total > 0) {
+                        card.classList.add('bg-amber-50', 'text-amber-900', 'border-amber-200');
+                        statusEl.classList.add('text-amber-700');
+                        statusEl.textContent = `${toGu(answered)}/${toGu(total)}`;
+                    } else {
+                        card.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200/80');
+                        statusEl.classList.add('text-slate-400');
+                        statusEl.textContent = 'બાકી';
+                    }
+                }
+            }
+
+            window.gkUpdateNavProgress = updateNavProgress;
+
+            if (drawerBtn) {
+                drawerBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isHidden = drawer && drawer.classList.contains('hidden');
+                    setDrawerOpen(isHidden);
+                });
+            }
+
+            if (drawerClose) {
+                drawerClose.addEventListener('click', () => setDrawerOpen(false));
+            }
+
+            document.addEventListener('click', (e) => {
+                if (drawer && !drawer.classList.contains('hidden') && navBar && !navBar.contains(e.target)) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && drawer && !drawer.classList.contains('hidden')) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    centerActivePill();
+                    updateNavProgress();
+                });
+            } else {
+                centerActivePill();
+                updateNavProgress();
+            }
+        })();
+    </script>
+</body>
+</html>

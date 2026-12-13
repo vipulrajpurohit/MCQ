@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gujarat GK - MCQ Test 20 (પ્રકરણ ૫: પ્રશ્ન 95 થી 194)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Gujarati & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Smooth custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .option-btn {
+            transition: all 0.15s ease-in-out;
+        }
+        .option-btn:not(:disabled):hover {
+            transform: translateY(-1px);
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Common Gujarati Navigation Bar -->
+    <nav id="gk-nav-bar" aria-label="ટેસ્ટ નેવિગેશન" class="relative z-40 bg-slate-50/90 border-b border-slate-200/80 py-3 sm:py-4 px-3 sm:px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200/90 shadow-sm p-3.5 sm:p-4">
+            <!-- Top Row: Title, Active Badge & Quick Navigation Controls -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div class="flex items-center gap-2.5 flex-wrap">
+                    <span class="text-sm sm:text-base font-bold text-slate-900 tracking-tight">📚 ગુજરાત સામાન્ય જ્ઞાન</span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/80 text-indigo-700 text-xs font-bold">ટેસ્ટ ૨૦ / ૨૭</span>
+                </div>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <a href="Test 19.html" title="પાછલા ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>← પાછલો ટેસ્ટ</span></a>
+                    <button type="button" id="gk-nav-drawer-btn" aria-expanded="false" aria-controls="gk-nav-drawer" title="બધા ૨૭ ટેસ્ટની યાદી ખોલો અથવા બંધ કરો" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer whitespace-nowrap">
+                        <span>બધા ટેસ્ટ (૨૭)</span>
+                        <span id="gk-nav-drawer-arrow" aria-hidden="true">▾</span>
+                    </button>
+                    <a href="Test 21.html" title="આગળના ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>આગળનો ટેસ્ટ →</span></a>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrollable Pill Strip -->
+            <div class="relative mt-3 pt-3 border-t border-slate-100">
+                <div id="gk-nav-strip" class="flex items-center gap-2 overflow-x-auto pb-1.5 px-1 scroll-smooth">
+                    <a href="Test 1.html" data-test-num="1" title="ટેસ્ટ ૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧</span><span data-pill-dot="1" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 2.html" data-test-num="2" title="ટેસ્ટ ૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨</span><span data-pill-dot="2" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 3.html" data-test-num="3" title="ટેસ્ટ ૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૩</span><span data-pill-dot="3" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 4.html" data-test-num="4" title="ટેસ્ટ ૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૪</span><span data-pill-dot="4" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 5.html" data-test-num="5" title="ટેસ્ટ ૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૫</span><span data-pill-dot="5" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 6.html" data-test-num="6" title="ટેસ્ટ ૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૬</span><span data-pill-dot="6" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 7.html" data-test-num="7" title="ટેસ્ટ ૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૭</span><span data-pill-dot="7" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 8.html" data-test-num="8" title="ટેસ્ટ ૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૮</span><span data-pill-dot="8" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 9.html" data-test-num="9" title="ટેસ્ટ ૯ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૯</span><span data-pill-dot="9" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="test 10.html" data-test-num="10" title="ટેસ્ટ ૧૦ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૦</span><span data-pill-dot="10" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 11.html" data-test-num="11" title="ટેસ્ટ ૧૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૧</span><span data-pill-dot="11" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 12.html" data-test-num="12" title="ટેસ્ટ ૧૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૨</span><span data-pill-dot="12" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 13.html" data-test-num="13" title="ટેસ્ટ ૧૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૩</span><span data-pill-dot="13" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 14.html" data-test-num="14" title="ટેસ્ટ ૧૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૪</span><span data-pill-dot="14" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 15.html" data-test-num="15" title="ટેસ્ટ ૧૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૫</span><span data-pill-dot="15" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 16.html" data-test-num="16" title="ટેસ્ટ ૧૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૬</span><span data-pill-dot="16" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 17.html" data-test-num="17" title="ટેસ્ટ ૧૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૭</span><span data-pill-dot="17" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 18.html" data-test-num="18" title="ટેસ્ટ ૧૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૮</span><span data-pill-dot="18" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 19.html" data-test-num="19" title="ટેસ્ટ ૧૯ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૯</span><span data-pill-dot="19" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 20.html" data-active="true" data-test-num="20" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૨૦)" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૦</span><span data-pill-dot="20" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-300"></span></a>
+                    <a href="Test 21.html" data-test-num="21" title="ટેસ્ટ ૨૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૧</span><span data-pill-dot="21" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 22.html" data-test-num="22" title="ટેસ્ટ ૨૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૨</span><span data-pill-dot="22" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 23.html" data-test-num="23" title="ટેસ્ટ ૨૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૩</span><span data-pill-dot="23" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 24.html" data-test-num="24" title="ટેસ્ટ ૨૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૪</span><span data-pill-dot="24" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 25.html" data-test-num="25" title="ટેસ્ટ ૨૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૫</span><span data-pill-dot="25" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 26.html" data-test-num="26" title="ટેસ્ટ ૨૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૬</span><span data-pill-dot="26" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 27.html" data-test-num="27" title="ટેસ્ટ ૨૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૭</span><span data-pill-dot="27" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spacious 27-Test Grid Drawer -->
+        <div id="gk-nav-drawer" class="hidden absolute left-3 right-3 sm:left-6 sm:right-6 top-[calc(100%-0.5rem)] z-50 max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b border-slate-100">
+                <div class="flex flex-wrap items-center gap-3">
+                    <span class="text-sm font-bold text-slate-900">કુલ ૨૭ ટેસ્ટમાંથી પસંદ કરો</span>
+                    <div class="flex items-center gap-3 text-[11px] font-medium text-slate-500">
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-indigo-600"></span>સક્રિય</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ચાલુ</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>પૂર્ણ</span>
+                    </div>
+                </div>
+                <button type="button" id="gk-nav-drawer-close" title="યાદી બંધ કરો" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition cursor-pointer">
+                    બંધ કરો ✕
+                </button>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2.5 max-h-[60vh] overflow-y-auto pr-1">
+                <a href="Test 1.html" data-drawer-test="1" title="ટેસ્ટ ૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧</span><span data-drawer-status="1" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 2.html" data-drawer-test="2" title="ટેસ્ટ ૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨</span><span data-drawer-status="2" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 3.html" data-drawer-test="3" title="ટેસ્ટ ૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૩</span><span data-drawer-status="3" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 4.html" data-drawer-test="4" title="ટેસ્ટ ૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૪</span><span data-drawer-status="4" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 5.html" data-drawer-test="5" title="ટેસ્ટ ૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૫</span><span data-drawer-status="5" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 6.html" data-drawer-test="6" title="ટેસ્ટ ૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૬</span><span data-drawer-status="6" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 7.html" data-drawer-test="7" title="ટેસ્ટ ૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૭</span><span data-drawer-status="7" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 8.html" data-drawer-test="8" title="ટેસ્ટ ૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૮</span><span data-drawer-status="8" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 9.html" data-drawer-test="9" title="ટેસ્ટ ૯ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૯</span><span data-drawer-status="9" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="test 10.html" data-drawer-test="10" title="ટેસ્ટ ૧૦ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૦</span><span data-drawer-status="10" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 11.html" data-drawer-test="11" title="ટેસ્ટ ૧૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૧</span><span data-drawer-status="11" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 12.html" data-drawer-test="12" title="ટેસ્ટ ૧૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૨</span><span data-drawer-status="12" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 13.html" data-drawer-test="13" title="ટેસ્ટ ૧૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૩</span><span data-drawer-status="13" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 14.html" data-drawer-test="14" title="ટેસ્ટ ૧૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૪</span><span data-drawer-status="14" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 15.html" data-drawer-test="15" title="ટેસ્ટ ૧૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૫</span><span data-drawer-status="15" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 16.html" data-drawer-test="16" title="ટેસ્ટ ૧૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૬</span><span data-drawer-status="16" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 17.html" data-drawer-test="17" title="ટેસ્ટ ૧૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૭</span><span data-drawer-status="17" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 18.html" data-drawer-test="18" title="ટેસ્ટ ૧૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૮</span><span data-drawer-status="18" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 19.html" data-drawer-test="19" title="ટેસ્ટ ૧૯ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૯</span><span data-drawer-status="19" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 20.html" data-drawer-test="20" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૨૦)" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm transition"><span>ટેસ્ટ ૨૦</span><span data-drawer-status="20" class="text-[11px] font-medium text-indigo-100">સક્રિય</span></a>
+                    <a href="Test 21.html" data-drawer-test="21" title="ટેસ્ટ ૨૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૧</span><span data-drawer-status="21" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 22.html" data-drawer-test="22" title="ટેસ્ટ ૨૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૨</span><span data-drawer-status="22" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 23.html" data-drawer-test="23" title="ટેસ્ટ ૨૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૩</span><span data-drawer-status="23" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 24.html" data-drawer-test="24" title="ટેસ્ટ ૨૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૪</span><span data-drawer-status="24" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 25.html" data-drawer-test="25" title="ટેસ્ટ ૨૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૫</span><span data-drawer-status="25" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 26.html" data-drawer-test="26" title="ટેસ્ટ ૨૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૬</span><span data-drawer-status="26" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 27.html" data-drawer-test="27" title="ટેસ્ટ ૨૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૭</span><span data-drawer-status="27" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Header Banner -->
+    <header class="bg-white border-b border-slate-200 pt-5 pb-4 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+                <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold mb-1.5">
+                    <span>📚 ગુજરાત સામાન્ય જ્ઞાન (ટેસ્ટ ૨૦)</span>
+                </div>
+                <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                    ૫. જાહેર વહીવટ અને સરકારી કામકાજ (પ્રશ્ન 95 થી 194)
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+                    દરેક રિફ્રેશ પર પ્રશ્નો અને વિકલ્પોનો ક્રમ બદલાશે • વિકલ્પ પર ક્લિક કરતા જ સાચો જવાબ અને સમજૂતી મળશે
+                </p>
+            </div>
+            <div class="flex items-center gap-2 self-start sm:self-center">
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Score & Filter Bar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm px-4 py-2.5">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+            <!-- Live Score Counters -->
+            <div class="flex items-center justify-between md:justify-start gap-2 sm:gap-4 text-xs sm:text-sm">
+                <div class="flex items-center gap-1.5 bg-slate-100 px-2.5 py-1.5 rounded-lg font-medium text-slate-700">
+                    <span>કુલ:</span>
+                    <span id="stat-total" class="font-bold text-slate-900">100</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-blue-50 px-2.5 py-1.5 rounded-lg font-medium text-blue-700">
+                    <span>આપેલ:</span>
+                    <span id="stat-attempted" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-emerald-50 px-2.5 py-1.5 rounded-lg font-medium text-emerald-700">
+                    <span>સાચા:</span>
+                    <span id="stat-right" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-rose-50 px-2.5 py-1.5 rounded-lg font-medium text-rose-700">
+                    <span>ખોટા:</span>
+                    <span id="stat-wrong" class="font-bold">0</span>
+                </div>
+            </div>
+
+            <!-- Filter Buttons & Result Scroll -->
+            <div class="flex items-center justify-between md:justify-end gap-1.5 overflow-x-auto pb-0.5 md:pb-0">
+                <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap">
+                    બધા (100)
+                </button>
+                <button onclick="setFilter('unattempted')" id="filter-unattempted" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    બાકી (100)
+                </button>
+                <button onclick="setFilter('right')" id="filter-right" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    સાચા (0)
+                </button>
+                <button onclick="setFilter('wrong')" id="filter-wrong" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    ખોટા (0)
+                </button>
+                <button onclick="scrollToResult()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-100 text-amber-800 hover:bg-amber-200 transition cursor-pointer whitespace-nowrap">
+                    પરિણામ જુઓ ↓
+                </button>
+            </div>
+        </div>
+        <!-- Thin Progress Bar -->
+        <div class="max-w-4xl mx-auto mt-2 bg-slate-100 h-1.5 rounded-full overflow-hidden">
+            <div id="progress-bar" class="bg-indigo-600 h-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+    </div>
+
+    <!-- Main Quiz Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6">
+        <div id="quiz-container" class="space-y-5">
+            <!-- Questions will be dynamically injected here -->
+        </div>
+
+        <!-- Empty Filter Message -->
+        <div id="empty-filter-msg" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <p class="text-slate-500 text-base font-medium">આ વિભાગમાં હાલ કોઈ પ્રશ્ન નથી.</p>
+            <button onclick="setFilter('all')" class="mt-3 px-4 py-2 rounded-xl bg-indigo-50 text-indigo-700 text-sm font-semibold hover:bg-indigo-100 transition cursor-pointer">
+                બધા પ્રશ્નો જુઓ
+            </button>
+        </div>
+
+        <!-- Final Result Summary Card -->
+        <section id="result-section" class="mt-10 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">📊 ટેસ્ટ પરિણામ સારાંશ</h2>
+                    <p class="text-sm text-slate-500 mt-1">ટેસ્ટ ૨૦ • જાહેર વહીવટ અને સરકારી કામકાજ (પ્રશ્ન 95 થી 194)</p>
+                </div>
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-6">
+                <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-slate-500">કુલ પ્રશ્નો</div>
+                    <div class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">100</div>
+                </div>
+                <div class="bg-emerald-50 border border-emerald-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-emerald-700">સાચા જવાબ</div>
+                    <div id="res-right" class="text-2xl sm:text-3xl font-bold text-emerald-700 mt-1">0</div>
+                </div>
+                <div class="bg-rose-50 border border-rose-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-rose-700">ખોટા જવાબ</div>
+                    <div id="res-wrong" class="text-2xl sm:text-3xl font-bold text-rose-700 mt-1">0</div>
+                </div>
+                <div class="bg-indigo-50 border border-indigo-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-indigo-700">ટકાવારી (%)</div>
+                    <div id="res-percent" class="text-2xl sm:text-3xl font-bold text-indigo-700 mt-1">0%</div>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100 text-sm text-slate-600">
+                <div>બાકી રહેલા પ્રશ્નો: <span id="res-unattempted" class="font-bold text-slate-900">100</span></div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="reviewFiltered('right')" class="px-3.5 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-semibold text-xs transition cursor-pointer">
+                        સાચા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('wrong')" class="px-3.5 py-1.5 rounded-lg bg-rose-50 text-rose-700 hover:bg-rose-100 font-semibold text-xs transition cursor-pointer">
+                        ખોટા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('all')" class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold text-xs transition cursor-pointer">
+                        બધા પ્રશ્નો પર જાઓ ↑
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500 mt-8">
+        ગુજરાત સામાન્ય જ્ઞાન પ્રશ્નોત્તરી શ્રેણી • ટેસ્ટ ૨૦ (પ્રકરણ ૫: પ્રશ્ન 95 થી 194)
+    </footer>
+
+    <!-- Quiz Data & Logic -->
+    <script>
+        // Complete verbatim dataset: Chapter 5 (Q. 95 to 194)
+        const RAW_QUESTIONS = [
+            {
+                id: 95,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 95",
+                q: "રાષ્ટ્રપતિના પદ માટે ઉમેદવારી નોંધાવનાર વ્યક્તિના આવેદનપત્રમાં કેટલી દરખાસ્તો હોવી જોઈએ ?",
+                options: ["20", "50", "70", "100"],
+                answer: "50",
+                explanation: "રાષ્ટ્રપતિ અને ઉપરાષ્ટ્રપતિ ચૂંટણી અધિનિયમના સુધારા મુજબ રાષ્ટ્રપતિ પદના ઉમેદવારના નામાંકન પત્રમાં મતદાર મંડળના ઓછામાં ઓછા '50' સભ્યો દરખાસ્ત કરનાર (Proposers) તરીકે હોવા જરૂરી છે."
+            },
+            {
+                id: 96,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 96",
+                q: "રાષ્ટ્રપતિના પદ માટે ઉમેદવારી નોંધાવનાર વ્યક્તિના આવેદનપત્રમાં કેટલા ટેકેદારોની સહી કરેલી હોવી જોઈએ ?",
+                options: ["50", "35", "70", "100"],
+                answer: "50",
+                explanation: "50 દરખાસ્ત કરનારા ઉપરાંત મતદાર મંડળના અન્ય ઓછામાં ઓછા '50' સભ્યોની ટેકેદારો (Seconders) તરીકે સહી હોવી ફરજિયાત છે."
+            },
+            {
+                id: 97,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 97",
+                q: "રાષ્ટ્રપતિના પદ માટે ઉમેદવારી નોંધાવનાર વ્યક્તિને ભારતીય રિઝર્વ બેન્કમાં કેટલી રાશિ જમા કરાવવી જરૂરી છે?",
+                options: ["20,000", "15,000", "30,000", "50,000"],
+                answer: "15,000",
+                explanation: "રાષ્ટ્રપતિ પદની ચૂંટણી લડનાર ઉમેદવારે ભારતીય રિઝર્વ બેંક અથવા સરકારી તિજોરીમાં રૂ. '15,000' સિક્યોરિટી ડિપોઝિટ તરીકે જમા કરાવવા જરૂરી છે."
+            },
+            {
+                id: 98,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 98",
+                q: "કેટલા દિવસની નોટિસ બાદ સંસદના ગમે તે ગૃહમાં 1/4 સભ્યોની સહી દ્વારા મહાભિયોગનો પ્રસ્તાવ રજૂ થાય છે?",
+                options: ["10 દિવસ", "20 દિવસ", "14 દિવસ", "30 દિવસ"],
+                answer: "14 દિવસ",
+                explanation: "ભારતીય સંવિધાનના અનુચ્છેદ 61 મુજબ રાષ્ટ્રપતિ સામે બંધારણના ભંગ બદલ મહાભિયોગ પ્રસ્તાવ રજૂ કરતા પહેલાં તેમને ઓછામાં ઓછા '14 દિવસ' અગાઉ લેખિત નોટિસ આપવી જરૂરી છે."
+            },
+            {
+                id: 99,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 99",
+                q: "રાષ્ટ્રપતિ અને ઉપરાષ્ટ્રપતિની ચૂંટણી અંગેના વિવાદો સંભાળવાની સત્તા માત્ર કોને મળેલી છે ?",
+                options: ["સુપ્રીમ કોર્ટ", "સાંસદ", "વડાપ્રધાન", "ઉપરોક્ત એકપણ નહિં"],
+                answer: "સુપ્રીમ કોર્ટ",
+                explanation: "સંવિધાનના અનુચ્છેદ 71 મુજબ રાષ્ટ્રપતિ અથવા ઉપરાષ્ટ્રપતિની ચૂંટણી સંબંધિત તમામ શંકાઓ અને વિવાદોની તપાસ અને નિર્ણય કરવાની અનન્ય સત્તા માત્ર ભારતની 'સુપ્રીમ કોર્ટ' (સર્વોચ્ચ અદાલત)ને મળેલી છે."
+            },
+            {
+                id: 100,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 100",
+                q: "રાષ્ટ્રપતિની જગ્યા ખાલી પડતા કેટલા સમયની અંદર ચૂંટણી દ્વારા નવા રાષ્ટ્રપતિની નિમણૂક કરી દેવી જોઈએ ?",
+                options: ["1 મહિનો", "2 મહિના", "3 મહિના", "6 મહિના"],
+                answer: "6 મહિના",
+                explanation: "અનુચ્છેદ 62 મુજબ રાષ્ટ્રપતિના અવસાન, રાજીનામા કે પદચ્યુતિને કારણે પદ ખાલી પડે તો ખાલી પડ્યાની તારીખથી '6 મહિના'ની અંદર ચૂંટણી યોજી નવા રાષ્ટ્રપતિની નિમણૂક કરવી ફરજિયાત છે."
+            },
+            {
+                id: 101,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 101",
+                q: "રાષ્ટ્રપતિની ગેરહાજરીમાં કોણ હોદ્દો સંભાળે છે?",
+                options: ["વિધાનસભાના અધ્યક્ષ", "મુખ્ય મંત્રી", "ઉપરાષ્ટ્રપતિ", "નાણાપ્રધાન"],
+                answer: "ઉપરાષ્ટ્રપતિ",
+                explanation: "અનુચ્છેદ 65 મુજબ રાષ્ટ્રપતિની ગેરહાજરી, માંદગી કે અવસાનના સંજોગોમાં ભારતના 'ઉપરાષ્ટ્રપતિ' કાર્યકારી રાષ્ટ્રપતિ તરીકે તેમનો હોદ્દો સંભાળે છે."
+            },
+            {
+                id: 102,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 102",
+                q: "રાષ્ટ્રપતિની ગેરહાજરીમાં જો ઉપરાષ્ટ્રપતિ હોદ્દો સંભાળી શકે તેમ ના હોય તો કોણ હોદ્દો સંભાળી શકે છે ?",
+                options: ["સ્પીકર", "મુખ્યમંત્રી", "કોઈપણ ન્યાયાધીશ", "સુપ્રીમ કોર્ટના મુખ્ય ન્યાયાધીશ"],
+                answer: "સુપ્રીમ કોર્ટના મુખ્ય ન્યાયાધીશ",
+                explanation: "રાષ્ટ્રપતિ અને ઉપરાષ્ટ્રપતિ બંનેના પદ એકસાથે ખાલી હોય ત્યારે 'સુપ્રીમ કોર્ટના મુખ્ય ન્યાયાધીશ' (Chief Justice of India) કાર્યકારી રાષ્ટ્રપતિ તરીકે ફરજ બજાવે છે."
+            },
+            {
+                id: 103,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 103",
+                q: "1969માં રાષ્ટ્રપતિ શ્રી ડૉ. ઝાકીર હુસેનનું મૃત્યુ થતા કયા ઉપરાષ્ટ્રપતિએ તેમનો કાર્યભાર સંભાળ્યો હતો?",
+                options: ["શ્રી ડૉ. વી. વી. ગિરિ", "શ્રી ડૉ. સર્વપલ્લી રાધાકૃષ્ણન", "શ્રી બી. ડી. જત્તી", "શ્રી એમ. હિદાયતુલ્લાહ"],
+                answer: "શ્રી ડૉ. વી. વી. ગિરિ",
+                explanation: "મે 1969માં રાષ્ટ્રપતિ ડૉ. ઝાકીર હુસેનનું અવસાન થતાં તત્કાલીન ઉપરાષ્ટ્રપતિ 'શ્રી ડૉ. વી. વી. ગિરિ'એ કાર્યકારી રાષ્ટ્રપતિ તરીકે કાર્યભાર સંભાળ્યો હતો."
+            },
+            {
+                id: 104,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 104",
+                q: "સુપ્રીમ કોર્ટના કયા ન્યાયાધીશે 20-7-69 થી 24-8-69 સુધી રાષ્ટ્રપતિનો કાર્યભાર સંભાળ્યો હતો ?",
+                options: ["ડૉ. વી. વી. ગીરી", "શ્રી જ્ઞાની ઝૈલસિંહ", "શ્રી બી. ડી. જત્તી", "શ્રી એમ. હિદાયતુલ્લાહ"],
+                answer: "શ્રી એમ. હિદાયતુલ્લાહ",
+                explanation: "વી. વી. ગિરિએ રાષ્ટ્રપતિ પદની ચૂંટણી લડવા રાજીનામું આપતાં તત્કાલીન મુખ્ય ન્યાયાધીશ 'શ્રી એમ. હિદાયતુલ્લાહ'એ 20 જુલાઈ, 1969 થી 24 ઓગસ્ટ, 1969 સુધી કાર્યકારી રાષ્ટ્રપતિ તરીકે ફરજ બજાવી હતી."
+            },
+            {
+                id: 105,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 105",
+                q: "રાષ્ટ્રપતિનું સ્થાન માત્ર બંધારણીય વડા તરીકે ઔપચારિક છે છતાં કઈ અંતિમ સત્તાઓ તેમનામાં જ સ્થાપિત કરી શકાય ?",
+                options: ["વહીવટી", "વૈધાનિક", "ન્યાયિક", "ઉપરોક્ત ત્રણેય"],
+                answer: "ઉપરોક્ત ત્રણેય",
+                explanation: "સંઘ સરકારની તમામ કારોબારી ('વહીવટી'), કાયદાકીય મંજૂરી ('વૈધાનિક') અને દયા/માફી ('ન્યાયિક') એમ 'ઉપરોક્ત ત્રણેય' પ્રકારની અંતિમ સત્તાઓ બંધારણીય રીતે રાષ્ટ્રપતિમાં નિહિત છે."
+            },
+            {
+                id: 106,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 106",
+                q: "વડાપ્રધાનની નિમણૂક કોણ કરી શકે છે ?",
+                options: ["રાષ્ટ્રપતિ", "ઉપરાષ્ટ્રપતિ", "મુખ્ય ન્યાયાધીશ", "સૌથી સિનિયર ન્યાયાધીશ"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "ભારતીય સંવિધાનના અનુચ્છેદ 75(1) મુજબ લોકસભામાં બહુમતી ધરાવતા પક્ષ કે ગઠબંધનના નેતાની 'રાષ્ટ્રપતિ' દ્વારા વડાપ્રધાન તરીકે નિમણૂક કરવામાં આવે છે."
+            },
+            {
+                id: 107,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 107",
+                q: "સંસદ શાની બનેલી છે ?",
+                options: ["લોકસભા", "રાજ્યસભા", "રાષ્ટ્રપતિ", "ઉપરોક્ત ત્રણેય"],
+                answer: "ઉપરોક્ત ત્રણેય",
+                explanation: "અનુચ્છેદ 79 મુજબ ભારતની સંસદ 'રાષ્ટ્રપતિ', 'રાજ્યસભા' (ઉપલું ગૃહ) અને 'લોકસભા' (નીચલું ગૃહ) એમ 'ઉપરોક્ત ત્રણેય' અંગોની બનેલી છે."
+            },
+            {
+                id: 108,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 108",
+                q: "નાણાકીય બિલો માત્ર કોની પૂર્વમંજૂરીથી જ રજૂ થાય છે?",
+                options: ["નાણામંત્રી", "અધ્યક્ષ", "ઉપરાષ્ટ્રપતિ", "રાષ્ટ્રપતિ"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "અનુચ્છેદ 110 અને 117 મુજબ કોઈપણ નાણાકીય ખરડો (Money Bill) માત્ર 'રાષ્ટ્રપતિ'ની પૂર્વમંજૂરી/ભલામણથી જ સૌપ્રથમ લોકસભામાં રજૂ કરી શકાય છે."
+            },
+            {
+                id: 109,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 109",
+                q: "રાજ્યસભામાં 12 સભ્યો અને લોકસભાના 2 એંગ્લો ઈન્ડિયન સભ્યોની નિમણૂંક કોણે કરવાની હોય છે ?",
+                options: ["સંસદ અધ્યક્ષ", "ગવર્નર", "રાષ્ટ્રપતિ", "ન્યાયાધીશ"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "સાહિત્ય, વિજ્ઞાન, કલા અને સમાજસેવાના ક્ષેત્રમાંથી રાજ્યસભામાં 12 સભ્યોની નિમણૂક (અને અગાઉ લોકસભામાં 2 એંગ્લો-ઈન્ડિયન સભ્યોની નિમણૂક) 'રાષ્ટ્રપતિ' દ્વારા કરવામાં આવતી હતી."
+            },
+            {
+                id: 110,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 110",
+                q: "S.C. કે H.C. નાં મુખ્ય અને અન્ય ન્યાયાધીશોની નિમણૂક કરવાની સત્તા કોનાં હાથમાં હોય છે ?",
+                options: ["રાષ્ટ્રપતિ", "ઉપરાષ્ટ્રપતિ", "મુખ્યમંત્રી", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "સુપ્રીમ કોર્ટ (S.C.) અને રાજ્યોની હાઈકોર્ટ (H.C.)ના મુખ્ય ન્યાયાધીશ તેમજ અન્ય ન્યાયાધીશોની નિમણૂક કરવાની સત્તા 'રાષ્ટ્રપતિ' પાસે હોય છે."
+            },
+            {
+                id: 111,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 111",
+                q: "દેશમાં કે રાજ્યમાં અસામાન્ય સંજોગોમાં કેટલા પ્રકારની કટોકટી લાદવાની સત્તા રાષ્ટ્રપતિને હોય છે?",
+                options: ["5", "3", "2", "1"],
+                answer: "3",
+                explanation: "ભારતીય સંવિધાનના ભાગ-18 હેઠળ રાષ્ટ્રપતિને અસામાન્ય સંજોગોમાં કુલ '3' પ્રકારની કટોકટી (રાષ્ટ્રીય, રાજ્ય/બંધારણીય અને નાણાકીય કટોકટી) લાદવાની સત્તા આપવામાં આવી છે."
+            },
+            {
+                id: 112,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 112",
+                q: "દેશ કે રાજ્યમાં અસામાન્ય સંજોગોમાં રાષ્ટ્રપતિ કઈ ત્રણ કટોકટી જાહેર કરી શકે છે?",
+                options: ["રાષ્ટ્રીય કટોકટી", "બંધારણીય કટોકટી", "આર્થિક કટોકટી", "ઉપરોક્ત ત્રણેય"],
+                answer: "ઉપરોક્ત ત્રણેય",
+                explanation: "રાષ્ટ્રપતિ અનુચ્છેદ 352 હેઠળ 'રાષ્ટ્રીય કટોકટી', અનુચ્છેદ 356 હેઠળ 'બંધારણીય કટોકટી' (રાષ્ટ્રપતિ શાસન) અને અનુચ્છેદ 360 હેઠળ 'આર્થિક (નાણાકીય) કટોકટી' એમ 'ઉપરોક્ત ત્રણેય' જાહેર કરી શકે છે."
+            },
+            {
+                id: 113,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 113",
+                q: "રાષ્ટ્રપતિ લશ્કરી સત્તાઓમાં ત્રણેય સંરક્ષણ દળોનાં કયા હોદ્દા પર હોય છે?",
+                options: ["સરસેનાધિપતિ", "મેજર જનરલ", "સેના અધ્યક્ષ", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "સરસેનાધિપતિ",
+                explanation: "અનુચ્છેદ 53(2) મુજબ ભારતના રાષ્ટ્રપતિ ભૂમિદળ, નૌકાદળ અને વાયુદળ એમ ત્રણેય સંરક્ષણ દળોના સર્વોચ્ચ સેનાપતિ એટલે કે 'સરસેનાધિપતિ' (Supreme Commander) હોય છે."
+            },
+            {
+                id: 114,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 114",
+                q: "રાષ્ટ્રપતિને કેટલાં પ્રકારનાં વીટો પાવર્સ મળેલાં હોય છે?",
+                options: ["7", "3", "4", "2"],
+                answer: "3",
+                explanation: "અનુચ્છેદ 111 હેઠળ ભારતના રાષ્ટ્રપતિને મુખ્યત્વે '3' પ્રકારના વીટો પાવર્સ મળેલા છે: આત્યંતિક વીટો (Absolute Veto), નિલંબનકારી વીટો (Suspensive Veto) અને પોકેટ વીટો (Pocket Veto)."
+            },
+            {
+                id: 115,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 115",
+                q: "એબ્સોલ્યુટ વિટોમાં સંસદે પસાર કરેલ ખરડા માત્ર કોની સહીથી જ કાયદો બને છે?",
+                options: ["રાજ્યપાલ", "રાષ્ટ્રપતિ", "ગવર્નર", "મુખ્ય સચિવ"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "સંસદના બંને ગૃહો દ્વારા પસાર કરવામાં આવેલો ખરડો જ્યાં સુધી 'રાષ્ટ્રપતિ'ની સહી (સંમતિ) ન મળે ત્યાં સુધી કાયદો બની શકતો નથી."
+            },
+            {
+                id: 116,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 116",
+                q: "ખરડો પુનઃવિચારણા માટે પાછો મોકલવાની સત્તા રાષ્ટ્રપતિને કયા વીટોમાં હોય છે?",
+                options: ["એબ્સોલ્યુટ વીટો", "પોકેટ વીટો", "સસ્પેન્સિવ વીટો", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "સસ્પેન્સિવ વીટો",
+                explanation: "નાણાકીય ખરડા સિવાયના સામાન્ય ખરડાને સંસદમાં પુનઃવિચારણા માટે પરત મોકલવાની સત્તા રાષ્ટ્રપતિને 'સસ્પેન્સિવ વીટો' (નિલંબનકારી વીટો) હેઠળ મળેલી છે."
+            },
+            {
+                id: 117,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 117",
+                q: "સંસદમાંથી પસાર થયેલ બિલ અથવા ખરડાને કોઈ પણ કાર્યવાહી કર્યા વિના પોતાની પાસે મૂકી રાખવાની સત્તા રાષ્ટ્રપતિને કયા વીટોમાં મળે છે ?",
+                options: ["પોકેટ વીટો", "સોકેટ વીટો", "ડીફ્યુઝિવ વીટો", "સસ્પેન્ડેડ વીટો"],
+                answer: "પોકેટ વીટો",
+                explanation: "ખરડા પર ન તો સંમતિ આપવી, ન તો અસંમતિ આપવી કે ન તો પરત મોકલવો, પરંતુ અનિશ્ચિત સમય સુધી પોતાની પાસે અનામત રાખવાની સત્તા 'પોકેટ વીટો' કહેવાય છે (1986માં જ્ઞાની ઝૈલસિંહે પોસ્ટલ બિલ પર વાપર્યો હતો)."
+            },
+            {
+                id: 118,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 118",
+                q: "રાજ્ય વિધાનગૃહમાંથી પસાર થયેલ બિલને પાસ કરવું કે પુનઃવિચારણા માટે પાછું મોકલવાની સત્તા રાષ્ટ્રપતિને કયા વીટોમાં મળેલી હોય છે ?",
+                options: ["પ્રેસિડેન્ટલ વીટો ફોર ધ બીલ એક્સેસ", "પ્રેસિડેન્ટસ રીચેકીંગ બીલ", "પ્રેસિડેન્ટલ વીટો ઓવર સ્ટેટ લેજીસ્લેટીવ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "પ્રેસિડેન્ટલ વીટો ઓવર સ્ટેટ લેજીસ્લેટીવ",
+                explanation: "અનુચ્છેદ 200 અને 201 મુજબ રાજ્યપાલ દ્વારા રાષ્ટ્રપતિની વિચારણા માટે અનામત રખાયેલા રાજ્ય વિધાનસભાના ખરડા પર નિર્ણય લેવાની સત્તાને 'પ્રેસિડેન્ટલ વીટો ઓવર સ્ટેટ લેજીસ્લેટીવ' કહેવાય છે."
+            },
+            {
+                id: 119,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 119",
+                q: "બાબા સાહેબનાં કહ્યા પ્રમાણે રાષ્ટ્રપતિ રાષ્ટ્રનાં વડા અને ભારતનું રાષ્ટ્ર બહાર પ્રતિનિધિત્વ કરનાર છે પણ કયા તંત્રનાં વડા નથી ?",
+                options: ["સમાજ સુધારણા અને આરોગ્ય તંત્ર", "વહીવટી તંત્ર", "ફોજદારી તંત્ર", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "વહીવટી તંત્ર",
+                explanation: "ડૉ. બાબાસાહેબ આંબેડકરના શબ્દોમાં રાષ્ટ્રપતિ રાષ્ટ્રના વડા છે, પરંતુ 'વહીવટી તંત્ર'ના વડા નથી (કારણ કે વહીવટની વાસ્તવિક સત્તા વડાપ્રધાન અને મંત્રીમંડળ પાસે છે)."
+            },
+            {
+                id: 120,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 120",
+                q: "રાષ્ટ્રપતિ અનુ. 74 મુજબ કોની સલાહ કે સહાય વિના પોતાની ફરજ બજાવી શકતા નથી ?",
+                options: ["વડાપ્રધાન", "પ્રધાન મંડળ", "ઉપરોક્ત બંને", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "ઉપરોક્ત બંને",
+                explanation: "સંવિધાનના અનુચ્છેદ 74 મુજબ રાષ્ટ્રપતિને તેમના કાર્યોમાં સહાય અને સલાહ આપવા માટે 'વડાપ્રધાન'ના વડપણ હેઠળનું 'પ્રધાન મંડળ' રહેશે, જેની સલાહ મુજબ રાષ્ટ્રપતિ કાર્ય કરે છે."
+            },
+            {
+                id: 121,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 121",
+                q: "1975 માં તત્કાલિન વડાપ્રધાન શ્રીમતી ઈન્દિરા ગાંધીએ પ્રધાનમંડળને વિશ્વાસમાં લીધા વિના જ આંતરિક ગરબડનાં કારણે રાષ્ટ્રીય કટોકટીની ઘોષણા કરવાની સલાહ કયા રાષ્ટ્રપતિને આપી હતી?",
+                options: ["શ્રી અહેસાન અલી", "શ્રી ફકરૂદ્દીન અલી અહેમદ", "શ્રી એમ. હિદાયતુલ્લાહ", "શ્રી વી.વી. ગિરિ"],
+                answer: "શ્રી ફકરૂદ્દીન અલી અહેમદ",
+                explanation: "25 જૂન, 1975ના રોજ તત્કાલીન રાષ્ટ્રપતિ 'શ્રી ફકરૂદ્દીન અલી અહેમદ' દ્વારા આંતરિક અશાંતિના નામે રાષ્ટ્રીય કટોકટીની જાહેરાત કરવામાં આવી હતી."
+            },
+            {
+                id: 122,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 122",
+                q: "રાષ્ટ્રપતિ પ્રધાનમંડળની સલાહ વગર કેટલા સંજોગોમાં કામ કરી શકે છે?",
+                options: ["1", "5", "3", "2"],
+                answer: "2",
+                explanation: "પુસ્તકની વિગતો મુજબ ખાસ પરિસ્થિતિઓમાં (જેમ કે ત્રિશંકુ લોકસભામાં વડાપ્રધાનની નિમણૂક અને બહુમતી ગુમાવનાર સરકારનું વિસર્જન) રાષ્ટ્રપતિ મુખ્યત્વે '2' સંજોગોમાં સ્વવિવેકથી કામ કરી શકે છે."
+            },
+            {
+                id: 123,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 123",
+                q: "જો લોકસભામાં સ્પષ્ટ બહુમતી ધરાવનાર પક્ષનો અભાવ હોય અથવા ચાલુ કાર્યકાળ દરમિયાન જ વડાપ્રધાનનું મૃત્યુ થાય અને કોઈ યોગ્ય આગેવાન ના મળે તો વડાપ્રધાનની નિમણૂક કરવાની સત્તા કોને હોય છે ?",
+                options: ["રાષ્ટ્રપતિ", "રાજ્યપાલ", "મહાસચિવ", "ઉપરાષ્ટ્રપતિ"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "આવા અસામાન્ય સંજોગોમાં 'રાષ્ટ્રપતિ' પોતાની વિવેકબુદ્ધિનો ઉપયોગ કરીને સૌથી મોટા પક્ષ કે ગઠબંધનના નેતાની વડાપ્રધાન તરીકે નિમણૂક કરી શકે છે."
+            },
+            {
+                id: 124,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 124",
+                q: "લોકસભામાં કેવાં પક્ષનાં પ્રધાનમંડળને બરતરફ કરવાની સત્તા રાષ્ટ્રપતિને હોય છે?",
+                options: ["અપૂરતા ઉમેદવારો સાથે આવેલ પક્ષ", "યોગ્ય ઉમેદવારને રજૂ કરવામાં વિલંબ કરતો પક્ષ", "બહુમતી પુરવાર કરવામાં નિષ્ફળ ગયેલ પક્ષ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "બહુમતી પુરવાર કરવામાં નિષ્ફળ ગયેલ પક્ષ",
+                explanation: "જો શાસક પક્ષ લોકસભામાં 'બહુમતી પુરવાર કરવામાં નિષ્ફળ ગયેલ પક્ષ' સાબિત થાય અને રાજીનામું ન આપે, તો રાષ્ટ્રપતિ તે પ્રધાનમંડળને બરતરફ કરી શકે છે."
+            },
+            {
+                id: 125,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 125",
+                q: "લોકસભામાં પ્રધાનમંડળ પોતાનું શું ગુમાવતા લોકસભાનું વિસર્જન કરવાની સત્તા રાષ્ટ્રપતિને હોય છે?",
+                options: ["બહુમતિ", "પૂરતા ઉમેદવાર", "પોતાના વિસ્તારનાં મત", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "બહુમતિ",
+                explanation: "લોકસભામાં પ્રધાનમંડળ પોતાની 'બહુમતિ' (વિશ્વાસ) ગુમાવી બેસે અને વૈકલ્પિક સરકાર રચવાની શક્યતા ન હોય ત્યારે રાષ્ટ્રપતિ લોકસભાનું વિસર્જન કરી નવી ચૂંટણીનો આદેશ આપી શકે છે."
+            },
+            {
+                id: 126,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 126",
+                q: "વડાપ્રધાનની ફરજ પ્રમાણે તેમણે કોને રાષ્ટ્રનાં વહીવટ અંગેનાં પ્રધાન મંડળનાં તમામ નિર્ણયો અને વિધિવિધાનો માટેનાં તમામ પ્રસ્તાવોથી માહિતગાર રાખવાના હોય છે?",
+                options: ["રાજ્યપાલ", "રાષ્ટ્રપતિ", "સચિવ", "મુખ્યમંત્રી"],
+                answer: "રાષ્ટ્રપતિ",
+                explanation: "સંવિધાનના અનુચ્છેદ 78 મુજબ વડાપ્રધાનની બંધારણીય ફરજ છે કે તેમણે મંત્રીમંડળના તમામ નિર્ણયો અને કાયદાકીય પ્રસ્તાવોથી 'રાષ્ટ્રપતિ'ને વાકેફ રાખવા."
+            },
+            {
+                id: 127,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 127",
+                q: "રાષ્ટ્રપતિ તરફથી કોઈ માહિતીની માંગણી થાય તો તે કોણે પૂરી પાડવાની રહે છે ?",
+                options: ["ગવર્નર", "રાજ્યપાલ", "મુખ્યમંત્રી", "વડાપ્રધાન"],
+                answer: "વડાપ્રધાન",
+                explanation: "અનુચ્છેદ 78(ખ) મુજબ સંઘના વહીવટ કે કાયદાકીય પ્રસ્તાવો અંગે રાષ્ટ્રપતિ તરફથી કોઈપણ માહિતી માંગવામાં આવે તો તે 'વડાપ્રધાન' દ્વારા પૂરી પાડવાની રહે છે."
+            },
+            {
+                id: 128,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 128",
+                q: "શ્રી ડૉ. રાજેન્દ્ર પ્રસાદ કયા સમયગાળા દરમિયાન રાષ્ટ્રપતિ રહી ચૂક્યા છે ?",
+                options: ["14-9-44 થી 26-1-47", "26-1-50 થી 15-5-62", "22-3-49 થી 23-4-52", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "26-1-50 થી 15-5-62",
+                explanation: "ભારતના પ્રથમ રાષ્ટ્રપતિ ડૉ. રાજેન્દ્ર પ્રસાદ '26-1-50 થી 15-5-62' (13 મે, 1962) સુધી સતત બે ટર્મ માટે રાષ્ટ્રપતિ પદે રહ્યા હતા."
+            },
+            {
+                id: 129,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 129",
+                q: "તા. 13-5-62 થી 13-5-67 સુધી ભારતનાં રાષ્ટ્રપતિ કોણ હતાં ?",
+                options: ["શ્રી ડૉ. સર્વપલ્લી રાધાકૃષ્ણન", "શ્રી ડૉ. વી. વી. ગિરિ", "શ્રી નીલમ સંજીવ રેડ્ડી", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "શ્રી ડૉ. સર્વપલ્લી રાધાકૃષ્ણન",
+                explanation: "ભારતના પ્રથમ ઉપરાષ્ટ્રપતિ રહી ચૂકેલા મહાન તત્વજ્ઞાની 'શ્રી ડૉ. સર્વપલ્લી રાધાકૃષ્ણન' 13 મે, 1962 થી 13 મે, 1967 સુધી ભારતના બીજા રાષ્ટ્રપતિ રહ્યા હતા."
+            },
+            {
+                id: 130,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 130",
+                q: "શ્રી ડૉ. સર્વપલ્લી રાધાકૃષ્ણનનાં કાર્યકાળના તુરંત બાદથી 3-5-69 સુધી કોણ ભારતના રાષ્ટ્રપતિ રહી ચૂક્યા છે ?",
+                options: ["શ્રી ડૉ. આર. વેંકટરામન", "શ્રી ડૉ. વી. વી. ગિરિ", "શ્રી ડૉ. ઝાકીર હુસૈન", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી ડૉ. ઝાકીર હુસૈન",
+                explanation: "ડૉ. રાધાકૃષ્ણન બાદ ભારતના પ્રથમ મુસ્લિમ રાષ્ટ્રપતિ 'શ્રી ડૉ. ઝાકીર હુસૈન' 13 મે, 1967 થી 3 મે, 1969 (તેમના નિધન સુધી) રાષ્ટ્રપતિ રહ્યા હતા."
+            },
+            {
+                id: 131,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 131",
+                q: "શ્રી ડૉ. વી. વી. ગિરિ કાર્યકારી રાષ્ટ્રપતિ તરીકે કેટલો સમય સત્તામાં રહ્યા હતાં ?",
+                options: ["3-5-69 થી 20-7-69", "3-5-69 થી 4-5-74", "9-1-70 થી 12-7-76", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "3-5-69 થી 20-7-69",
+                explanation: "ડૉ. ઝાકીર હુસૈનના અવસાન બાદ ઉપરાષ્ટ્રપતિ ડૉ. વી. વી. ગિરિ '3-5-69 થી 20-7-69' સુધી કાર્યકારી રાષ્ટ્રપતિ તરીકે રહ્યા હતા."
+            },
+            {
+                id: 132,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 132",
+                q: "શ્રી ડૉ. વી. વી. ગિરિ બાદ કાર્યકારી રાષ્ટ્રપતિ તરીકે કોણ રાષ્ટ્રપતિ પદ પર હતાં ?",
+                options: ["શ્રી એમ. હિદાયતુલ્લાહ", "શ્રી એફ. એ. અહેમદ", "શ્રી એન. એસ. રેડ્ડી", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી એમ. હિદાયતુલ્લાહ",
+                explanation: "વી. વી. ગિરિએ રાજીનામું આપ્યા બાદ સુપ્રીમ કોર્ટના તત્કાલીન મુખ્ય ન્યાયાધીશ 'શ્રી એમ. હિદાયતુલ્લાહ' કાર્યકારી રાષ્ટ્રપતિ બન્યા હતા."
+            },
+            {
+                id: 133,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 133",
+                q: "શ્રી એમ. હિદાયતુલ્લાહનાં ટૂંકાગાળાનાં કાર્યકાળ બાદ 24-8-69 થી 24-8-74 સુધી કોણ રાષ્ટ્રપતિ પદે આવ્યું હતું ?",
+                options: ["શ્રી સર્વપલ્લી રાધાકૃષ્ણન", "શ્રી ડૉ. ઝાકીર હુસૈન", "શ્રી ડૉ. વી.વી. ગિરિ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી ડૉ. વી.વી. ગિરિ",
+                explanation: "1969ની રાષ્ટ્રપતિ ચૂંટણીમાં વિજયી થઈને 'શ્રી ડૉ. વી.વી. ગિરિ' 24 ઓગસ્ટ, 1969 થી 24 ઓગસ્ટ, 1974 સુધી પૂર્ણકાલીન રાષ્ટ્રપતિ રહ્યા હતા."
+            },
+            {
+                id: 134,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 134",
+                q: "શ્રી ફકરૂદ્દીન અલી અહેમદનો કાર્યકાળ કેટલાં સમયગાળા દરમિયાન હતો ?",
+                options: ["26-11-77 થી 18-5-79", "24-8-74 થી 11-2-77", "12-3-72 થી 19-6-77", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "24-8-74 થી 11-2-77",
+                explanation: "શ્રી ફકરૂદ્દીન અલી અહેમદ '24-8-74 થી 11-2-77' (તેમના અવસાન સુધી) ભારતના પાંચમા રાષ્ટ્રપતિ તરીકે રહ્યા હતા."
+            },
+            {
+                id: 135,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 135",
+                q: "શ્રી ફકરૂદ્દીન અલી અહેમદ બાદ કાર્યકારી રાષ્ટ્રપતિ તરીકે સત્તા પર કોણ હતું?",
+                options: ["શ્રી. બી. ડી. જત્તી", "શ્રી ડૉ. ઝાકીર હુસૈન", "શ્રી રાજેન્દ્રપ્રસાદ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી. બી. ડી. જત્તી",
+                explanation: "ફેબ્રુઆરી 1977માં ફકરૂદ્દીન અલી અહેમદના નિધન બાદ તત્કાલીન ઉપરાષ્ટ્રપતિ 'શ્રી. બી. ડી. જત્તી'એ કાર્યકારી રાષ્ટ્રપતિ તરીકે કાર્યભાર સંભાળ્યો હતો."
+            },
+            {
+                id: 136,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 136",
+                q: "શ્રી નીલમ સંજીવ રેડ્ડીનો રાષ્ટ્રપતિ તરીકેનો કાર્યકાળ કયો હતો ?",
+                options: ["3-7-70 થી 9-2-82", "23-12-76 થી 24-12-81", "25-7-77 થી 25-7-82", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "25-7-77 થી 25-7-82",
+                explanation: "બિનહરીફ ચૂંટાઈ આવનાર એકમાત્ર રાષ્ટ્રપતિ શ્રી નીલમ સંજીવ રેડ્ડી '25-7-77 થી 25-7-82' સુધી ભારતના રાષ્ટ્રપતિ પદે રહ્યા હતા."
+            },
+            {
+                id: 137,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 137",
+                q: "શ્રી નીલમ સંજીવ રેડ્ડી બાદ તા. 25-7-82 થી 25-7-87 સુધી રાષ્ટ્રપતિ પદે સત્તા પર કોણ ફરજ બજાવી રહ્યું હતું?",
+                options: ["શ્રી જ્ઞાની ઝૈલસિંહ", "શ્રી જ્ઞાની ધ્યાનચંદ", "શ્રી વી. વી. ગિરિ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી જ્ઞાની ઝૈલસિંહ",
+                explanation: "ભારતના પ્રથમ શીખ રાષ્ટ્રપતિ 'શ્રી જ્ઞાની ઝૈલસિંહ' 25 જુલાઈ, 1982 થી 25 જુલાઈ, 1987 સુધી ભારતના રાષ્ટ્રપતિ પદે રહ્યા હતા."
+            },
+            {
+                id: 138,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 138",
+                q: "શ્રી આર. વેંકટરામનનો રાષ્ટ્રપતિ તરીકે સત્તાનો સમયગાળો કયો હતો?",
+                options: ["22-2-86 થી 25-12-83", "25-7-87 થી 25-7-92", "1-8-87 થી 31-8-92", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "25-7-87 થી 25-7-92",
+                explanation: "શ્રી રામાસ્વામી વેંકટરામન (આર. વેંકટરામન) '25-7-87 થી 25-7-92' સુધી ભારતના આઠમા રાષ્ટ્રપતિ પદે રહ્યા હતા."
+            },
+            {
+                id: 139,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 139",
+                q: "શ્રી આર. વેંકટરામનનાં કાર્યકાળ બાદથી શ્રી કે. આર. નારાયણનાં કાર્યકાળની વચ્ચે રાષ્ટ્રપતિની ફરજ કોણે બજાવી હતી?",
+                options: ["શ્રી વી. વી. ગિરિ", "શ્રી સર્વપલ્લી રાધાકૃષ્ણન", "શ્રી શંકરદયાળ શર્મા", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી શંકરદયાળ શર્મા",
+                explanation: "આર. વેંકટરામન અને કે. આર. નારાયણન વચ્ચે 1992 થી 1997 દરમિયાન 'શ્રી શંકરદયાળ શર્મા'એ ભારતના નવમા રાષ્ટ્રપતિ તરીકે ફરજ બજાવી હતી."
+            },
+            {
+                id: 140,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 140",
+                q: "શ્રી કે. આર. નારાયણનનો રાષ્ટ્રપતિ પદ પરનો સમયગાળો કયો હતો?",
+                options: ["12-2-96 થી 27-2-01", "25-7-97 થી 25-7-02", "03-3-93 થી 3-3-01", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "25-7-97 થી 25-7-02",
+                explanation: "ભારતના પ્રથમ દલિત રાષ્ટ્રપતિ શ્રી કે. આર. નારાયણન '25-7-97 થી 25-7-02' સુધી રાષ્ટ્રપતિ પદે રહ્યા હતા."
+            },
+            {
+                id: 141,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 141",
+                q: "શ્રી ડૉ. એ.પી.જે. અબ્દુલ કલામનો રાષ્ટ્રપતિ પદ પરનો કાર્યકાળ કયો હતો ?",
+                options: ["25-7-02 થી 24-7-07", "27-2-02 થી 28-2-07", "2-8-03 થી 3-8-08", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "25-7-02 થી 24-7-07",
+                explanation: "'મિસાઈલ મેન' અને 'લોકોના રાષ્ટ્રપતિ' તરીકે લોકપ્રિય ડૉ. એ.પી.જે. અબ્દુલ કલામ '25-7-02 થી 24-7-07' (25 જુલાઈ, 2007) સુધી ભારતના 11મા રાષ્ટ્રપતિ રહ્યા હતા."
+            },
+            {
+                id: 142,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 142",
+                q: "શ્રી ડૉ. એ.પી.જે. અબ્દુલ કલામ બાદ ભારતનાં રાષ્ટ્રપતિ તરીકે કોની નિમણૂક થઈ?",
+                options: ["શ્રી મનમોહન સિંહ", "શ્રી શંકરદયાળ શર્મા", "શ્રી પ્રતિભા પાટીલ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શ્રી પ્રતિભા પાટીલ",
+                explanation: "જુલાઈ 2007માં ડૉ. એ.પી.જે. અબ્દુલ કલામ બાદ 'શ્રી પ્રતિભા પાટીલ' ભારતના પ્રથમ મહિલા રાષ્ટ્રપતિ તરીકે ચૂંટાયા હતા."
+            },
+            {
+                id: 143,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 143",
+                q: "ભારત સ્વતંત્ર થયું ત્યારથી અત્યાર સુધી ભારતનાં કેટલાં રાષ્ટ્રપતિ રહી ચૂક્યા છે?",
+                options: ["10", "15", "9", "18"],
+                answer: "15",
+                explanation: "કાર્યકારી રાષ્ટ્રપતિઓ સહિત ગણતરી કરતા પુસ્તકની નોંધ મુજબ તત્કાલીન સમય સુધી કુલ '15' (વ્યક્તિગત 12 પૂર્ણકાલીન + 3 કાર્યકારી) રાષ્ટ્રપતિ રહી ચૂક્યા હતા."
+            },
+            {
+                id: 144,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 144",
+                q: "1952 થી અત્યાર સુધી ભારતમાં કેટલી લોકસભા ચૂંટણી થઈ છે?",
+                options: ["15", "25", "7", "10"],
+                answer: "15",
+                explanation: "મૂળ પ્રશ્નપત્રના સમયગાળા (2009ની 15મી લોકસભા ચૂંટણી) મુજબ 1952 થી તે સમય સુધી ભારતમાં કુલ '15' લોકસભા ચૂંટણીઓ યોજાઈ હતી."
+            },
+            {
+                id: 145,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 145",
+                q: "પહેલી લોકસભાની ચૂંટણીમાં કેટલાં રાષ્ટ્રીય પક્ષોએ ભાગ લીધો હતો?",
+                options: ["22", "30", "14", "5"],
+                answer: "14",
+                explanation: "1951-52માં યોજાયેલી ભારતની પ્રથમ લોકસભા ચૂંટણીમાં ચૂંટણી પંચ દ્વારા માન્યતા પ્રાપ્ત કુલ '14' રાષ્ટ્રીય પક્ષોએ ભાગ લીધો હતો."
+            },
+            {
+                id: 146,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 146",
+                q: "પહેલી લોકસભાની ચૂંટણીમાં કેટલાં પ્રાદેશિક પક્ષોએ ભાગ લીધો હતો ?",
+                options: ["52", "58", "37", "44"],
+                answer: "52",
+                explanation: "પુસ્તકની વિગતો મુજબ પ્રથમ લોકસભાની ચૂંટણીમાં રાષ્ટ્રીય પક્ષો ઉપરાંત '52' જેટલા પ્રાદેશિક/રાજ્યસ્તરના પક્ષોએ ભાગ લીધો હતો."
+            },
+            {
+                id: 147,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 147",
+                q: "પહેલી લોકસભાની ચૂંટણીમાં કોંગ્રેસ પક્ષને કેટલાં ટકા બેઠકો પ્રાપ્ત થઈ હતી?",
+                options: ["60%", "50%", "70%", "40%"],
+                answer: "70%",
+                explanation: "1952ની પ્રથમ લોકસભા ચૂંટણીમાં કુલ 489 બેઠકોમાંથી કોંગ્રેસ પક્ષે 364 બેઠકો એટલે કે લગભગ '70%' (74% આસપાસ) બેઠકો પર ભવ્ય વિજય મેળવ્યો હતો."
+            },
+            {
+                id: 148,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 148",
+                q: "પ્રથમ લોકસભાની ચૂંટણી બાદ પંદર વર્ષ (1952–1967) સુધી કેન્દ્ર સરકારમાં અને લગભગ બધા રાજ્યોમાં કયા પક્ષનું એકચક્રી શાસન હતું?",
+                options: ["સમાજવાદી પક્ષ", "સમતા પાર્ટી", "ભા.જ.પા.", "કોંગ્રેસ"],
+                answer: "કોંગ્રેસ",
+                explanation: "1952 થી 1967 સુધીના પ્રથમ દોઢ દાયકા દરમિયાન કેન્દ્ર અને મોટાભાગના રાજ્યોમાં 'કોંગ્રેસ' પક્ષનું એકચક્રી શાસન રહ્યું હતું."
+            },
+            {
+                id: 149,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 149",
+                q: "ચોથી લોકસભાની ચૂંટણીમાં કોંગ્રેસને 520 માંથી કેટલી બેઠકો મળી હતી?",
+                options: ["283", "480", "300", "120"],
+                answer: "283",
+                explanation: "1967ની ચોથી સામાન્ય લોકસભા ચૂંટણીમાં કોંગ્રેસની બેઠકો ઘટીને 520 માંથી '283' થઈ હતી, છતાં તે બહુમતી મેળવવામાં સફળ રહી હતી."
+            },
+            {
+                id: 150,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 150",
+                q: "ચોથી લોકસભાની ચૂંટણીમાં કોંગ્રેસે કેટલાં રાજ્યોમાંથી પોતાની સત્તા ગુમાવી હતી?",
+                options: ["વીસ", "આઠ", "બાર", "ત્રણ"],
+                answer: "આઠ",
+                explanation: "1967ની ચોથી સામાન્ય ચૂંટણી ભારતીય રાજકારણમાં મોટો વળાંક લાવી હતી, જેમાં કોંગ્રેસે 'આઠ' રાજ્યોમાં પોતાની સત્તા ગુમાવી હતી અને સંયુક્ત વિધાયક દળની સરકારો બની હતી."
+            },
+            {
+                id: 151,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 151",
+                q: "કોંગ્રેસમાં માત્ર સત્તાની સાઠમારી ચાલતા ચોથી લોકસભાને કેટલાં વર્ષ પહેલી બરખાસ્ત કરવી પડી?",
+                options: ["બે", "ત્રણ", "એક", "ચાર"],
+                answer: "એક",
+                explanation: "1969માં કોંગ્રેસના વિભાજન બાદ રાજકીય અસ્થિરતા સર્જાતા ચોથી લોકસભાને તેની નિયત 5 વર્ષની મુદત કરતાં 'એક' વર્ષ પહેલાં (ડિસેમ્બર 1970માં) બરખાસ્ત કરવી પડી હતી."
+            },
+            {
+                id: 152,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 152",
+                q: "પાંચમી લોકસભાની ચૂંટણીમાં ઈન્દિરા ગાંધીને સત્તા પરથી હટાવવા કેટલાં મોટા પક્ષો એકજૂથ થયા હતાં?",
+                options: ["ચાર", "પાંચ", "છ", "ત્રણ"],
+                answer: "ચાર",
+                explanation: "માર્ચ 1971ની પાંચમી લોકસભા ચૂંટણીમાં ઈન્દિરા ગાંધી વિરુદ્ધ 'ચાર' મુખ્ય વિરોધ પક્ષો (સંસ્થા કોંગ્રેસ, જનસંઘ, સ્વતંત્ર પક્ષ અને સમાજવાદી પક્ષ) એકજૂથ થયા હતા."
+            },
+            {
+                id: 153,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 153",
+                q: "પાંચમી લોકસભાની ચૂંટણીમાં ઈન્દિરા ગાંધીએ કયો નારો આપી કોંગ્રેસ, સ્વતંત્ર પક્ષ, જનસંઘ અને સમાજવાદી જૂથને શિકસ્ત આપી હતી ?",
+                options: ["“શિક્ષણ એ જ પ્રગતિનો પાયો”", "“અંગ્રેજ ભારત છોડો”", "“ગરીબી હટાવો”", "“શિક્ષણ આપો બેકારી હટાવો”"],
+                answer: "“ગરીબી હટાવો”",
+                explanation: "વિપક્ષોના 'ઈન્દિરા હટાવો'ના નારા સામે ઈન્દિરા ગાંધીએ 1971માં “ગરીબી હટાવો”નો અસરકારક નારો આપીને જંગી બહુમતી મેળવી હતી."
+            },
+            {
+                id: 154,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 154",
+                q: "1971-72 માં ઈન્દિરા ગાંધી ચૂંટણીઓ જીત્યા ત્યારબાદ ગુજરાતનાં કયા મુખ્યમંત્રીને હટાવવા માટે શરૂ થયેલાં નવનિર્માણનાં આંદોલનનાં પરિણામે વિધાનસભા બરખાસ્ત કરવી પડી ?",
+                options: ["શ્રી શંકરસિંહ વાઘેલા", "શ્રી ચીમનભાઈ પટેલ", "શ્રી કેશુભાઈ પટેલ", "શ્રી નરહરી અમીન"],
+                answer: "શ્રી ચીમનભાઈ પટેલ",
+                explanation: "1974માં ગુજરાતના તત્કાલીન મુખ્યમંત્રી 'શ્રી ચીમનભાઈ પટેલ'ની સરકાર વિરુદ્ધ થયેલા નવનિર્માણ આંદોલનના પરિણામે ગુજરાત વિધાનસભા વિસર્જિત કરવી પડી હતી."
+            },
+            {
+                id: 155,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 155",
+                q: "1971-72 માં ઈન્દિરા ગાંધી ચૂંટણીઓ જીત્યા બાદ ગુજરાતનાં મુખ્યમંત્રી શ્રી ચીમનભાઈ પટેલને હટાવવા કયા આંદોલન શરૂ થયાં હતાં ?",
+                options: ["યુવા સર્જન આંદોલન", "પુનઃપરિક્ષણ આંદોલન", "નવનિર્માણ આંદોલન", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "નવનિર્માણ આંદોલન",
+                explanation: "મોંઘવારી અને ભ્રષ્ટાચાર વિરુદ્ધ વિદ્યાર્થીઓ દ્વારા શરૂ થયેલું 'નવનિર્માણ આંદોલન' સમગ્ર ગુજરાતમાં ફેલાયું હતું."
+            },
+            {
+                id: 156,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 156",
+                q: "નવનિર્માણ આંદોલનનાં પગલે બિહારમાં કોણે ભ્રષ્ટાચાર નાબૂદ કરવા સમૂળી ક્રાંતિ (સંપૂર્ણ ક્રાંતિ) માટે જેહાદ જગાવી હતી?",
+                options: ["લાલુપ્રસાદ યાદવ", "જયપ્રકાશ નારાયણ", "રામપ્રસાદ મિશ્રા", "રામવિલાસ પાસવાન"],
+                answer: "જયપ્રકાશ નારાયણ",
+                explanation: "ગુજરાતના નવનિર્માણ આંદોલનથી પ્રેરાઈને બિહારમાં લોકનાયક 'જયપ્રકાશ નારાયણ' (JP) દ્વારા ભ્રષ્ટાચાર અને કુશાસન વિરુદ્ધ 'સંપૂર્ણ ક્રાંતિ' (સમૂળી ક્રાંતિ)નું આંદોલન છેડવામાં આવ્યું હતું."
+            },
+            {
+                id: 157,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 157",
+                q: "કઈ અદાલતે ચૂંટણીમાં નજીવી મર્યાદા ભંગ માટે ઈન્દિરા ગાંધીને કસૂરવાર ઠેરવી રાજકારણમાંથી બહાર કર્યા હતાં ?",
+                options: ["અલ્હાબાદ હાઈકોર્ટ", "આગ્રા હાઇકોર્ટ", "દિલ્હી હાઈકોર્ટ", "સર્વોચ્ચ અદાલત"],
+                answer: "અલ્હાબાદ હાઈકોર્ટ",
+                explanation: "12 જૂન, 1975ના રોજ 'અલ્હાબાદ હાઈકોર્ટ'ના ન્યાયમૂર્તિ જગમોહનલાલ સિંહાએ રાજનારાયણની અરજી પર ચુકાદો આપી રાયબરેલીની ચૂંટણી ગેરકાયદેસર ઠેરવી ઈન્દિરા ગાંધીને 6 વર્ષ માટે ચૂંટણી લડવા પર પ્રતિબંધ મૂક્યો હતો."
+            },
+            {
+                id: 158,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 158",
+                q: "કયા વર્ષમાં થયેલ છઠ્ઠી લોકસભાની ચૂંટણીમાં ઈન્દિરા ગાંધી અને કોંગ્રેસ 154 બેઠક સાથે પરાસ્ત થયાં હતાં?",
+                options: ["1975", "1976", "1977", "1970"],
+                answer: "1977",
+                explanation: "કટોકટી હટાવ્યા બાદ માર્ચ '1977'માં યોજાયેલી છઠ્ઠી લોકસભા ચૂંટણીમાં કોંગ્રેસનો પરાજય થયો હતો અને તેને માત્ર 154 બેઠકો મળી હતી."
+            },
+            {
+                id: 159,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 159",
+                q: "1977માં છઠ્ઠી લોકસભાની ચૂંટણીમાં વિજયી થનાર કયો પક્ષ 295 બેઠકો સાથે સત્તા પર આવ્યો હતો?",
+                options: ["જનતા પક્ષ", "કોંગ્રેસ", "સ્વતંત્ર પક્ષ", "જનશક્તિ સંઘ"],
+                answer: "જનતા પક્ષ",
+                explanation: "1977ની છઠ્ઠી લોકસભા ચૂંટણીમાં 'જનતા પક્ષ' (Janata Party) 295 બેઠકો જીતીને કેન્દ્રમાં પ્રથમ બિનકોંગ્રેસી સરકાર તરીકે સત્તા પર આવ્યો હતો."
+            },
+            {
+                id: 160,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 160",
+                q: "1977માં છઠ્ઠી લોકસભાની ચૂંટણીમાં વિજયી થનાર જનતાપક્ષ તરફથી સત્તા કોણે સંભાળી હતી?",
+                options: ["શ્રી રાજેન્દ્ર શર્મા", "શ્રી સર્વપલ્લી રાધાકૃષ્ણન", "મોરારજી દેસાઈ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "મોરારજી દેસાઈ",
+                explanation: "જનતા પક્ષના સંસદીય દળના નેતા તરીકે 'મોરારજી દેસાઈ'એ 24 માર્ચ, 1977ના રોજ વડાપ્રધાન તરીકે સત્તા સંભાળી હતી."
+            },
+            {
+                id: 161,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 161",
+                q: "ઈન્દિરા ગાંધીની કોંગ્રેસે કઈ લોકસભાની ચૂંટણીમાં ફરીથી બહુમતી મેળવી હતી?",
+                options: ["સાતમી", "પાંચમી", "નવમી", "ત્રીજી"],
+                answer: "સાતમી",
+                explanation: "જનતા પક્ષની સરકાર વહેલી તૂટી પડ્યા બાદ જાન્યુઆરી 1980માં યોજાયેલી 'સાતમી' લોકસભા ચૂંટણીમાં ઈન્દિરા ગાંધીની કોંગ્રેસ (ઈ)એ 353 બેઠકો સાથે ફરીથી જંગી બહુમતી મેળવી હતી."
+            },
+            {
+                id: 162,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 162",
+                q: "કોની સાથેનાં સંઘર્ષમાં ઈન્દિરા ગાંધીએ શહાદત વહોરી હતી?",
+                options: ["ચીનનાં ઘુષણખોરો", "શીખ ત્રાસવાદી", "તમિલ ટાઈગર્સ", "ઉપરોક્ત એકપણ નહીં."],
+                answer: "શીખ ત્રાસવાદી",
+                explanation: "પંજાબમાં ખાલિસ્તાની અને 'શીખ ત્રાસવાદી' ઉગ્રવાદ સામેના સંઘર્ષ (ઓપરેશન બ્લ્યૂસ્ટાર)ના પ્રત્યાઘાતરૂપે 31 ઓક્ટોબર, 1984ના રોજ ઈન્દિરા ગાંધીની હત્યા થઈ હતી."
+            },
+            {
+                id: 163,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 163",
+                q: "1984 ની આઠમી લોકસભામાં પોતાની આજ સુધીની સર્વાધિક બેઠકો (415) મેળવનાર કોંગ્રેસ પક્ષની બાગડોર કોણે સંભાળી હતી?",
+                options: ["રાજીવ ગાંધી", "સંજય ગાંધી", "સોનિયા ગાંધી", "રાહુલ ગાંધી"],
+                answer: "રાજીવ ગાંધી",
+                explanation: "ડિસેમ્બર 1984ની આઠમી લોકસભા ચૂંટણીમાં 'રાજીવ ગાંધી'ના નેતૃત્વ હેઠળ કોંગ્રેસ પક્ષે ઐતિહાસિક 415 બેઠકો જીતીને પ્રચંડ વિજય મેળવ્યો હતો."
+            },
+            {
+                id: 164,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 164",
+                q: "1984ની આઠમી લોકસભામાં સત્તામાં આવ્યા બાદ કોંગ્રેસ પક્ષ અને રાજીવ ગાંધીનું નામ કયા કાંડ સાથે સંડોવાયું હતું?",
+                options: ["ચારા કાંડ", "બોફોર્સ કાંડ", "ખાદ્યતેલ કાંડ", "ઉપરોક્ત એકપણ નહીં"],
+                answer: "બોફોર્સ કાંડ",
+                explanation: "સ્વીડનની કંપની પાસેથી તોપો ખરીદવાના સોદામાં કથિત કટકીના વિવાદ એટલે કે 'બોફોર્સ કાંડ' સાથે રાજીવ ગાંધી સરકારનું નામ સંડોવાયું હતું."
+            },
+            {
+                id: 165,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 165",
+                q: "1989 ની નવમી લોકસભામાં કોની સરકાર સિવાયની બધી જ સરકારો બહુપક્ષીય છે?",
+                options: ["આઈ.કે. ગુજરાલ", "વી. પી. સિંહ", "નરસિંહ રાવ", "અટલબિહારી વાજપેયી"],
+                answer: "નરસિંહ રાવ",
+                explanation: "1989 પછીના ગઠબંધન યુગમાં 'નરસિંહ રાવ'ની સરકાર (જેણે પાછળથી બહુમતી મેળવી લીધી હતી) સિવાયની મોટાભાગની સરકારો બહુપક્ષીય ગઠબંધનની રહી છે."
+            },
+            {
+                id: 166,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 166",
+                q: "1989 પછી સત્તા ભોગવનારી કેટલી સરકારો બહુપક્ષીય છે?",
+                options: ["આઠ", "પાંચ", "બે", "ત્રણ"],
+                answer: "આઠ",
+                explanation: "પુસ્તકની વિગતો મુજબ 1989 થી 2009 સુધીના સમયગાળામાં કેન્દ્રમાં સત્તા પર આવેલી 'આઠ' જેટલી સરકારો બહુપક્ષીય ગઠબંધન સરકારો રહી હતી."
+            },
+            {
+                id: 167,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 167",
+                q: "ભારતનું રાષ્ટ્રીય ધ્વજ ગીત કયું છે?",
+                options: ["વંદેમાતરમ", "હિંદ દેશકા પ્યારા ઝંડા", "ભારત ભાગ્ય વિધાતા", "જન ગન મન"],
+                answer: "હિંદ દેશકા પ્યારા ઝંડા",
+                explanation: "શ્યામલાલ ગુપ્ત 'પાર્ષદ' રચિત 'વિજયી વિશ્વ તિરંગા પ્યારા, ઝંડા ઊંચા રહે હમારા' — 'હિંદ દેશકા પ્યારા ઝંડા' એ ભારતનું રાષ્ટ્રીય ધ્વજ ગીત છે."
+            },
+            {
+                id: 168,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 168",
+                q: "ભારતની રાષ્ટ્રીય સંવત કઈ છે?",
+                options: ["દેવ સંવત", "રામ સંવત", "શક સંવત", "આમ સંવત"],
+                answer: "શક સંવત",
+                explanation: "22 માર્ચ, 1957ના રોજ ભારત સરકારે ગ્રેગોરિયન કેલેન્ડરની સાથે 'શક સંવત' (ચૈત્ર માસથી શરૂ થતું)ને ભારતના રાષ્ટ્રીય પંચાંગ/સંવત તરીકે અપનાવ્યું છે."
+            },
+            {
+                id: 169,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 169",
+                q: "ભારતનું રાષ્ટ્રીય વૃક્ષ કયું છે?",
+                options: ["આંબો", "આસોપાલવ", "લિંબડો", "વટવૃક્ષ"],
+                answer: "વટવૃક્ષ",
+                explanation: "અમરત્વ, વિશાળતા અને આશ્રયનું પ્રતીક એવું વડનું ઝાડ એટલે કે 'વટવૃક્ષ' (Banyan Tree) ભારતનું રાષ્ટ્રીય વૃક્ષ છે."
+            },
+            {
+                id: 170,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 170",
+                q: "ભારતના રાષ્ટ્રીય પર્વો કયા છે?",
+                options: ["26મી જાન્યુઆરી", "15મી ઓગસ્ટ", "2જી ઓક્ટોબર", "ઉપરોક્ત ત્રણેય"],
+                answer: "ઉપરોક્ત ત્રણેય",
+                explanation: "પ્રજાસત્તાક દિન ('26મી જાન્યુઆરી'), સ્વાતંત્ર્ય દિન ('15મી ઓગસ્ટ') અને ગાંધી જયંતી ('2જી ઓક્ટોબર') એમ 'ઉપરોક્ત ત્રણેય' ભારતના રાષ્ટ્રીય પર્વો છે."
+            },
+            {
+                id: 171,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 171",
+                q: "ભારતનો સર્વોચ્ચ રાષ્ટ્રીય પુરસ્કાર કયો છે?",
+                options: ["પદ્મશ્રી", "ભારતરત્ન", "પદ્મભૂષણ", "પદ્મવિભૂષણ"],
+                answer: "ભારતરત્ન",
+                explanation: "કલા, સાહિત્ય, વિજ્ઞાન, જાહેર સેવા અને રમતગમત ક્ષેત્રે અસાધારણ પ્રદાન બદલ અપાતો 'ભારતરત્ન' (સ્થાપના: 1954) ભારતનો સર્વોચ્ચ નાગરિક પુરસ્કાર છે."
+            },
+            {
+                id: 172,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 172",
+                q: "જે યુદ્ધ અને બાહરી આક્રમણને કારણે લાદવામાં આવે છે તેને કઈ કટોકટી કહેવાય છે?",
+                options: ["બાહ્ય કટોકટી", "આંતરિક કટોકટી", "બંધારણીય કટોકટી", "આર્થિક કટોકટી"],
+                answer: "બાહ્ય કટોકટી",
+                explanation: "અનુચ્છેદ 352 હેઠળ જ્યારે યુદ્ધ કે બાહ્ય આક્રમણના કારણે રાષ્ટ્રીય કટોકટી જાહેર કરવામાં આવે ત્યારે તેને 'બાહ્ય કટોકટી' (External Emergency) કહેવાય છે."
+            },
+            {
+                id: 173,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 173",
+                q: "જે સશસ્ત્ર બળવાને કારણે જાહેર કરવામાં આવે છે તેને કઈ કટોકટી કહેવાય છે ?",
+                options: ["બાહ્ય કટોકટી", "આંતરિક કટોકટી", "બંધારણીય કટોકટી", "આર્થિક કટોકટી"],
+                answer: "આંતરિક કટોકટી",
+                explanation: "દેશની અંદર 'સશસ્ત્ર બળવા' (44મા સુધારા પહેલાં 'આંતરિક અશાંતિ')ના કારણે અનુચ્છેદ 352 હેઠળ જાહેર કરાતી કટોકટીને 'આંતરિક કટોકટી' કહેવાય છે."
+            },
+            {
+                id: 174,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 174",
+                q: "કટોકટીની અસરો મુખ્યત્વે કેટલા ક્ષેત્રમાં પડે છે?",
+                options: ["ત્રણ", "બે", "પાંચ", "દસ"],
+                answer: "ત્રણ",
+                explanation: "રાષ્ટ્રીય કટોકટીની મુખ્ય અસરો 'ત્રણ' ક્ષેત્રોમાં પડે છે: (1) કેન્દ્ર-રાજ્ય સંબંધો પર, (2) લોકસભા અને વિધાનસભાના કાર્યકાળ પર, અને (3) નાગરિકોના મૂળભૂત અધિકારો પર."
+            },
+            {
+                id: 175,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 175",
+                q: "સ્વતંત્ર ભારતના 60 વર્ષના ઈતિહાસમાં કુલ કેટલી વખત રાષ્ટ્રીય કટોકટી જાહેર થયેલ છે?",
+                options: ["એક", "ચાર", "પાંચ", "ત્રણ"],
+                answer: "ત્રણ",
+                explanation: "સ્વતંત્ર ભારતના ઇતિહાસમાં અનુચ્છેદ 352 હેઠળ કુલ 'ત્રણ' વખત (1962માં ચીન યુદ્ધ વખતે, 1971માં પાકિસ્તાન યુદ્ધ વખતે અને 1975માં આંતરિક કટોકટી) રાષ્ટ્રીય કટોકટી જાહેર થઈ છે."
+            },
+            {
+                id: 176,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 176",
+                q: "ભારતમાં પ્રથમ રાષ્ટ્રીય કટોકટી કઈ સાલમાં લાદવામાં આવી હતી?",
+                options: ["1961", "1962", "1963", "1964"],
+                answer: "1962",
+                explanation: "ઓક્ટોબર '1962'માં ચીન દ્વારા ભારત પર થયેલા આક્રમણ સમયે ભારતમાં પ્રથમ વખત રાષ્ટ્રીય કટોકટી લાદવામાં આવી હતી."
+            },
+            {
+                id: 177,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 177",
+                q: "ભારતમાં બીજી રાષ્ટ્રીય કટોકટી કઈ સાલમાં લાદવામાં આવી હતી?",
+                options: ["1971", "1972", "1973", "1974"],
+                answer: "1971",
+                explanation: "ડિસેમ્બર '1971'માં ભારત-પાકિસ્તાન યુદ્ધ (બાંગ્લાદેશ મુક્તિ સંગ્રામ) વખતે ભારતમાં બીજી વખત રાષ્ટ્રીય કટોકટી જાહેર થઈ હતી."
+            },
+            {
+                id: 178,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 178",
+                q: "ભારતમાં ત્રીજી રાષ્ટ્રીય કટોકટી કઈ સાલમાં લાદવામાં આવી હતી?",
+                options: ["1973", "1974", "1975", "1976"],
+                answer: "1975",
+                explanation: "25 જૂન, '1975'ના રોજ તત્કાલીન વડાપ્રધાન ઈન્દિરા ગાંધીની સલાહથી ભારતમાં ત્રીજી વખત રાષ્ટ્રીય કટોકટી (આંતરિક કટોકટી) લાદવામાં આવી હતી."
+            },
+            {
+                id: 179,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 179",
+                q: "ભારતમાં પ્રથમ રાષ્ટ્રીય કટોકટી 1962માં કોણે જાહેર કરી હતી?",
+                options: ["ડૉ. સર્વપલ્લી રાધાકૃષ્ણન", "ડૉ. વી.વી. ગિરિ", "રાજીવ ગાંધી", "શ્રીમતી ઈન્દિરા ગાંધી"],
+                answer: "ડૉ. સર્વપલ્લી રાધાકૃષ્ણન",
+                explanation: "ઓક્ટોબર 1962માં ચીનના આક્રમણ વખતે તત્કાલીન રાષ્ટ્રપતિ 'ડૉ. સર્વપલ્લી રાધાકૃષ્ણન' દ્વારા પ્રથમ રાષ્ટ્રીય કટોકટી જાહેર કરવામાં આવી હતી."
+            },
+            {
+                id: 180,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 180",
+                q: "ભારતમાં બીજી રાષ્ટ્રીય કટોકટી 1971માં કોણે જાહેર કરી હતી?",
+                options: ["ડૉ. સર્વપલ્લી રાધાકૃષ્ણન", "ડૉ. વી.વી. ગિરિ", "શ્રીમતી ઈન્દિરા ગાંધી", "શ્રી ડૉ. રાજેન્દ્રપ્રસાદ"],
+                answer: "ડૉ. વી.વી. ગિરિ",
+                explanation: "ડિસેમ્બર 1971માં પાકિસ્તાન સામેના યુદ્ધ વખતે તત્કાલીન રાષ્ટ્રપતિ 'ડૉ. વી.વી. ગિરિ'એ બીજી રાષ્ટ્રીય કટોકટી જાહેર કરી હતી."
+            },
+            {
+                id: 181,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 181",
+                q: "ભારતમાં ત્રીજી રાષ્ટ્રીય કટોકટી 1975માં કોણે જાહેર કરી હતી?",
+                options: ["ડૉ. વી.વી. ગિરિ", "શ્રી ડૉ. રાજેન્દ્રપ્રસાદ", "શ્રી ફકરૂદ્દીન અલી અહમદ", "ડૉ. સર્વપલ્લી રાધાકૃષ્ણન"],
+                answer: "શ્રી ફકરૂદ્દીન અલી અહમદ",
+                explanation: "જૂન 1975માં તત્કાલીન રાષ્ટ્રપતિ 'શ્રી ફકરૂદ્દીન અલી અહમદ' દ્વારા ત્રીજી રાષ્ટ્રીય કટોકટીની ઘોષણા કરવામાં આવી હતી."
+            },
+            {
+                id: 182,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 182",
+                q: "કઈ સાલમાં ભારતીય બંધારણ સભાનું ગઠન કરવામાં આવ્યું હતું?",
+                options: ["1947", "1949", "1950", "1955"],
+                answer: "1947",
+                explanation: "કેબિનેટ મિશન યોજના હેઠળ 1946ના અંતમાં રચાયેલી બંધારણ સભાએ '1947'માં સ્વતંત્ર ભારતની સાર્વભૌમ બંધારણ સભા તરીકે વિધિવત ગઠન પામી કામગીરી વેગવંતી બનાવી."
+            },
+            {
+                id: 183,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 183",
+                q: "ભારતમાં “લોકસભા” એવું નામ કઈ સાલમાં આપવામાં આવ્યું ?",
+                options: ["1947", "1948", "1949", "1950"],
+                answer: "1950",
+                explanation: "પુસ્તકની વિગતો મુજબ 1950માં બંધારણ અમલમાં આવ્યા બાદ 'હાઉસ ઓફ ધ પીપલ' (જેને 1954માં હિન્દીમાં 'લોકસભા' નામ અપાયું) અંગેની બંધારણીય જોગવાઈ '1950'માં અમલી બની."
+            },
+            {
+                id: 184,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 184",
+                q: "પ્રથમ લોકસભાનો કાર્યકાળ ક્યારે પૂરો થતો હતો?",
+                options: ["1952", "1955", "1957", "1960"],
+                answer: "1957",
+                explanation: "એપ્રિલ 1952માં રચાયેલી ભારતની પ્રથમ લોકસભાનો પાંચ વર્ષનો કાર્યકાળ એપ્રિલ '1957'માં પૂરો થયો હતો."
+            },
+            {
+                id: 185,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 185",
+                q: "દ્વિતીય લોકસભાનો સમયગાળો કયો હતો?",
+                options: ["1952 થી 1957", "1957 થી 1962", "1957 થી 1961", "1957 થી 1967"],
+                answer: "1957 થી 1962",
+                explanation: "બીજી સામાન્ય ચૂંટણી બાદ રચાયેલી દ્વિતીય લોકસભાનો સમયગાળો '1957 થી 1962' સુધીનો હતો."
+            },
+            {
+                id: 186,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 186",
+                q: "તૃતીય લોકસભાનો સમયગાળો કયો હતો?",
+                options: ["1962-67", "1952-57", "1957-62", "1962-65"],
+                answer: "1962-67",
+                explanation: "ત્રીજી સામાન્ય ચૂંટણી બાદ રચાયેલી તૃતીય લોકસભાનો કાર્યકાળ '1962-67' દરમિયાનનો હતો."
+            },
+            {
+                id: 187,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 187",
+                q: "તૃતીય લોકસભામાં કેટલી મહિલાઓ સંસદમાં તેમનું પ્રતિનિધિત્વ ધરાવતી હતી ?",
+                options: ["10", "20", "24", "34"],
+                answer: "34",
+                explanation: "1962 થી 1967ની તૃતીય લોકસભામાં કુલ '34' મહિલા સાંસદો ચૂંટાઈને સંસદમાં પ્રતિનિધિત્વ ધરાવતી હતી."
+            },
+            {
+                id: 188,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 188",
+                q: "ચોથી લોકસભાનો સમયગાળો કયો હતો?",
+                options: ["1965-67", "1967-70", "1967-71", "1967-74"],
+                answer: "1967-70",
+                explanation: "માર્ચ 1967માં રચાયેલી ચોથી લોકસભા ડિસેમ્બર 1970માં વહેલી વિસર્જિત કરવામાં આવી હોવાથી તેનો સમયગાળો '1967-70' રહ્યો હતો."
+            },
+            {
+                id: 189,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 189",
+                q: "પાંચમી લોકસભા સમયે કોંગ્રેસ કેટલા ભાગમાં વહેંચાઈ ગઈ હતી?",
+                options: ["બે", "ત્રણ", "ચાર", "પાંચ"],
+                answer: "બે",
+                explanation: "1969ના વિભાજન બાદ પાંચમી લોકસભા સમયે કોંગ્રેસ પક્ષ 'બે' મુખ્ય જૂથોમાં વહેંચાઈ ગયો હતો: કોંગ્રેસ (R - ઈન્દિરા જૂથ) અને કોંગ્રેસ (O - સંસ્થા કોંગ્રેસ)."
+            },
+            {
+                id: 190,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 190",
+                q: "સાતમી લોકસભામાં કઈ સાલમાં ઈન્દિરા ગાંધી જંગી બહુમતિથી કોંગ્રેસની સરકાર સ્થાપી હતી?",
+                options: ["1979", "1982", "1985", "1980"],
+                answer: "1980",
+                explanation: "જાન્યુઆરી '1980'માં યોજાયેલી સાતમી લોકસભા ચૂંટણીમાં ઈન્દિરા ગાંધીએ જંગી બહુમતી મેળવીને ફરી કોંગ્રેસની સરકાર સ્થાપી હતી."
+            },
+            {
+                id: 191,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 191",
+                q: "તેરમી લોકસભાની રચના ક્યારે થઈ?",
+                options: ["1980", "1985", "1999", "2000"],
+                answer: "1999",
+                explanation: "સપ્ટેમ્બર-ઓક્ટોબર '1999'માં યોજાયેલી સામાન્ય ચૂંટણી બાદ અટલબિહારી વાજપેયીના નેતૃત્વમાં તેરમી લોકસભાની રચના થઈ હતી."
+            },
+            {
+                id: 192,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 192",
+                q: "ચૌદમી લોકસભાની રચના કઈ સાલમાં થઈ?",
+                options: ["2000", "2004", "2006", "2008"],
+                answer: "2004",
+                explanation: "મે '2004'માં યોજાયેલી સામાન્ય ચૂંટણી બાદ ડૉ. મનમોહન સિંહના નેતૃત્વમાં ચૌદમી લોકસભાની રચના થઈ હતી (મૂળ પ્રશ્નમાં છાપભૂલથી 'તેરમી' લખાયેલ છે, જવાબ 2004 મુજબ ચૌદમી લોકસભા)."
+            },
+            {
+                id: 193,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 193",
+                q: "લોકશાહીના કુલ કેટલા પ્રકાર હોય છે ?",
+                options: ["બે", "ત્રણ", "પાંચ", "ચાર"],
+                answer: "બે",
+                explanation: "રાજ્યશાસ્ત્ર મુજબ લોકશાહીના મુખ્ય 'બે' પ્રકાર હોય છે: (1) પ્રત્યક્ષ લોકશાહી (Direct Democracy) અને (2) પરોક્ષ અથવા પ્રતિનિધિત્વ લોકશાહી (Indirect Democracy)."
+            },
+            {
+                id: 194,
+                refLabel: "પ્રકરણ ૫ • પ્રશ્ન 194",
+                q: "કોના શબ્દોમાં લોકશાહીને “ટોળાનો કારભાર' તરીકે વર્ણવી છે?",
+                options: ["ડૉ. વ્હેર", "ડૉ. કલામ", "એરિસ્ટોટલ", "પન્નાલાલ"],
+                answer: "એરિસ્ટોટલ",
+                explanation: "પ્રાચીન ગ્રીક તત્વચિંતક 'એરિસ્ટોટલ' (અરસ્તુ)એ અનિયંત્રિત લોકશાહીની ટીકા કરતા તેને “ટોળાનો કારભાર” (Mobocracy) તરીકે વર્ણવી હતી."
+            }
+        ];
+
+        // State management
+        let activeQuestions = [];
+        let userAnswers = {};
+        let currentFilter = 'all';
+        const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+
+        // Fisher-Yates (Knuth) Shuffle Algorithm
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+
+        // Per-test persistent storage key
+        const GK_STORAGE_KEY = 'gk_quiz_state_test_20';
+
+        function saveQuizState() {
+            try {
+                const optionsOrder = {};
+                activeQuestions.forEach(q => {
+                    optionsOrder[q.id] = q.shuffledOptions;
+                });
+                const payload = {
+                    order: activeQuestions.map(q => q.id),
+                    optionsOrder: optionsOrder,
+                    userAnswers: userAnswers,
+                    currentFilter: currentFilter,
+                    totalQuestions: activeQuestions.length
+                };
+                localStorage.setItem(GK_STORAGE_KEY, JSON.stringify(payload));
+                if (typeof window.gkUpdateNavProgress === 'function') {
+                    window.gkUpdateNavProgress();
+                }
+            } catch (e) {}
+        }
+
+        function loadQuizState() {
+            try {
+                const raw = localStorage.getItem(GK_STORAGE_KEY);
+                if (!raw) return false;
+                const saved = JSON.parse(raw);
+                if (!saved || !Array.isArray(saved.order) || saved.order.length !== RAW_QUESTIONS.length) return false;
+                if (!saved.optionsOrder || typeof saved.optionsOrder !== 'object') return false;
+
+                const byId = new Map(RAW_QUESTIONS.map(item => [item.id, item]));
+                const restored = [];
+                for (let idx = 0; idx < saved.order.length; idx++) {
+                    const qId = saved.order[idx];
+                    const item = byId.get(qId);
+                    const opts = saved.optionsOrder[qId];
+                    if (!item || !Array.isArray(opts) || opts.length !== item.options.length) return false;
+                    restored.push({
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: opts
+                    });
+                }
+
+                activeQuestions = restored;
+                userAnswers = (saved.userAnswers && typeof saved.userAnswers === 'object') ? saved.userAnswers : {};
+                const validFilters = ['all', 'unattempted', 'right', 'wrong'];
+                currentFilter = validFilters.includes(saved.currentFilter) ? saved.currentFilter : 'all';
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        // Initialize or Restore Test State
+        function initQuiz() {
+            const restored = loadQuizState();
+            if (!restored) {
+                userAnswers = {};
+                currentFilter = 'all';
+
+                // Shuffle questions AND shuffle options within each question
+                const shuffledQs = shuffleArray(RAW_QUESTIONS);
+                activeQuestions = shuffledQs.map((item, idx) => {
+                    return {
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: shuffleArray(item.options)
+                    };
+                });
+                saveQuizState();
+            }
+
+            renderQuiz();
+
+            // Re-apply answered states if restored from localStorage
+            activeQuestions.forEach((qObj) => {
+                const ans = userAnswers[qObj.id];
+                if (ans && ans.selectedOption !== undefined) {
+                    const selectedIdx = qObj.shuffledOptions.indexOf(ans.selectedOption);
+                    if (selectedIdx !== -1) {
+                        applyAnsweredCardUI(qObj.id, selectedIdx);
+                    }
+                }
+            });
+
+            setFilter(currentFilter, false);
+            updateStatsAndFilters();
+            if (typeof window.gkUpdateNavProgress === 'function') {
+                window.gkUpdateNavProgress();
+            }
+        }
+
+        function resetAndShuffleTest() {
+            try {
+                localStorage.removeItem(GK_STORAGE_KEY);
+            } catch (e) {}
+            initQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Render all 100 questions efficiently in one DocumentFragment
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+            const fragment = document.createDocumentFragment();
+
+            activeQuestions.forEach((qObj) => {
+                const card = document.createElement('article');
+                card.id = `q-card-${qObj.id}`;
+                card.className = 'question-card bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 transition-all';
+                card.dataset.status = 'unattempted';
+
+                const headerHtml = `
+                    <div class="flex items-start justify-between gap-3 mb-3.5">
+                        <div class="flex items-start gap-3">
+                            <span class="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 text-indigo-700 font-bold text-sm border border-indigo-100">
+                                ${qObj.displayNum}
+                            </span>
+                            <h3 class="text-base sm:text-lg font-semibold text-slate-900 leading-snug pt-0.5">
+                                ${escapeHtml(qObj.q)}
+                            </h3>
+                        </div>
+                        <span class="shrink-0 text-[11px] font-medium text-slate-500 bg-slate-50 px-2.5 py-0.5 rounded-md border border-slate-200/70" title="મૂળ પ્રશ્ન ક્રમાંક">
+                            ${escapeHtml(qObj.refLabel)}
+                        </span>
+                    </div>
+                `;
+
+                let optionsHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4" id="options-wrap-${qObj.id}">`;
+                qObj.shuffledOptions.forEach((optText, optIdx) => {
+                    const label = OPTION_LABELS[optIdx];
+                    optionsHtml += `
+                        <button type="button"
+                            data-qid="${qObj.id}"
+                            data-opt-idx="${optIdx}"
+                            class="option-btn w-full text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 hover:bg-indigo-50/60 hover:border-indigo-300 flex items-start gap-3 cursor-pointer group">
+                            <span class="opt-badge shrink-0 w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-700 group-hover:border-indigo-300 group-hover:text-indigo-700 font-bold text-xs flex items-center justify-center transition">
+                                ${label}
+                            </span>
+                            <span class="opt-text text-sm sm:text-[15px] font-medium text-slate-800 leading-snug pt-0.5">
+                                ${escapeHtml(optText)}
+                            </span>
+                        </button>
+                    `;
+                });
+                optionsHtml += `</div>`;
+
+                const expHtml = `
+                    <div id="exp-box-${qObj.id}" class="hidden mt-4 p-4 rounded-xl border text-sm leading-relaxed fade-in">
+                        <div class="flex items-center gap-2 font-bold mb-1" id="exp-status-${qObj.id}"></div>
+                        <p class="text-slate-700"><span class="font-semibold text-slate-900">સમજૂતી:</span> ${escapeHtml(qObj.explanation)}</p>
+                    </div>
+                `;
+
+                card.innerHTML = headerHtml + optionsHtml + expHtml;
+                fragment.appendChild(card);
+            });
+
+            container.appendChild(fragment);
+            applyFilterVisibility();
+        }
+
+        // Event delegation for ultra-fast click handling
+        document.getElementById('quiz-container').addEventListener('click', function(e) {
+            const btn = e.target.closest('.option-btn');
+            if (!btn || btn.disabled) return;
+
+            const qId = parseInt(btn.dataset.qid, 10);
+            const optIdx = parseInt(btn.dataset.optIdx, 10);
+            handleOptionSelect(qId, optIdx);
+        });
+
+        function applyAnsweredCardUI(qId, selectedOptIdx) {
+            const qObj = activeQuestions.find(item => item.id === qId);
+            const ans = userAnswers[qId];
+            if (!qObj || !ans) return;
+            const isCorrect = !!ans.isCorrect;
+
+            // Update card status
+            const card = document.getElementById(`q-card-${qId}`);
+            card.dataset.status = isCorrect ? 'right' : 'wrong';
+            card.classList.remove('border-slate-200/90');
+            card.classList.add(isCorrect ? 'border-emerald-300' : 'border-rose-300');
+
+            // Style all 4 option buttons and disable them
+            const optionsWrap = document.getElementById(`options-wrap-${qId}`);
+            const buttons = optionsWrap.querySelectorAll('.option-btn');
+
+            buttons.forEach((button, idx) => {
+                button.disabled = true;
+                button.classList.remove('hover:bg-indigo-50/60', 'hover:border-indigo-300', 'cursor-pointer', 'bg-slate-50/60', 'border-slate-200');
+                button.classList.add('cursor-default');
+
+                const optText = qObj.shuffledOptions[idx];
+                const badge = button.querySelector('.opt-badge');
+                const textEl = button.querySelector('.opt-text');
+
+                if (optText === qObj.answer) {
+                    // Highlight correct option in green
+                    button.classList.add('bg-emerald-50', 'border-emerald-500', 'ring-1', 'ring-emerald-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-emerald-600', 'border-emerald-600', 'text-white');
+                    textEl.classList.add('text-emerald-950', 'font-semibold');
+                } else if (idx === selectedOptIdx && !isCorrect) {
+                    // Highlight wrong selected option in red
+                    button.classList.add('bg-rose-50', 'border-rose-500', 'ring-1', 'ring-rose-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-rose-600', 'border-rose-600', 'text-white');
+                    textEl.classList.add('text-rose-950', 'font-semibold');
+                } else {
+                    // Dim unselected non-correct options
+                    button.classList.add('bg-slate-50/40', 'border-slate-200/70', 'opacity-60');
+                }
+            });
+
+            // Reveal explanation box immediately
+            const expBox = document.getElementById(`exp-box-${qId}`);
+            const expStatus = document.getElementById(`exp-status-${qId}`);
+            expBox.classList.remove('hidden');
+
+            if (isCorrect) {
+                expBox.classList.add('bg-emerald-50/80', 'border-emerald-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-emerald-700';
+                expStatus.innerHTML = `<span>✅ સાચો જવાબ!</span>`;
+            } else {
+                expBox.classList.add('bg-rose-50/80', 'border-rose-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-rose-700';
+                expStatus.innerHTML = `<span>❌ ખોટો જવાબ! સાચો જવાબ: <span class="underline">${escapeHtml(qObj.answer)}</span></span>`;
+            }
+        }
+
+        function handleOptionSelect(qId, selectedOptIdx) {
+            // Prevent re-answering
+            if (userAnswers[qId]) return;
+
+            const qObj = activeQuestions.find(item => item.id === qId);
+            if (!qObj) return;
+
+            const selectedText = qObj.shuffledOptions[selectedOptIdx];
+            const isCorrect = (selectedText === qObj.answer);
+
+            userAnswers[qId] = {
+                selectedOption: selectedText,
+                isCorrect: isCorrect
+            };
+
+            applyAnsweredCardUI(qId, selectedOptIdx);
+            updateStatsAndFilters();
+            saveQuizState();
+        }
+
+        function updateStatsAndFilters() {
+            const total = activeQuestions.length;
+            let right = 0;
+            let wrong = 0;
+
+            Object.values(userAnswers).forEach(ans => {
+                if (ans.isCorrect) right++;
+                else wrong++;
+            });
+
+            const attempted = right + wrong;
+            const unattempted = total - attempted;
+            const percent = total > 0 ? Math.round((right / total) * 100) : 0;
+
+            document.getElementById('stat-total').textContent = total;
+            document.getElementById('stat-attempted').textContent = attempted;
+            document.getElementById('stat-right').textContent = right;
+            document.getElementById('stat-wrong').textContent = wrong;
+
+            document.getElementById('filter-all').textContent = `બધા (${total})`;
+            document.getElementById('filter-unattempted').textContent = `બાકી (${unattempted})`;
+            document.getElementById('filter-right').textContent = `સાચા (${right})`;
+            document.getElementById('filter-wrong').textContent = `ખોટા (${wrong})`;
+
+            document.getElementById('progress-bar').style.width = `${(attempted / total) * 100}%`;
+
+            document.getElementById('res-right').textContent = right;
+            document.getElementById('res-wrong').textContent = wrong;
+            document.getElementById('res-unattempted').textContent = unattempted;
+            document.getElementById('res-percent').textContent = `${percent}%`;
+        }
+
+        function setFilter(filterType, shouldSave = true) {
+            currentFilter = filterType;
+
+            // Update active button styling
+            const filterIds = ['all', 'unattempted', 'right', 'wrong'];
+            filterIds.forEach(type => {
+                const btn = document.getElementById(`filter-${type}`);
+                if (type === filterType) {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap';
+                } else {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap';
+                }
+            });
+
+            applyFilterVisibility();
+            if (shouldSave) {
+                saveQuizState();
+            }
+        }
+
+        function applyFilterVisibility() {
+            const cards = document.querySelectorAll('.question-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const status = card.dataset.status;
+                if (currentFilter === 'all' || status === currentFilter) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            const emptyMsg = document.getElementById('empty-filter-msg');
+            if (visibleCount === 0) {
+                emptyMsg.classList.remove('hidden');
+            } else {
+                emptyMsg.classList.add('hidden');
+            }
+        }
+
+        function scrollToResult() {
+            document.getElementById('result-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function reviewFiltered(type) {
+            setFilter(type);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        window.addEventListener('DOMContentLoaded', initQuiz);
+    </script>
+    <script id="gk-nav-script">
+        (() => {
+            const CURRENT_TEST = 20;
+            const GU_DIGITS = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
+            const toGu = (n) => String(n).replace(/\d/g, d => GU_DIGITS[d]);
+
+            const navBar = document.getElementById('gk-nav-bar');
+            const strip = document.getElementById('gk-nav-strip');
+            const drawer = document.getElementById('gk-nav-drawer');
+            const drawerBtn = document.getElementById('gk-nav-drawer-btn');
+            const drawerClose = document.getElementById('gk-nav-drawer-close');
+            const drawerArrow = document.getElementById('gk-nav-drawer-arrow');
+
+            function centerActivePill() {
+                if (!strip) return;
+                const active = strip.querySelector('[data-active="true"]');
+                if (!active) return;
+                const targetLeft = active.offsetLeft - (strip.clientWidth / 2) + (active.clientWidth / 2);
+                strip.scrollLeft = Math.max(0, targetLeft);
+            }
+
+            function setDrawerOpen(open) {
+                if (!drawer || !drawerBtn) return;
+                drawer.classList.toggle('hidden', !open);
+                drawerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (drawerArrow) drawerArrow.textContent = open ? '▴' : '▾';
+                if (open) updateNavProgress();
+            }
+
+            function updateNavProgress() {
+                for (let i = 1; i <= 27; i++) {
+                    let answered = 0;
+                    let total = 0;
+                    try {
+                        const raw = localStorage.getItem('gk_quiz_state_test_' + i);
+                        if (raw) {
+                            const data = JSON.parse(raw);
+                            if (data && data.userAnswers) {
+                                answered = Object.keys(data.userAnswers).length;
+                            }
+                            if (data && typeof data.totalQuestions === 'number') {
+                                total = data.totalQuestions;
+                            }
+                        }
+                    } catch (e) {}
+
+                    const pillDot = document.querySelector(`[data-pill-dot="${i}"]`);
+                    if (pillDot) {
+                        pillDot.classList.toggle('hidden', answered === 0);
+                    }
+
+                    const card = document.querySelector(`[data-drawer-test="${i}"]`);
+                    const statusEl = document.querySelector(`[data-drawer-status="${i}"]`);
+                    if (!card || !statusEl) continue;
+
+                    if (i === CURRENT_TEST) {
+                        statusEl.textContent = answered > 0 && total > 0
+                            ? `સક્રિય • ${toGu(answered)}/${toGu(total)}`
+                            : 'સક્રિય';
+                        continue;
+                    }
+
+                    card.classList.remove(
+                        'bg-slate-50', 'text-slate-700', 'border-slate-200/80',
+                        'bg-amber-50', 'text-amber-900', 'border-amber-200',
+                        'bg-emerald-50', 'text-emerald-900', 'border-emerald-200'
+                    );
+                    statusEl.classList.remove('text-slate-400', 'text-amber-700', 'text-emerald-700');
+
+                    if (answered > 0 && total > 0 && answered >= total) {
+                        card.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
+                        statusEl.classList.add('text-emerald-700');
+                        statusEl.textContent = `✓ ${toGu(answered)}/${toGu(total)}`;
+                    } else if (answered > 0 && total > 0) {
+                        card.classList.add('bg-amber-50', 'text-amber-900', 'border-amber-200');
+                        statusEl.classList.add('text-amber-700');
+                        statusEl.textContent = `${toGu(answered)}/${toGu(total)}`;
+                    } else {
+                        card.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200/80');
+                        statusEl.classList.add('text-slate-400');
+                        statusEl.textContent = 'બાકી';
+                    }
+                }
+            }
+
+            window.gkUpdateNavProgress = updateNavProgress;
+
+            if (drawerBtn) {
+                drawerBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isHidden = drawer && drawer.classList.contains('hidden');
+                    setDrawerOpen(isHidden);
+                });
+            }
+
+            if (drawerClose) {
+                drawerClose.addEventListener('click', () => setDrawerOpen(false));
+            }
+
+            document.addEventListener('click', (e) => {
+                if (drawer && !drawer.classList.contains('hidden') && navBar && !navBar.contains(e.target)) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && drawer && !drawer.classList.contains('hidden')) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    centerActivePill();
+                    updateNavProgress();
+                });
+            } else {
+                centerActivePill();
+                updateNavProgress();
+            }
+        })();
+    </script>
+</body>
+</html>

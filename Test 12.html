@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gujarat GK - MCQ Test 12 (પ્રકરણ ૪: પ્રશ્ન 45 થી 144)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Gujarati & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Smooth custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .option-btn {
+            transition: all 0.15s ease-in-out;
+        }
+        .option-btn:not(:disabled):hover {
+            transform: translateY(-1px);
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Common Gujarati Navigation Bar -->
+    <nav id="gk-nav-bar" aria-label="ટેસ્ટ નેવિગેશન" class="relative z-40 bg-slate-50/90 border-b border-slate-200/80 py-3 sm:py-4 px-3 sm:px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200/90 shadow-sm p-3.5 sm:p-4">
+            <!-- Top Row: Title, Active Badge & Quick Navigation Controls -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div class="flex items-center gap-2.5 flex-wrap">
+                    <span class="text-sm sm:text-base font-bold text-slate-900 tracking-tight">📚 ગુજરાત સામાન્ય જ્ઞાન</span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200/80 text-indigo-700 text-xs font-bold">ટેસ્ટ ૧૨ / ૨૭</span>
+                </div>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <a href="Test 11.html" title="પાછલા ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>← પાછલો ટેસ્ટ</span></a>
+                    <button type="button" id="gk-nav-drawer-btn" aria-expanded="false" aria-controls="gk-nav-drawer" title="બધા ૨૭ ટેસ્ટની યાદી ખોલો અથવા બંધ કરો" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer whitespace-nowrap">
+                        <span>બધા ટેસ્ટ (૨૭)</span>
+                        <span id="gk-nav-drawer-arrow" aria-hidden="true">▾</span>
+                    </button>
+                    <a href="Test 13.html" title="આગળના ટેસ્ટ પર જાઓ" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 border border-slate-200/80 text-xs sm:text-sm font-semibold transition whitespace-nowrap"><span>આગળનો ટેસ્ટ →</span></a>
+                </div>
+            </div>
+
+            <!-- Horizontal Scrollable Pill Strip -->
+            <div class="relative mt-3 pt-3 border-t border-slate-100">
+                <div id="gk-nav-strip" class="flex items-center gap-2 overflow-x-auto pb-1.5 px-1 scroll-smooth">
+                    <a href="Test 1.html" data-test-num="1" title="ટેસ્ટ ૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧</span><span data-pill-dot="1" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 2.html" data-test-num="2" title="ટેસ્ટ ૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨</span><span data-pill-dot="2" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 3.html" data-test-num="3" title="ટેસ્ટ ૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૩</span><span data-pill-dot="3" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 4.html" data-test-num="4" title="ટેસ્ટ ૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૪</span><span data-pill-dot="4" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 5.html" data-test-num="5" title="ટેસ્ટ ૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૫</span><span data-pill-dot="5" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 6.html" data-test-num="6" title="ટેસ્ટ ૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૬</span><span data-pill-dot="6" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 7.html" data-test-num="7" title="ટેસ્ટ ૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૭</span><span data-pill-dot="7" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 8.html" data-test-num="8" title="ટેસ્ટ ૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૮</span><span data-pill-dot="8" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 9.html" data-test-num="9" title="ટેસ્ટ ૯ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૯</span><span data-pill-dot="9" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="test 10.html" data-test-num="10" title="ટેસ્ટ ૧૦ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૦</span><span data-pill-dot="10" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 11.html" data-test-num="11" title="ટેસ્ટ ૧૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૧</span><span data-pill-dot="11" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 12.html" data-active="true" data-test-num="12" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૧૨)" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૨</span><span data-pill-dot="12" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-300"></span></a>
+                    <a href="Test 13.html" data-test-num="13" title="ટેસ્ટ ૧૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૩</span><span data-pill-dot="13" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 14.html" data-test-num="14" title="ટેસ્ટ ૧૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૪</span><span data-pill-dot="14" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 15.html" data-test-num="15" title="ટેસ્ટ ૧૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૫</span><span data-pill-dot="15" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 16.html" data-test-num="16" title="ટેસ્ટ ૧૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૬</span><span data-pill-dot="16" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 17.html" data-test-num="17" title="ટેસ્ટ ૧૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૭</span><span data-pill-dot="17" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 18.html" data-test-num="18" title="ટેસ્ટ ૧૮ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૮</span><span data-pill-dot="18" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 19.html" data-test-num="19" title="ટેસ્ટ ૧૯ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૧૯</span><span data-pill-dot="19" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 20.html" data-test-num="20" title="ટેસ્ટ ૨૦ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૦</span><span data-pill-dot="20" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 21.html" data-test-num="21" title="ટેસ્ટ ૨૧ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૧</span><span data-pill-dot="21" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 22.html" data-test-num="22" title="ટેસ્ટ ૨૨ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૨</span><span data-pill-dot="22" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 23.html" data-test-num="23" title="ટેસ્ટ ૨૩ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૩</span><span data-pill-dot="23" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 24.html" data-test-num="24" title="ટેસ્ટ ૨૪ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૪</span><span data-pill-dot="24" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 25.html" data-test-num="25" title="ટેસ્ટ ૨૫ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૫</span><span data-pill-dot="25" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 26.html" data-test-num="26" title="ટેસ્ટ ૨૬ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૬</span><span data-pill-dot="26" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                    <a href="Test 27.html" data-test-num="27" title="ટેસ્ટ ૨૭ ખોલો" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200/70 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition whitespace-nowrap shrink-0"><span>ટેસ્ટ ૨૭</span><span data-pill-dot="27" class="hidden w-1.5 h-1.5 rounded-full bg-emerald-500"></span></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spacious 27-Test Grid Drawer -->
+        <div id="gk-nav-drawer" class="hidden absolute left-3 right-3 sm:left-6 sm:right-6 top-[calc(100%-0.5rem)] z-50 max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-xl p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b border-slate-100">
+                <div class="flex flex-wrap items-center gap-3">
+                    <span class="text-sm font-bold text-slate-900">કુલ ૨૭ ટેસ્ટમાંથી પસંદ કરો</span>
+                    <div class="flex items-center gap-3 text-[11px] font-medium text-slate-500">
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-indigo-600"></span>સક્રિય</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500"></span>ચાલુ</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-500"></span>પૂર્ણ</span>
+                    </div>
+                </div>
+                <button type="button" id="gk-nav-drawer-close" title="યાદી બંધ કરો" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition cursor-pointer">
+                    બંધ કરો ✕
+                </button>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-2.5 max-h-[60vh] overflow-y-auto pr-1">
+                <a href="Test 1.html" data-drawer-test="1" title="ટેસ્ટ ૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧</span><span data-drawer-status="1" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 2.html" data-drawer-test="2" title="ટેસ્ટ ૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨</span><span data-drawer-status="2" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 3.html" data-drawer-test="3" title="ટેસ્ટ ૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૩</span><span data-drawer-status="3" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 4.html" data-drawer-test="4" title="ટેસ્ટ ૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૪</span><span data-drawer-status="4" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 5.html" data-drawer-test="5" title="ટેસ્ટ ૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૫</span><span data-drawer-status="5" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 6.html" data-drawer-test="6" title="ટેસ્ટ ૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૬</span><span data-drawer-status="6" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 7.html" data-drawer-test="7" title="ટેસ્ટ ૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૭</span><span data-drawer-status="7" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 8.html" data-drawer-test="8" title="ટેસ્ટ ૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૮</span><span data-drawer-status="8" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 9.html" data-drawer-test="9" title="ટેસ્ટ ૯ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૯</span><span data-drawer-status="9" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="test 10.html" data-drawer-test="10" title="ટેસ્ટ ૧૦ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૦</span><span data-drawer-status="10" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 11.html" data-drawer-test="11" title="ટેસ્ટ ૧૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૧</span><span data-drawer-status="11" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 12.html" data-drawer-test="12" aria-current="page" title="હાલનો સક્રિય ટેસ્ટ (ટેસ્ટ ૧૨)" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white ring-2 ring-indigo-200 shadow-sm transition"><span>ટેસ્ટ ૧૨</span><span data-drawer-status="12" class="text-[11px] font-medium text-indigo-100">સક્રિય</span></a>
+                    <a href="Test 13.html" data-drawer-test="13" title="ટેસ્ટ ૧૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૩</span><span data-drawer-status="13" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 14.html" data-drawer-test="14" title="ટેસ્ટ ૧૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૪</span><span data-drawer-status="14" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 15.html" data-drawer-test="15" title="ટેસ્ટ ૧૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૫</span><span data-drawer-status="15" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 16.html" data-drawer-test="16" title="ટેસ્ટ ૧૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૬</span><span data-drawer-status="16" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 17.html" data-drawer-test="17" title="ટેસ્ટ ૧૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૭</span><span data-drawer-status="17" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 18.html" data-drawer-test="18" title="ટેસ્ટ ૧૮ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૮</span><span data-drawer-status="18" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 19.html" data-drawer-test="19" title="ટેસ્ટ ૧૯ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૧૯</span><span data-drawer-status="19" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 20.html" data-drawer-test="20" title="ટેસ્ટ ૨૦ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૦</span><span data-drawer-status="20" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 21.html" data-drawer-test="21" title="ટેસ્ટ ૨૧ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૧</span><span data-drawer-status="21" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 22.html" data-drawer-test="22" title="ટેસ્ટ ૨૨ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૨</span><span data-drawer-status="22" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 23.html" data-drawer-test="23" title="ટેસ્ટ ૨૩ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૩</span><span data-drawer-status="23" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 24.html" data-drawer-test="24" title="ટેસ્ટ ૨૪ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૪</span><span data-drawer-status="24" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 25.html" data-drawer-test="25" title="ટેસ્ટ ૨૫ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૫</span><span data-drawer-status="25" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 26.html" data-drawer-test="26" title="ટેસ્ટ ૨૬ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૬</span><span data-drawer-status="26" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+                    <a href="Test 27.html" data-drawer-test="27" title="ટેસ્ટ ૨૭ ખોલો" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 text-slate-700 border border-slate-200/80 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 transition"><span>ટેસ્ટ ૨૭</span><span data-drawer-status="27" class="text-[11px] font-medium text-slate-400">બાકી</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Header Banner -->
+    <header class="bg-white border-b border-slate-200 pt-5 pb-4 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+                <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold mb-1.5">
+                    <span>📚 ગુજરાત સામાન્ય જ્ઞાન (ટેસ્ટ ૧૨)</span>
+                </div>
+                <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                    ૪. ગુજરાતનો સાંસ્કૃતિક વારસો (પ્રશ્ન 45 થી 144)
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+                    દરેક રિફ્રેશ પર પ્રશ્નો અને વિકલ્પોનો ક્રમ બદલાશે • વિકલ્પ પર ક્લિક કરતા જ સાચો જવાબ અને સમજૂતી મળશે
+                </p>
+            </div>
+            <div class="flex items-center gap-2 self-start sm:self-center">
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Score & Filter Bar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm px-4 py-2.5">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+            <!-- Live Score Counters -->
+            <div class="flex items-center justify-between md:justify-start gap-2 sm:gap-4 text-xs sm:text-sm">
+                <div class="flex items-center gap-1.5 bg-slate-100 px-2.5 py-1.5 rounded-lg font-medium text-slate-700">
+                    <span>કુલ:</span>
+                    <span id="stat-total" class="font-bold text-slate-900">100</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-blue-50 px-2.5 py-1.5 rounded-lg font-medium text-blue-700">
+                    <span>આપેલ:</span>
+                    <span id="stat-attempted" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-emerald-50 px-2.5 py-1.5 rounded-lg font-medium text-emerald-700">
+                    <span>સાચા:</span>
+                    <span id="stat-right" class="font-bold">0</span>
+                </div>
+                <div class="flex items-center gap-1.5 bg-rose-50 px-2.5 py-1.5 rounded-lg font-medium text-rose-700">
+                    <span>ખોટા:</span>
+                    <span id="stat-wrong" class="font-bold">0</span>
+                </div>
+            </div>
+
+            <!-- Filter Buttons & Result Scroll -->
+            <div class="flex items-center justify-between md:justify-end gap-1.5 overflow-x-auto pb-0.5 md:pb-0">
+                <button onclick="setFilter('all')" id="filter-all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap">
+                    બધા (100)
+                </button>
+                <button onclick="setFilter('unattempted')" id="filter-unattempted" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    બાકી (100)
+                </button>
+                <button onclick="setFilter('right')" id="filter-right" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    સાચા (0)
+                </button>
+                <button onclick="setFilter('wrong')" id="filter-wrong" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap">
+                    ખોટા (0)
+                </button>
+                <button onclick="scrollToResult()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-100 text-amber-800 hover:bg-amber-200 transition cursor-pointer whitespace-nowrap">
+                    પરિણામ જુઓ ↓
+                </button>
+            </div>
+        </div>
+        <!-- Thin Progress Bar -->
+        <div class="max-w-4xl mx-auto mt-2 bg-slate-100 h-1.5 rounded-full overflow-hidden">
+            <div id="progress-bar" class="bg-indigo-600 h-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+    </div>
+
+    <!-- Main Quiz Container -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-6">
+        <div id="quiz-container" class="space-y-5">
+            <!-- Questions will be dynamically injected here -->
+        </div>
+
+        <!-- Empty Filter Message -->
+        <div id="empty-filter-msg" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 shadow-sm">
+            <p class="text-slate-500 text-base font-medium">આ વિભાગમાં હાલ કોઈ પ્રશ્ન નથી.</p>
+            <button onclick="setFilter('all')" class="mt-3 px-4 py-2 rounded-xl bg-indigo-50 text-indigo-700 text-sm font-semibold hover:bg-indigo-100 transition cursor-pointer">
+                બધા પ્રશ્નો જુઓ
+            </button>
+        </div>
+
+        <!-- Final Result Summary Card -->
+        <section id="result-section" class="mt-10 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">📊 ટેસ્ટ પરિણામ સારાંશ</h2>
+                    <p class="text-sm text-slate-500 mt-1">ટેસ્ટ ૧૨ • ગુજરાતનો સાંસ્કૃતિક વારસો (પ્રશ્ન 45 થી 144)</p>
+                </div>
+                <button onclick="resetAndShuffleTest()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    </svg>
+                    <span>ફરી પ્રયાસ કરો</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-6">
+                <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-slate-500">કુલ પ્રશ્નો</div>
+                    <div class="text-2xl sm:text-3xl font-bold text-slate-800 mt-1">100</div>
+                </div>
+                <div class="bg-emerald-50 border border-emerald-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-emerald-700">સાચા જવાબ</div>
+                    <div id="res-right" class="text-2xl sm:text-3xl font-bold text-emerald-700 mt-1">0</div>
+                </div>
+                <div class="bg-rose-50 border border-rose-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-rose-700">ખોટા જવાબ</div>
+                    <div id="res-wrong" class="text-2xl sm:text-3xl font-bold text-rose-700 mt-1">0</div>
+                </div>
+                <div class="bg-indigo-50 border border-indigo-200/80 rounded-xl p-4 text-center">
+                    <div class="text-xs font-semibold text-indigo-700">ટકાવારી (%)</div>
+                    <div id="res-percent" class="text-2xl sm:text-3xl font-bold text-indigo-700 mt-1">0%</div>
+                </div>
+            </div>
+
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100 text-sm text-slate-600">
+                <div>બાકી રહેલા પ્રશ્નો: <span id="res-unattempted" class="font-bold text-slate-900">100</span></div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="reviewFiltered('right')" class="px-3.5 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-semibold text-xs transition cursor-pointer">
+                        સાચા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('wrong')" class="px-3.5 py-1.5 rounded-lg bg-rose-50 text-rose-700 hover:bg-rose-100 font-semibold text-xs transition cursor-pointer">
+                        ખોટા પ્રશ્નો તપાસો
+                    </button>
+                    <button onclick="reviewFiltered('all')" class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold text-xs transition cursor-pointer">
+                        બધા પ્રશ્નો પર જાઓ ↑
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500 mt-8">
+        ગુજરાત સામાન્ય જ્ઞાન પ્રશ્નોત્તરી શ્રેણી • ટેસ્ટ ૧૨ (પ્રકરણ ૪: પ્રશ્ન 45 થી 144)
+    </footer>
+
+    <!-- Quiz Data & Logic -->
+    <script>
+        // Complete verbatim dataset: Chapter 4 (Q. 45 to 144)
+        const RAW_QUESTIONS = [
+            {
+                id: 45,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 45",
+                q: "વડનગરનું પ્રાચીન નામ શું છે ?",
+                options: ["આનંદપુર", "ચમત્કારપુર", "આનર્તપુર", "ઉપરનાં બધાં જ"],
+                answer: "ઉપરનાં બધાં જ",
+                explanation: "મહેસાણા જિલ્લામાં આવેલું ઐતિહાસિક નગર વડનગર પ્રાચીન કાળમાં 'આનંદપુર', 'ચમત્કારપુર' અને 'આનર્તપુર' એમ ત્રણેય નામોથી ઓળખાતું હતું."
+            },
+            {
+                id: 46,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 46",
+                q: "કયું જોડકું ખોટું છે? ((a) ભરૂચ – ભૃગુકચ્છ, (b) તારંગા – તારણદુર્ગ, (c) પાલીતાણા - પાદલિપ્તપુર, (d) ખેડા - તીર્થસ્થલ)",
+                options: ["ભરૂચ – ભૃગુકચ્છ", "તારંગા – તારણદુર્ગ", "પાલીતાણા - પાદલિપ્તપુર", "ખેડા - તીર્થસ્થલ"],
+                answer: "ખેડા - તીર્થસ્થલ",
+                explanation: "ભરૂચનું પ્રાચીન નામ ભૃગુકચ્છ, તારંગાનું તારણદુર્ગ અને પાલિતાણાનું પાદલિપ્તપુર છે; જ્યારે ખેડાનું પ્રાચીન નામ 'ખેટક' છે, 'તીર્થસ્થલ' નહીં."
+            },
+            {
+                id: 47,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 47",
+                q: "ઠાગા નૃત્ય કયા લોકોનું છે ?",
+                options: ["ભરવાડ", "પઢાર", "ઠાકોર", "મેર"],
+                answer: "ઠાકોર",
+                explanation: "ઉત્તર ગુજરાતના 'ઠાકોર' સમાજના લોકો દ્વારા લગ્ન અને ઉત્સવના પ્રસંગોએ હાથમાં તલવાર લઈને પરંપરાગત 'ઠાગા નૃત્ય' કરવામાં આવે છે."
+            },
+            {
+                id: 48,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 48",
+                q: "ઢોલોરાણો કયા પંથકનું નૃત્ય છે ?",
+                options: ["ગોહિલવાડ", "કચ્છ", "ઉત્તર ગુજરાત", "ઝાલાવાડ"],
+                answer: "ગોહિલવાડ",
+                explanation: "ભાવનગર અને તેની આસપાસના 'ગોહિલવાડ' પંથકમાં કાપડી અને કોળી સમાજમાં 'ઢોલોરાણો' લોકનૃત્ય ખૂબ પ્રચલિત છે."
+            },
+            {
+                id: 49,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 49",
+                q: "કયું આદિવાસી નૃત્ય નથી ?",
+                options: ["મેરાયો", "આલેણી – હાલેણી", "ચાળો", "તૂર"],
+                answer: "મેરાયો",
+                explanation: "આલેણી-હાલેણી, ચાળો અને તૂર નૃત્ય એ ગુજરાતના આદિવાસી સમાજના લોકનૃત્યો છે, જ્યારે 'મેરાયો' બનાસકાંઠાના વાવ તાલુકાના ઠાકોરોનું લોકનૃત્ય છે."
+            },
+            {
+                id: 50,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 50",
+                q: "ગુજરાતમાં ભીંતચિત્રોને પ્રકાશમાં લાવનાર વખતસિંહ ઠાકોર કયાંના વતની હતા?",
+                options: ["મોરબી", "સિહોર", "ભાવનગર", "વઢવાણ"],
+                answer: "સિહોર",
+                explanation: "ગુજરાતની પરંપરાગત ભીંતચિત્ર કલાને ઉજાગર કરનાર કલાકાર વખતસિંહ ઠાકોર ભાવનગર જિલ્લાના 'સિહોર'ના વતની હતા."
+            },
+            {
+                id: 51,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 51",
+                q: "મરચી લોકનૃત્ય કઈ જાતિનું લોકનૃત્ય છે ?",
+                options: ["ભરવાડણ બહેનો", "કોળી બહેનો", "ખારવા બહેનો", "તુરી બહેનો"],
+                answer: "તુરી બહેનો",
+                explanation: "ઉત્તર ગુજરાતની 'તુરી બહેનો' દ્વારા લગ્ન અને શુભ પ્રસંગોએ અનોખા લય અને અંગમરોડ સાથે 'મરચી લોકનૃત્ય' કરવામાં આવે છે."
+            },
+            {
+                id: 52,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 52",
+                q: "ભારતમાં સર્વપ્રથમ અખિલ હિંદ સંગીત પરિષદ ક્યાં ભરાઈ હતી?",
+                options: ["ગ્વાલિયર", "અમદાવાદ", "વડોદરા", "વડનગર"],
+                answer: "વડોદરા",
+                explanation: "મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજાના આશ્રયે પંડિત વિષ્ણુ નારાયણ ભાતખંડેના પ્રયાસોથી ઈ.સ. 1916માં 'વડોદરા' ખાતે સર્વપ્રથમ અખિલ હિંદ સંગીત પરિષદ ભરાઈ હતી."
+            },
+            {
+                id: 53,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 53",
+                q: "નીચેનામાંથી લોકગાયક કોણ?",
+                options: ["સરોજ ગુંદાણી", "કૌમુદી મુનશી", "ક્ષેમુ દિવેટીયા", "દિવાળીબહેન ભીલ"],
+                answer: "દિવાળીબહેન ભીલ",
+                explanation: "પદ્મશ્રી પુરસ્કારથી સન્માનિત 'દિવાળીબહેન ભીલ' ગુજરાતના સુપ્રસિદ્ધ લોકગાયિકા હતા, જ્યારે અન્ય ત્રણેય સુગમ સંગીત સાથે જોડાયેલા હતા."
+            },
+            {
+                id: 54,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 54",
+                q: "ગુજરાતમાં પ્રથમ રેડિયો કેન્દ્ર ક્યારે સ્થપાયું હતું?",
+                options: ["ઈ.સ. 1927", "ઈ.સ. 1925", "ઈ.સ. 1921", "ઈ.સ. 1935"],
+                answer: "ઈ.સ. 1935",
+                explanation: "વડોદરાના મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજાના શાસનકાળ દરમિયાન વડોદરા ખાતે ઈ.સ. 1935 (અને 1939માં નિયમિત પ્રસારણ)માં ગુજરાતનું પ્રથમ રેડિયો કેન્દ્ર સ્થપાયું હતું."
+            },
+            {
+                id: 55,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 55",
+                q: "સુંદર ભરત ભરેલી છત્રીઓ કયા મેળાની વિશેષતા છે?",
+                options: ["ભવનાથ", "તરણેતર", "વૌઠા", "માધવપુર"],
+                answer: "તરણેતર",
+                explanation: "સુરેન્દ્રનગર જિલ્લાના 'તરણેતર'ના લોકમેળામાં યુવાનો દ્વારા રંગબેરંગી મોતી અને આભલા ભરેલી ભરતગૂંથણવાળી છત્રીઓ લઈને રાસ રમવાની અનોખી વિશેષતા છે."
+            },
+            {
+                id: 56,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 56",
+                q: "કલમ, કડછી અને પડછી શબ્દો કઈ જાતિ સાથે સંકળાયેલા છે ?",
+                options: ["નાગર", "મેર", "કાઠી", "ચારણ"],
+                answer: "નાગર",
+                explanation: "વિદ્વત્તા, વહીવટ અને સાહિત્ય ક્ષેત્રે અગ્રેસર એવી ગુજરાતની 'નાગર' જ્ઞાતિ સાથે 'કલમ, કડછી અને પડછી' શબ્દો સંકળાયેલા છે."
+            },
+            {
+                id: 57,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 57",
+                q: "પઢાર લોકોની વિશેષ વસતિ કયા વિસ્તારમાં જોવા મળે છે ?",
+                options: ["વાગડ", "ખાખરિયા ટપ્પો", "નળકાંઠા", "ચુંવાળ"],
+                answer: "નળકાંઠા",
+                explanation: "અમદાવાદ અને સુરેન્દ્રનગર જિલ્લાના નળ સરોવર આસપાસના 'નળકાંઠા' અને ભાલ વિસ્તારમાં પઢાર સમાજની વિશેષ વસતિ જોવા મળે છે."
+            },
+            {
+                id: 58,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 58",
+                q: "સૌરાષ્ટ્રની કઈ જાતિ મોતીકામ માટે જાણીતી છે ?",
+                options: ["આહિર", "મેર", "ભરવાડ", "કાઠી"],
+                answer: "કાઠી",
+                explanation: "અમરેલી અને સૌરાષ્ટ્રના 'કાઠી' સમાજની બહેનો દ્વારા તૈયાર કરવામાં આવતું કલાત્મક મોતી ભરતકામ (તોરણ, ચાકળા, ઈંઢોણી વગેરે) જગવિખ્યાત છે."
+            },
+            {
+                id: 59,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 59",
+                q: "હળપતિ આદિવાસીઓની સૌથી વધુ વસ્તી કયા જિલ્લામાં છે ?",
+                options: ["ડાંગ", "દાહોદ", "સુરત", "નર્મદા"],
+                answer: "સુરત",
+                explanation: "દક્ષિણ ગુજરાતના 'સુરત' (અને નવસારી-વલસાડ) જિલ્લામાં હળપતિ (દૂબળા) આદિવાસી સમાજની સૌથી વધુ વસ્તી વસે છે."
+            },
+            {
+                id: 60,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 60",
+                q: "નીચેનામાંથી કોણ ચિત્રકાર નથી ?",
+                options: ["પ્રાગજી ડોસા", "વૃંદાવન સોલંકી", "વાસુદેવ સ્માર્ત", "જેરામ પટેલ"],
+                answer: "પ્રાગજી ડોસા",
+                explanation: "'પ્રાગજી ડોસા' જાણીતા ગુજરાતી નાટ્યકાર અને લેખક હતા, જ્યારે વૃંદાવન સોલંકી, વાસુદેવ સ્માર્ત અને જેરામ પટેલ ખ્યાતનામ ચિત્રકારો છે."
+            },
+            {
+                id: 61,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 61",
+                q: "કચ્છના જૈન પંચતીર્થી સ્થળોમાં કોનો સમાવેશ થતો નથી ?",
+                options: ["જખૌ", "નલિયા", "સુથરી", "માંડવી"],
+                answer: "માંડવી",
+                explanation: "કચ્છના અબડાસા તાલુકામાં આવેલા જૈન પંચતીર્થીમાં ભદ્રેશ્વર, જખૌ, નલિયા, સુથરી અને કોઠારાનો સમાવેશ થાય છે; 'માંડવી'નો સમાવેશ થતો નથી."
+            },
+            {
+                id: 62,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 62",
+                q: "કનૈયાલાલ મુનશી કયા સ્થળને ગુજરાતની અસ્મિતાનું આધાર બિંદુ તરીકે ઓળખાવે છે ?",
+                options: ["સોમનાથ", "દ્વારકા", "પાટણ", "અંબાજી"],
+                answer: "સોમનાથ",
+                explanation: "કનૈયાલાલ મુનશીએ ભગવાન શિવના પ્રથમ જ્યોતિર્લિંગ 'સોમનાથ'ને ગુજરાતની અસ્મિતા અને ભારતીય સંસ્કૃતિના આધારબિંદુ તરીકે ઓળખાવ્યું છે."
+            },
+            {
+                id: 63,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 63",
+                q: "એક જ શિલામાંથી કંડારેલું અજિતનાથ ભગવાનની સુંદર પ્રતિમાવાળું દેરાસર ક્યાં આવેલું છે ?",
+                options: ["તારંગા", "શંખેશ્વર", "મહુડી", "પાટણ"],
+                answer: "તારંગા",
+                explanation: "મહેસાણા જિલ્લાના 'તારંગા' તીર્થ ખાતે સોલંકી રાજા કુમારપાળે બંધાવેલા જૈન દેરાસરમાં એક જ આરસની શિલામાંથી કંડારેલી અજિતનાથ ભગવાનની ભવ્ય પ્રતિમા આવેલી છે."
+            },
+            {
+                id: 64,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 64",
+                q: "લોથલ કયા જિલ્લામાં આવેલું છે?",
+                options: ["સુરેન્દ્રનગર", "કચ્છ", "રાજકોટ", "અમદાવાદ"],
+                answer: "અમદાવાદ",
+                explanation: "સિંધુ ખીણની સંસ્કૃતિનું સુપ્રસિદ્ધ પ્રાચીન બંદર લોથલ 'અમદાવાદ' જિલ્લાના ધોળકા તાલુકાના સરગવાલા ગામ નજીક આવેલું છે."
+            },
+            {
+                id: 65,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 65",
+                q: "કયું જોડકું ખોટું છે? ((a) બાર્ટન મ્યુઝિયમ – ભાવનગર, (b) શરદબાગ પેલેસ – ભૂજ, (c) કાર મ્યુઝિયમ - વડોદરા, (d) મહોબત મકબરો - જૂનાગઢ)",
+                options: ["બાર્ટન મ્યુઝિયમ – ભાવનગર", "શરદબાગ પેલેસ – ભૂજ", "કાર મ્યુઝિયમ - વડોદરા", "મહોબત મકબરો - જૂનાગઢ"],
+                answer: "કાર મ્યુઝિયમ - વડોદરા",
+                explanation: "વિન્ટેજ કાર મ્યુઝિયમ (દાસ્તાન ફાર્મ) 'અમદાવાદ' ખાતે આવેલું છે (વડોદરામાં નહીં); જ્યારે બાર્ટન મ્યુઝિયમ ભાવનગર, શરદબાગ પેલેસ ભુજ અને મહોબત મકબરો જૂનાગઢમાં સાચાં છે."
+            },
+            {
+                id: 66,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 66",
+                q: "યોગના કેટલા અંગો છે ?",
+                options: ["છ", "આઠ", "ચાર", "પાંચ"],
+                answer: "આઠ",
+                explanation: "મહર્ષિ પતંજલિના યોગસૂત્ર અનુસાર અષ્ટાંગ યોગના કુલ 'આઠ' અંગો છે: યમ, નિયમ, આસન, પ્રાણાયામ, પ્રત્યાહાર, ધારણા, ધ્યાન અને સમાધિ."
+            },
+            {
+                id: 67,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 67",
+                q: "કયા મહિનાની અમાવસ્યા દિવાસો તરીકે ઉજવાય છે?",
+                options: ["શ્રાવણ", "જેઠ", "અષાઢ", "ભાદરવો"],
+                answer: "અષાઢ",
+                explanation: "હિન્દુ પંચાંગ મુજબ 'અષાઢ' મહિનાની અમાસને 'દિવાસો' (હરિયાળી અમાસ) તરીકે ઉજવવામાં આવે છે, ત્યારબાદ પવિત્ર શ્રાવણ માસનો પ્રારંભ થાય છે."
+            },
+            {
+                id: 68,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 68",
+                q: "ગોવર્ધન પૂજા કયા દિવસે કરવામાં આવે છે?",
+                options: ["કારતક સુદ એકમ", "ચૈત્ર સુદ એકમ", "આસો સુદ એકમ", "અષાઢ સુદ એકમ"],
+                answer: "કારતક સુદ એકમ",
+                explanation: "દિવાળીના બીજા દિવસે એટલે કે વિક્રમ સંવતના નવા વર્ષના પ્રથમ દિવસે 'કારતક સુદ એકમ'ના રોજ અન્નકૂટ અને ગોવર્ધન પૂજા કરવામાં આવે છે."
+            },
+            {
+                id: 69,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 69",
+                q: "વાલ્મિકી રામાયણમાં કુલ કેટલાં કાંડ છે ?",
+                options: ["અઢાર", "અગિયાર", "નવ", "સાત"],
+                answer: "સાત",
+                explanation: "મહર્ષિ વાલ્મીકિ રચિત રામાયણમાં કુલ 'સાત' કાંડ છે: બાલકાંડ, અયોધ્યાકાંડ, અરણ્યકાંડ, કિષ્કિંધાકાંડ, સુંદરકાંડ, યુદ્ધકાંડ અને ઉત્તરકાંડ."
+            },
+            {
+                id: 70,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 70",
+                q: "મહાભારતનું યુદ્ધ કયા યુગમાં લડાયું હતું?",
+                options: ["સતયુગ", "ત્રેતાયુગ", "દ્વાપર યુગ", "કલિયુગ"],
+                answer: "દ્વાપર યુગ",
+                explanation: "ભારતીય કાળગણના મુજબ રામાયણ ત્રેતાયુગમાં અને મહાભારતનું યુદ્ધ 'દ્વાપર યુગ'ના અંતભાગમાં લડાયું હતું."
+            },
+            {
+                id: 71,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 71",
+                q: "“સત્યમેવ જયતે” કયા ઉપનિષદમાંથી લેવામાં આવ્યું છે ?",
+                options: ["કેન", "ઈશોપનિષદ", "મુંડકોપનિષદ", "પ્રશ્નોપનિષદ"],
+                answer: "મુંડકોપનિષદ",
+                explanation: "ભારતનું રાષ્ટ્રીય સૂત્ર 'સત્યમેવ જયતે' અથર્વવેદ સાથે સંકળાયેલા 'મુંડકોપનિષદ'માંથી લેવામાં આવ્યું છે."
+            },
+            {
+                id: 72,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 72",
+                q: "ગુજરાતના કયા સ્થળનું કિનખાબ વખણાય છે ?",
+                options: ["રિદ્રોલ", "નારદીપુર", "ઉપેરા", "ઉપરનાં બધાં"],
+                answer: "ઉપરનાં બધાં",
+                explanation: "સોના-ચાંદીના જરીના તાર વડે વણવામાં આવતું રેશમી કાપડ એટલે 'કિનખાબ', જે મહેસાણા અને ગાંધીનગર જિલ્લાના રિદ્રોલ, નારદીપુર અને ઉપેરા ગામોનું ખૂબ વખણાય છે."
+            },
+            {
+                id: 73,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 73",
+                q: "એક પણ ટાંકા વિનાની રજાઈ “સુજની” ઉદ્યોગ ક્યાં વિકસ્યો છે?",
+                options: ["સુરત", "ભરૂચ", "પાલનપુર", "મોરબી"],
+                answer: "ભરૂચ",
+                explanation: "કપાસ ભરીને સીધું વણાટ કરીને સોયના એક પણ ટાંકા વિના તૈયાર કરવામાં આવતી અનોખી રજાઈ 'સુજની'નો હસ્તકલા ઉદ્યોગ 'ભરૂચ'માં વિકસ્યો છે."
+            },
+            {
+                id: 74,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 74",
+                q: "તલવારની મૂઠ માટે કયું સ્થળ જાણીતું છે ?",
+                options: ["જામનગર", "ભાવનગર", "અમરેલી", "વિસનગર"],
+                answer: "ભાવનગર",
+                explanation: "કલાત્મક કોતરણીવાળી 'તલવારની મૂઠ' અને સરોતા બનાવવાના હુન્નર માટે 'ભાવનગર' (તથા સિહોર) જાણીતું છે."
+            },
+            {
+                id: 75,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 75",
+                q: "ગુજરાતમાં સૌપ્રથમ અંગ્રેજી શાળા ક્યાં શરૂ થઈ હતી?",
+                options: ["અમદાવાદ", "સુરત", "વડોદરા", "નડિયાદ"],
+                answer: "સુરત",
+                explanation: "ઈ.સ. 1842માં ગુજરાતમાં સૌપ્રથમ અંગ્રેજી માધ્યમની શાળા 'સુરત' ખાતે શરૂ કરવામાં આવી હતી (અમદાવાદમાં ઈ.સ. 1846માં શરૂ થઈ)."
+            },
+            {
+                id: 76,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 76",
+                q: "પ્રભાશંકર સોમપુરાનું નામ કયા ક્ષેત્રે જાણીતું છે?",
+                options: ["ચિત્રકલા", "લોકસંગીત", "સ્થાપત્ય", "ફિલ્મસંગીત"],
+                answer: "સ્થાપત્ય",
+                explanation: "સોમનાથ મંદિરના નવનિર્માણના મુખ્ય સ્થપતિ પદ્મશ્રી 'પ્રભાશંકર સોમપુરા' ભારતીય મંદિર 'સ્થાપત્ય' કલાના મહાન નિષ્ણાત હતા."
+            },
+            {
+                id: 77,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 77",
+                q: "ગુર્જર રંગભૂમિના પિતા તરીકે કોણ ઓળખાય છે ?",
+                options: ["અસાઈત", "રણછોડભાઈ ઉદયરામ", "જયશંકર સુંદરી", "કેખુશરૂ કાબરાજી"],
+                answer: "રણછોડભાઈ ઉદયરામ",
+                explanation: "'લલિતાદુઃખદર્શક' અને 'હરિશ્ચંદ્ર' જેવા નાટકોના સર્જક 'રણછોડભાઈ ઉદયરામ' દવે 'ગુર્જર રંગભૂમિના પિતા' તરીકે ઓળખાય છે."
+            },
+            {
+                id: 78,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 78",
+                q: "જશવંત ઠક્કરનું નામ કયા ક્ષેત્રે જાણીતું છે?",
+                options: ["નાટ્યશાસ્ત્ર", "શિલ્પ સ્થાપત્ય", "ચિત્રકલા", "પત્રકારત્વ"],
+                answer: "નાટ્યશાસ્ત્ર",
+                explanation: "પ્રો. જશવંત ઠક્કર ગુજરાતી રંગભૂમિના અગ્રણી દિગ્દર્શક, અભિનેતા અને 'નાટ્યશાસ્ત્ર'ના વિદ્વાન અધ્યાપક તરીકે જાણીતા હતા."
+            },
+            {
+                id: 79,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 79",
+                q: "હેમુ ગઢવી નાટ્યગૃહ ક્યાં આવેલું છે?",
+                options: ["અમદાવાદ", "વડોદરા", "ભાવનગર", "રાજકોટ"],
+                answer: "રાજકોટ",
+                explanation: "ગુજરાતના સુપ્રસિદ્ધ લોકગાયક અને નાટ્યકલાકાર હેમુ ગઢવીની સ્મૃતિમાં 'હેમુ ગઢવી નાટ્યગૃહ' 'રાજકોટ' શહેરમાં આવેલું છે."
+            },
+            {
+                id: 80,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 80",
+                q: "પ્રખ્યાત સંગીતકાર બૈજુ બાવરાનું વતન કયું સ્થળ છે?",
+                options: ["ચાંપાનેર", "ભરૂચ", "નડિયાદ", "ડભોઈ"],
+                answer: "ચાંપાનેર",
+                explanation: "મહાન ધ્રુપદ ગાયક અને સંગીતકાર બૈજુ બાવરા (વૈજનાથ મિશ્ર) ગુજરાતના ઐતિહાસિક નગર 'ચાંપાનેર'ના વતની હતા."
+            },
+            {
+                id: 81,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 81",
+                q: "ઈ.સ. 1953માં બુડાપેસ્ટમાં યોજાયેલ “વિશ્વ શાંતિ પરિષદમાં ભારતનું પ્રતિનિધિત્વ કરનાર સંગીતકાર કોણ હતા ?",
+                options: ["દિવાળીબેન ભીલ", "પ્રફુલ્લ દવે", "પંડિત ઓમકારનાથ ઠાકુર", "અવિનાશ વ્યાસ"],
+                answer: "પંડિત ઓમકારનાથ ઠાકુર",
+                explanation: "પ્રણવભારતીના રચયિતા અને સંગીત માર્તંડ 'પંડિત ઓમકારનાથ ઠાકુરે' ઈ.સ. 1953માં હંગેરીના બુડાપેસ્ટ ખાતે વિશ્વ શાંતિ પરિષદમાં ભારતનું પ્રતિનિધિત્વ કર્યું હતું."
+            },
+            {
+                id: 82,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 82",
+                q: "કયું જોડકું ખોટું છે? ((a) ચંદ્ર ત્રિવેદી - કાર્ટુનિસ્ટ, (b) જયશંકર સુંદરી – રંગભૂમિ, (c) બાલકૃષ્ણ દોશી - પત્રકારત્વ, (d) ખોડીદાસ પરમાર - ચિત્રકળા)",
+                options: ["ચંદ્ર ત્રિવેદી - કાર્ટુનિસ્ટ", "જયશંકર સુંદરી – રંગભૂમિ", "બાલકૃષ્ણ દોશી - પત્રકારત્વ", "ખોડીદાસ પરમાર - ચિત્રકળા"],
+                answer: "બાલકૃષ્ણ દોશી - પત્રકારત્વ",
+                explanation: "પ્રિત્ઝકર પુરસ્કાર વિજેતા 'બાલકૃષ્ણ દોશી' વિશ્વવિખ્યાત 'સ્થાપત્યકાર (આર્કિટેક્ટ)' હતા, પત્રકારત્વ સાથે સંકળાયેલા નહોતા; તેથી તે જોડકું ખોટું છે."
+            },
+            {
+                id: 83,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 83",
+                q: "બંસીલાલ વર્મા “ચકોર'નું નામ કયા ક્ષેત્રે જાણીતું છે?",
+                options: ["કટાર લેખક", "કાર્ટુનિસ્ટ", "ચિત્રકલા", "શાસ્ત્રીય સંગીત"],
+                answer: "કાર્ટુનિસ્ટ",
+                explanation: "બંસીલાલ વર્મા ('ચકોર') ગુજરાતના પ્રથમ અને અત્યંત લોકપ્રિય વ્યંગચિત્રકાર એટલે કે 'કાર્ટુનિસ્ટ' તરીકે જાણીતા હતા."
+            },
+            {
+                id: 84,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 84",
+                q: "સંગીતાદિત્ય ગ્રંથની રચના કોણે કરી હતી ?",
+                options: ["આદિત્યરામ વ્યાસ", "બૈજુ બાવરા", "પંડિત ઓમકારનાથ ઠાકુર", "પ્રો. મૌલાબક્ષ"],
+                answer: "આદિત્યરામ વ્યાસ",
+                explanation: "જામનગર દરબારના પ્રખર શાસ્ત્રીય સંગીતકાર 'આદિત્યરામ વ્યાસે' 'સંગીતાદિત્ય' નામના સંગીતશાસ્ત્રના ગ્રંથની રચના કરી હતી."
+            },
+            {
+                id: 85,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 85",
+                q: "ગુજરાતમાં કળિયુગના ઋષિ તરીકે કોણ ઓળખાય છે?",
+                options: ["ગાંધીજી", "સ્વામી સચ્ચિદાનંદ", "રવિશંકર મહારાજ", "મોરારિ બાપુ"],
+                answer: "રવિશંકર મહારાજ",
+                explanation: "નિઃસ્વાર્થ લોકસેવા અને સાદગીપૂર્ણ જીવનને કારણે ઝવેરચંદ મેઘાણીએ 'રવિશંકર મહારાજ'ને 'માણસાઈના દીવા' અને 'કળિયુગના ઋષિ' કહ્યા હતા."
+            },
+            {
+                id: 86,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 86",
+                q: "“વેદો તરફ પાછા વળો'નો નારો કોણે આપ્યો હતો?",
+                options: ["સ્વામી વિવેકાનંદ", "દયાનંદ સરસ્વતી", "શંકરાચાર્ય", "ડોંગરેજી મહારાજ"],
+                answer: "દયાનંદ સરસ્વતી",
+                explanation: "ટંકારા (મોરબી) ખાતે જન્મેલા આર્ય સમાજના સ્થાપક સ્વામી 'દયાનંદ સરસ્વતી'એ 'વેદો તરફ પાછા વળો' (Back to Vedas)નો નારો આપ્યો હતો."
+            },
+            {
+                id: 87,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 87",
+                q: "કયું જોડકું ખોટું છે? ((a) પ્રથમ ગુજરાતી એન્સાઈક્લોપીડિયા - રતનજી ફરામજી શેઠના, (b) સસ્તુ સાહિત્યવર્ધક સંસ્થા – ભિક્ષુ અખંડાનંદ, (c) ગાંધર્વનિકેતન સંસ્થા – આદિત્યરામ વ્યાસ, (d) ગુજરાતી પત્રકારત્ત્વનો આદિપુરુષ – ફરદુનજી મર્ઝબાન)",
+                options: ["પ્રથમ ગુજરાતી એન્સાઈક્લોપીડિયા - રતનજી ફરામજી શેઠના", "સસ્તુ સાહિત્યવર્ધક સંસ્થા – ભિક્ષુ અખંડાનંદ", "ગાંધર્વનિકેતન સંસ્થા – આદિત્યરામ વ્યાસ", "ગુજરાતી પત્રકારત્ત્વનો આદિપુરુષ – ફરદુનજી મર્ઝબાન"],
+                answer: "ગાંધર્વનિકેતન સંસ્થા – આદિત્યરામ વ્યાસ",
+                explanation: "'ગાંધર્વનિકેતન' સંસ્થાની સ્થાપના પંડિત ઓમકારનાથ ઠાકુરે કરી હતી (આદિત્યરામ વ્યાસે નહીં); બાકીના ત્રણેય જોડકાં સાચાં છે."
+            },
+            {
+                id: 88,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 88",
+                q: "અમદાવાદની સ્કૂલ ઓફ આર્કિટેક્ચરના સ્થાપક કોણ હતા ?",
+                options: ["બાલકૃષ્ણ દોશી", "બાલકૃષ્ણ જોશી", "પ્રભાશંકર સોમપુરા", "કાન્તિભાઈ પટેલ"],
+                answer: "બાલકૃષ્ણ દોશી",
+                explanation: "મહાન સ્થપતિ 'બાલકૃષ્ણ દોશી'એ અમદાવાદ ખાતે સ્કૂલ ઓફ આર્કિટેક્ચર (હાલની CEPT યુનિવર્સિટી)ની સ્થાપના કરી હતી."
+            },
+            {
+                id: 89,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 89",
+                q: "ઈ.સ. 1893માં શિકાગો ખાતે યોજાયેલ વિશ્વ ધર્મ પરિષદમાં જૈન ધર્મનું પ્રતિનિધિત્વ કોણે કર્યું હતું?",
+                options: ["વીરચંદ રાઘવજી ગાંધી", "ફૂલચંદ કસ્તૂરચંદ શાહ", "જિન વિજયજી", "પંડિત સુખલાલજી"],
+                answer: "વીરચંદ રાઘવજી ગાંધી",
+                explanation: "મહુવાના વતની વિદ્વાન 'વીરચંદ રાઘવજી ગાંધી'એ ઈ.સ. 1893માં અમેરિકાના શિકાગો ખાતે વિશ્વ ધર્મ પરિષદમાં જૈન ધર્મનું પ્રતિનિધિત્વ કર્યું હતું."
+            },
+            {
+                id: 90,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 90",
+                q: "ઉત્તરાર્ધ નૃત્ય મહોત્સવ ક્યાં ઉજવાય છે?",
+                options: ["વડનગર", "રાજકોટ", "જૂનાગઢ", "મોઢેરા"],
+                answer: "મોઢેરા",
+                explanation: "ઉત્તરાયણ પછી દર વર્ષે જાન્યુઆરી માસમાં મહેસાણા જિલ્લાના 'મોઢેરા'ના સૂર્યમંદિરના સાંનિધ્યમાં શાસ્ત્રીય નૃત્યનો 'ઉત્તરાર્ધ મહોત્સવ' ઉજવાય છે."
+            },
+            {
+                id: 91,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 91",
+                q: "જાણીતી સંગીતકાર બેલડી કલ્યાણજી-આનંદજીનો જન્મ ક્યાં થયો હતો ?",
+                options: ["સુરત", "માંડવી", "રાજકોટ", "અમદાવાદ"],
+                answer: "માંડવી",
+                explanation: "હિન્દી સિનેમાના સુપ્રસિદ્ધ સંગીતકાર બેલડી કલ્યાણજી-આનંદજી (કલ્યાણજી વીરજી શાહ અને આનંદજી વીરજી શાહ)નો જન્મ કચ્છના 'માંડવી' ખાતે થયો હતો."
+            },
+            {
+                id: 92,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 92",
+                q: "કયું જોડકું ખોટું છે? ((a) દુલા ભાયા કાગ – સુગમ સંગીત, (b) કાનજી ભુટા બારોટ- લોકવાર્તા, (c) વિઠ્ઠલદાસ બાપોદરા – હવેલી સંગીત, (d) પીંગળશી ગઢવી – લોકસાહિત્ય)",
+                options: ["દુલા ભાયા કાગ – સુગમ સંગીત", "કાનજી ભુટા બારોટ- લોકવાર્તા", "વિઠ્ઠલદાસ બાપોદરા – હવેલી સંગીત", "પીંગળશી ગઢવી – લોકસાહિત્ય"],
+                answer: "દુલા ભાયા કાગ – સુગમ સંગીત",
+                explanation: "ભક્તકવિ 'દુલા ભાયા કાગ' ('કાગવાણી'ના રચયિતા) લોકસાહિત્ય અને ચારણી સાહિત્યના મહાન કવિ હતા, સુગમ સંગીતના નહીં; તેથી પ્રથમ જોડકું ખોટું છે."
+            },
+            {
+                id: 93,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 93",
+                q: "કયું જોડકું ખોટું છે ? ((a) દર્શના ઝવેરી – મણિપુરી નૃત્ય, (b) કુમુદિની લાખિયા – કથક નૃત્ય, (c) ક્ષેમુ દિવેટીયા - ઓડિસી નૃત્ય, (d) ઈલાક્ષી ઠાકોર - ભરતનાટ્યમ)",
+                options: ["દર્શના ઝવેરી – મણિપુરી નૃત્ય", "કુમુદિની લાખિયા – કથક નૃત્ય", "ક્ષેમુ દિવેટીયા - ઓડિસી નૃત્ય", "ઈલાક્ષી ઠાકોર - ભરતનાટ્યમ"],
+                answer: "ક્ષેમુ દિવેટીયા - ઓડિસી નૃત્ય",
+                explanation: "'ક્ષેમુ દિવેટીયા' ગુજરાતના પ્રખ્યાત સુગમ સંગીતકાર અને સ્વરકાર હતા, ઓડિસી નૃત્યકાર નહીં; બાકીના ત્રણેય નૃત્યકારોના જોડકાં સાચાં છે."
+            },
+            {
+                id: 94,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 94",
+                q: "ભારતીય સંગીતમાં નોટેશન પદ્ધતિ લાવનાર પ્રથમ સંગીતકાર કોણ હતા?",
+                options: ["બૈજુ બાવરા", "તાનસેન", "આદિત્યરામ વ્યાસ", "પ્રો. મૌલાબક્ષ"],
+                answer: "પ્રો. મૌલાબક્ષ",
+                explanation: "વડોદરા રાજ્યના દરબારી સંગીતકાર અને સંગીત મહાવિદ્યાલયના સ્થાપક 'પ્રો. મૌલાબક્ષ' ભારતીય સંગીતમાં સ્વરલિપિ (નોટેશન પદ્ધતિ) લાવનાર પ્રથમ સંગીતકાર હતા."
+            },
+            {
+                id: 95,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 95",
+                q: "અમદાવાદમાં દર્પણ એકેડેમીની સ્થાપના કોણે કરી હતી?",
+                options: ["કુમુદિની લાખિયા", "મૃણાલિની સારાભાઈ", "ઈલાક્ષી ઠાકોર", "મલ્લિકા સારાભાઈ"],
+                answer: "મૃણાલિની સારાભાઈ",
+                explanation: "વિશ્વવિખ્યાત નૃત્યાંગના 'મૃણાલિની સારાભાઈ'એ ડૉ. વિક્રમ સારાભાઈના સહયોગથી ઈ.સ. 1949માં અમદાવાદ ખાતે 'દર્પણ એકેડેમી ઓફ પરફોર્મિંગ આર્ટ્સ'ની સ્થાપના કરી હતી."
+            },
+            {
+                id: 96,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 96",
+                q: "ગુજરાતમાં કયા સ્થળે શક્તિપીઠ આવેલું નથી?",
+                options: ["ચોટીલા", "અંબાજી", "પાવાગઢ", "બહુચરાજી"],
+                answer: "ચોટીલા",
+                explanation: "ગુજરાતમાં અંબાજી (આરાસુર), પાવાગઢ (મહાકાળી) અને બહુચરાજી એ ત્રણ પ્રસિદ્ધ શક્તિપીઠો આવેલા છે, જ્યારે 'ચોટીલા' ખાતે ચામુંડા માતાનું સ્થાનક છે (શક્તિપીઠ નથી)."
+            },
+            {
+                id: 97,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 97",
+                q: "સોનલ માનસિંગ કયા નૃત્ય સાથે જોડાયેલ છે?",
+                options: ["ભરતનાટ્યમ", "મણિપુરી", "કુચીપુડી", "ઓડિસી"],
+                answer: "ભરતનાટ્યમ",
+                explanation: "ગુજરાતી મૂળના વિખ્યાત શાસ્ત્રીય નૃત્યાંગના પદ્મવિભૂષણ સોનલ માનસિંગ 'ભરતનાટ્યમ' અને ઓડિસી નૃત્ય સાથે જોડાયેલા છે (આપેલ વિકલ્પો મુજબ ભરતનાટ્યમ)."
+            },
+            {
+                id: 98,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 98",
+                q: "કયું જોડકું ખોટું છે ? ((a) સુલેમાન પટેલ – પ્રાણીવિદ્, (b) નંદન મહેતા - સિતાર વાદક, (c) ધાર્મિકલાલ પંડ્યા - માણભટ્ટ, (d) નારાયણ સ્વામી – ભજનિક)",
+                options: ["સુલેમાન પટેલ – પ્રાણીવિદ્", "નંદન મહેતા - સિતાર વાદક", "ધાર્મિકલાલ પંડ્યા - માણભટ્ટ", "નારાયણ સ્વામી – ભજનિક"],
+                answer: "નંદન મહેતા - સિતાર વાદક",
+                explanation: "પંડિત 'નંદન મહેતા' વિશ્વવિખ્યાત 'તબલા વાદક' હતા (સિતાર વાદક નહીં); જ્યારે સુલેમાન પટેલ (પ્રાણીવિદ્), ધાર્મિકલાલ પંડ્યા (માણભટ્ટ) અને નારાયણ સ્વામી (ભજનિક) સાચાં જોડકાં છે."
+            },
+            {
+                id: 99,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 99",
+                q: "કયું જોડકું ખોટું છે ? ((a) ગીતા મંદિર – નૃસિંહદાસજી, (b) રાણકી વાવ - ઉદયમતી, (c) અડાલજની વાવ - રૂડાબાઈ, (d) મોઢેરા - ભીમદેવ પહેલો)",
+                options: ["ગીતા મંદિર – નૃસિંહદાસજી", "રાણકી વાવ - ઉદયમતી", "અડાલજની વાવ - રૂડાબાઈ", "મોઢેરા - ભીમદેવ પહેલો"],
+                answer: "ગીતા મંદિર – નૃસિંહદાસજી",
+                explanation: "અમદાવાદના 'ગીતા મંદિર'ની સ્થાપના સ્વામી વિદ્યાનંદજીએ કરી હતી (મહંત નૃસિંહદાસજી જગન્નાથ મંદિરના રથયાત્રાના પ્રણેતા હતા); તેથી પ્રથમ જોડકું ખોટું છે."
+            },
+            {
+                id: 100,
+                refLabel: "પ્રકરણ ૪ • પ્રશ્ન 100",
+                q: "કયું જોડકું ખોટું છે? ((a) સવાઈ ગુજરાતી - કાકાસાહેબ કાલેલકર, (b) રાષ્ટ્રીય શાયર – ઝવેરચંદ મેઘાણી, (c) ગુજરાતી ભાષાનો પરદેશી પ્રેમી - ફાર્બસ સાહેબ, (d) આખ્યાનનો પિતા - ભાલણ)",
+                options: ["સવાઈ ગુજરાતી - કાકાસાહેબ કાલેલકર", "રાષ્ટ્રીય શાયર – ઝવેરચંદ મેઘાણી", "ગુજરાતી ભાષાનો પરદેશી પ્રેમી - ફાર્બસ સાહેબ", "આખ્યાનનો પિતા - ભાલણ"],
+                answer: "ગુજરાતી ભાષાનો પરદેશી પ્રેમી - ફાર્બસ સાહેબ",
+                explanation: "'ગુજરાતી ભાષાનો પરદેશી પ્રેમી' બિરુદ ફાધર વાલેસ માટે વિશેષ પ્રચલિત છે (જ્યારે ફાર્બસ સાહેબ 'ગુજરાતી સાહિત્યના પ્રથમ વિદેશી ઉદ્ધારક' ગણાય છે); પુસ્તકની કી મુજબ વિકલ્પ (c) જવાબ દર્શાવાયો છે."
+            }
+        ];
+
+        // State management
+        let activeQuestions = [];
+        let userAnswers = {};
+        let currentFilter = 'all';
+        const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+
+        // Fisher-Yates (Knuth) Shuffle Algorithm
+        function shuffleArray(array) {
+            const arr = [...array];
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [arr[i], arr[j]] = [arr[j], arr[i]];
+            }
+            return arr;
+        }
+
+        // Per-test persistent storage key
+        const GK_STORAGE_KEY = 'gk_quiz_state_test_12';
+
+        function saveQuizState() {
+            try {
+                const optionsOrder = {};
+                activeQuestions.forEach(q => {
+                    optionsOrder[q.id] = q.shuffledOptions;
+                });
+                const payload = {
+                    order: activeQuestions.map(q => q.id),
+                    optionsOrder: optionsOrder,
+                    userAnswers: userAnswers,
+                    currentFilter: currentFilter,
+                    totalQuestions: activeQuestions.length
+                };
+                localStorage.setItem(GK_STORAGE_KEY, JSON.stringify(payload));
+                if (typeof window.gkUpdateNavProgress === 'function') {
+                    window.gkUpdateNavProgress();
+                }
+            } catch (e) {}
+        }
+
+        function loadQuizState() {
+            try {
+                const raw = localStorage.getItem(GK_STORAGE_KEY);
+                if (!raw) return false;
+                const saved = JSON.parse(raw);
+                if (!saved || !Array.isArray(saved.order) || saved.order.length !== RAW_QUESTIONS.length) return false;
+                if (!saved.optionsOrder || typeof saved.optionsOrder !== 'object') return false;
+
+                const byId = new Map(RAW_QUESTIONS.map(item => [item.id, item]));
+                const restored = [];
+                for (let idx = 0; idx < saved.order.length; idx++) {
+                    const qId = saved.order[idx];
+                    const item = byId.get(qId);
+                    const opts = saved.optionsOrder[qId];
+                    if (!item || !Array.isArray(opts) || opts.length !== item.options.length) return false;
+                    restored.push({
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: opts
+                    });
+                }
+
+                activeQuestions = restored;
+                userAnswers = (saved.userAnswers && typeof saved.userAnswers === 'object') ? saved.userAnswers : {};
+                const validFilters = ['all', 'unattempted', 'right', 'wrong'];
+                currentFilter = validFilters.includes(saved.currentFilter) ? saved.currentFilter : 'all';
+                return true;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        // Initialize or Restore Test State
+        function initQuiz() {
+            const restored = loadQuizState();
+            if (!restored) {
+                userAnswers = {};
+                currentFilter = 'all';
+
+                // Shuffle questions AND shuffle options within each question
+                const shuffledQs = shuffleArray(RAW_QUESTIONS);
+                activeQuestions = shuffledQs.map((item, idx) => {
+                    return {
+                        ...item,
+                        displayNum: idx + 1,
+                        shuffledOptions: shuffleArray(item.options)
+                    };
+                });
+                saveQuizState();
+            }
+
+            renderQuiz();
+
+            // Re-apply answered states if restored from localStorage
+            activeQuestions.forEach((qObj) => {
+                const ans = userAnswers[qObj.id];
+                if (ans && ans.selectedOption !== undefined) {
+                    const selectedIdx = qObj.shuffledOptions.indexOf(ans.selectedOption);
+                    if (selectedIdx !== -1) {
+                        applyAnsweredCardUI(qObj.id, selectedIdx);
+                    }
+                }
+            });
+
+            setFilter(currentFilter, false);
+            updateStatsAndFilters();
+            if (typeof window.gkUpdateNavProgress === 'function') {
+                window.gkUpdateNavProgress();
+            }
+        }
+
+        function resetAndShuffleTest() {
+            try {
+                localStorage.removeItem(GK_STORAGE_KEY);
+            } catch (e) {}
+            initQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Render all 100 questions efficiently in one DocumentFragment
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+            const fragment = document.createDocumentFragment();
+
+            activeQuestions.forEach((qObj) => {
+                const card = document.createElement('article');
+                card.id = `q-card-${qObj.id}`;
+                card.className = 'question-card bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 transition-all';
+                card.dataset.status = 'unattempted';
+
+                const headerHtml = `
+                    <div class="flex items-start justify-between gap-3 mb-3.5">
+                        <div class="flex items-start gap-3">
+                            <span class="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-xl bg-indigo-50 text-indigo-700 font-bold text-sm border border-indigo-100">
+                                ${qObj.displayNum}
+                            </span>
+                            <h3 class="text-base sm:text-lg font-semibold text-slate-900 leading-snug pt-0.5">
+                                ${escapeHtml(qObj.q)}
+                            </h3>
+                        </div>
+                        <span class="shrink-0 text-[11px] font-medium text-slate-500 bg-slate-50 px-2.5 py-0.5 rounded-md border border-slate-200/70" title="મૂળ પ્રશ્ન ક્રમાંક">
+                            ${escapeHtml(qObj.refLabel)}
+                        </span>
+                    </div>
+                `;
+
+                let optionsHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4" id="options-wrap-${qObj.id}">`;
+                qObj.shuffledOptions.forEach((optText, optIdx) => {
+                    const label = OPTION_LABELS[optIdx];
+                    optionsHtml += `
+                        <button type="button"
+                            data-qid="${qObj.id}"
+                            data-opt-idx="${optIdx}"
+                            class="option-btn w-full text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50/60 hover:bg-indigo-50/60 hover:border-indigo-300 flex items-start gap-3 cursor-pointer group">
+                            <span class="opt-badge shrink-0 w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-700 group-hover:border-indigo-300 group-hover:text-indigo-700 font-bold text-xs flex items-center justify-center transition">
+                                ${label}
+                            </span>
+                            <span class="opt-text text-sm sm:text-[15px] font-medium text-slate-800 leading-snug pt-0.5">
+                                ${escapeHtml(optText)}
+                            </span>
+                        </button>
+                    `;
+                });
+                optionsHtml += `</div>`;
+
+                const expHtml = `
+                    <div id="exp-box-${qObj.id}" class="hidden mt-4 p-4 rounded-xl border text-sm leading-relaxed fade-in">
+                        <div class="flex items-center gap-2 font-bold mb-1" id="exp-status-${qObj.id}"></div>
+                        <p class="text-slate-700"><span class="font-semibold text-slate-900">સમજૂતી:</span> ${escapeHtml(qObj.explanation)}</p>
+                    </div>
+                `;
+
+                card.innerHTML = headerHtml + optionsHtml + expHtml;
+                fragment.appendChild(card);
+            });
+
+            container.appendChild(fragment);
+            applyFilterVisibility();
+        }
+
+        // Event delegation for ultra-fast click handling
+        document.getElementById('quiz-container').addEventListener('click', function(e) {
+            const btn = e.target.closest('.option-btn');
+            if (!btn || btn.disabled) return;
+
+            const qId = parseInt(btn.dataset.qid, 10);
+            const optIdx = parseInt(btn.dataset.optIdx, 10);
+            handleOptionSelect(qId, optIdx);
+        });
+
+        function applyAnsweredCardUI(qId, selectedOptIdx) {
+            const qObj = activeQuestions.find(item => item.id === qId);
+            const ans = userAnswers[qId];
+            if (!qObj || !ans) return;
+            const isCorrect = !!ans.isCorrect;
+
+            // Update card status
+            const card = document.getElementById(`q-card-${qId}`);
+            card.dataset.status = isCorrect ? 'right' : 'wrong';
+            card.classList.remove('border-slate-200/90');
+            card.classList.add(isCorrect ? 'border-emerald-300' : 'border-rose-300');
+
+            // Style all 4 option buttons and disable them
+            const optionsWrap = document.getElementById(`options-wrap-${qId}`);
+            const buttons = optionsWrap.querySelectorAll('.option-btn');
+
+            buttons.forEach((button, idx) => {
+                button.disabled = true;
+                button.classList.remove('hover:bg-indigo-50/60', 'hover:border-indigo-300', 'cursor-pointer', 'bg-slate-50/60', 'border-slate-200');
+                button.classList.add('cursor-default');
+
+                const optText = qObj.shuffledOptions[idx];
+                const badge = button.querySelector('.opt-badge');
+                const textEl = button.querySelector('.opt-text');
+
+                if (optText === qObj.answer) {
+                    // Highlight correct option in green
+                    button.classList.add('bg-emerald-50', 'border-emerald-500', 'ring-1', 'ring-emerald-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-emerald-600', 'border-emerald-600', 'text-white');
+                    textEl.classList.add('text-emerald-950', 'font-semibold');
+                } else if (idx === selectedOptIdx && !isCorrect) {
+                    // Highlight wrong selected option in red
+                    button.classList.add('bg-rose-50', 'border-rose-500', 'ring-1', 'ring-rose-500');
+                    badge.classList.remove('bg-white', 'border-slate-200', 'text-slate-700');
+                    badge.classList.add('bg-rose-600', 'border-rose-600', 'text-white');
+                    textEl.classList.add('text-rose-950', 'font-semibold');
+                } else {
+                    // Dim unselected non-correct options
+                    button.classList.add('bg-slate-50/40', 'border-slate-200/70', 'opacity-60');
+                }
+            });
+
+            // Reveal explanation box immediately
+            const expBox = document.getElementById(`exp-box-${qId}`);
+            const expStatus = document.getElementById(`exp-status-${qId}`);
+            expBox.classList.remove('hidden');
+
+            if (isCorrect) {
+                expBox.classList.add('bg-emerald-50/80', 'border-emerald-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-emerald-700';
+                expStatus.innerHTML = `<span>✅ સાચો જવાબ!</span>`;
+            } else {
+                expBox.classList.add('bg-rose-50/80', 'border-rose-200');
+                expStatus.className = 'flex items-center gap-1.5 font-bold mb-1 text-rose-700';
+                expStatus.innerHTML = `<span>❌ ખોટો જવાબ! સાચો જવાબ: <span class="underline">${escapeHtml(qObj.answer)}</span></span>`;
+            }
+        }
+
+        function handleOptionSelect(qId, selectedOptIdx) {
+            // Prevent re-answering
+            if (userAnswers[qId]) return;
+
+            const qObj = activeQuestions.find(item => item.id === qId);
+            if (!qObj) return;
+
+            const selectedText = qObj.shuffledOptions[selectedOptIdx];
+            const isCorrect = (selectedText === qObj.answer);
+
+            userAnswers[qId] = {
+                selectedOption: selectedText,
+                isCorrect: isCorrect
+            };
+
+            applyAnsweredCardUI(qId, selectedOptIdx);
+            updateStatsAndFilters();
+            saveQuizState();
+        }
+
+        function updateStatsAndFilters() {
+            const total = activeQuestions.length;
+            let right = 0;
+            let wrong = 0;
+
+            Object.values(userAnswers).forEach(ans => {
+                if (ans.isCorrect) right++;
+                else wrong++;
+            });
+
+            const attempted = right + wrong;
+            const unattempted = total - attempted;
+            const percent = total > 0 ? Math.round((right / total) * 100) : 0;
+
+            document.getElementById('stat-total').textContent = total;
+            document.getElementById('stat-attempted').textContent = attempted;
+            document.getElementById('stat-right').textContent = right;
+            document.getElementById('stat-wrong').textContent = wrong;
+
+            document.getElementById('filter-all').textContent = `બધા (${total})`;
+            document.getElementById('filter-unattempted').textContent = `બાકી (${unattempted})`;
+            document.getElementById('filter-right').textContent = `સાચા (${right})`;
+            document.getElementById('filter-wrong').textContent = `ખોટા (${wrong})`;
+
+            document.getElementById('progress-bar').style.width = `${(attempted / total) * 100}%`;
+
+            document.getElementById('res-right').textContent = right;
+            document.getElementById('res-wrong').textContent = wrong;
+            document.getElementById('res-unattempted').textContent = unattempted;
+            document.getElementById('res-percent').textContent = `${percent}%`;
+        }
+
+        function setFilter(filterType, shouldSave = true) {
+            currentFilter = filterType;
+
+            // Update active button styling
+            const filterIds = ['all', 'unattempted', 'right', 'wrong'];
+            filterIds.forEach(type => {
+                const btn = document.getElementById(`filter-${type}`);
+                if (type === filterType) {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition cursor-pointer whitespace-nowrap';
+                } else {
+                    btn.className = 'filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition cursor-pointer whitespace-nowrap';
+                }
+            });
+
+            applyFilterVisibility();
+            if (shouldSave) {
+                saveQuizState();
+            }
+        }
+
+        function applyFilterVisibility() {
+            const cards = document.querySelectorAll('.question-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const status = card.dataset.status;
+                if (currentFilter === 'all' || status === currentFilter) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            const emptyMsg = document.getElementById('empty-filter-msg');
+            if (visibleCount === 0) {
+                emptyMsg.classList.remove('hidden');
+            } else {
+                emptyMsg.classList.add('hidden');
+            }
+        }
+
+        function scrollToResult() {
+            document.getElementById('result-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function reviewFiltered(type) {
+            setFilter(type);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return str
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        window.addEventListener('DOMContentLoaded', initQuiz);
+    </script>
+    <script id="gk-nav-script">
+        (() => {
+            const CURRENT_TEST = 12;
+            const GU_DIGITS = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
+            const toGu = (n) => String(n).replace(/\d/g, d => GU_DIGITS[d]);
+
+            const navBar = document.getElementById('gk-nav-bar');
+            const strip = document.getElementById('gk-nav-strip');
+            const drawer = document.getElementById('gk-nav-drawer');
+            const drawerBtn = document.getElementById('gk-nav-drawer-btn');
+            const drawerClose = document.getElementById('gk-nav-drawer-close');
+            const drawerArrow = document.getElementById('gk-nav-drawer-arrow');
+
+            function centerActivePill() {
+                if (!strip) return;
+                const active = strip.querySelector('[data-active="true"]');
+                if (!active) return;
+                const targetLeft = active.offsetLeft - (strip.clientWidth / 2) + (active.clientWidth / 2);
+                strip.scrollLeft = Math.max(0, targetLeft);
+            }
+
+            function setDrawerOpen(open) {
+                if (!drawer || !drawerBtn) return;
+                drawer.classList.toggle('hidden', !open);
+                drawerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                if (drawerArrow) drawerArrow.textContent = open ? '▴' : '▾';
+                if (open) updateNavProgress();
+            }
+
+            function updateNavProgress() {
+                for (let i = 1; i <= 27; i++) {
+                    let answered = 0;
+                    let total = 0;
+                    try {
+                        const raw = localStorage.getItem('gk_quiz_state_test_' + i);
+                        if (raw) {
+                            const data = JSON.parse(raw);
+                            if (data && data.userAnswers) {
+                                answered = Object.keys(data.userAnswers).length;
+                            }
+                            if (data && typeof data.totalQuestions === 'number') {
+                                total = data.totalQuestions;
+                            }
+                        }
+                    } catch (e) {}
+
+                    const pillDot = document.querySelector(`[data-pill-dot="${i}"]`);
+                    if (pillDot) {
+                        pillDot.classList.toggle('hidden', answered === 0);
+                    }
+
+                    const card = document.querySelector(`[data-drawer-test="${i}"]`);
+                    const statusEl = document.querySelector(`[data-drawer-status="${i}"]`);
+                    if (!card || !statusEl) continue;
+
+                    if (i === CURRENT_TEST) {
+                        statusEl.textContent = answered > 0 && total > 0
+                            ? `સક્રિય • ${toGu(answered)}/${toGu(total)}`
+                            : 'સક્રિય';
+                        continue;
+                    }
+
+                    card.classList.remove(
+                        'bg-slate-50', 'text-slate-700', 'border-slate-200/80',
+                        'bg-amber-50', 'text-amber-900', 'border-amber-200',
+                        'bg-emerald-50', 'text-emerald-900', 'border-emerald-200'
+                    );
+                    statusEl.classList.remove('text-slate-400', 'text-amber-700', 'text-emerald-700');
+
+                    if (answered > 0 && total > 0 && answered >= total) {
+                        card.classList.add('bg-emerald-50', 'text-emerald-900', 'border-emerald-200');
+                        statusEl.classList.add('text-emerald-700');
+                        statusEl.textContent = `✓ ${toGu(answered)}/${toGu(total)}`;
+                    } else if (answered > 0 && total > 0) {
+                        card.classList.add('bg-amber-50', 'text-amber-900', 'border-amber-200');
+                        statusEl.classList.add('text-amber-700');
+                        statusEl.textContent = `${toGu(answered)}/${toGu(total)}`;
+                    } else {
+                        card.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200/80');
+                        statusEl.classList.add('text-slate-400');
+                        statusEl.textContent = 'બાકી';
+                    }
+                }
+            }
+
+            window.gkUpdateNavProgress = updateNavProgress;
+
+            if (drawerBtn) {
+                drawerBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isHidden = drawer && drawer.classList.contains('hidden');
+                    setDrawerOpen(isHidden);
+                });
+            }
+
+            if (drawerClose) {
+                drawerClose.addEventListener('click', () => setDrawerOpen(false));
+            }
+
+            document.addEventListener('click', (e) => {
+                if (drawer && !drawer.classList.contains('hidden') && navBar && !navBar.contains(e.target)) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && drawer && !drawer.classList.contains('hidden')) {
+                    setDrawerOpen(false);
+                }
+            });
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    centerActivePill();
+                    updateNavProgress();
+                });
+            } else {
+                centerActivePill();
+                updateNavProgress();
+            }
+        })();
+    </script>
+</body>
+</html>
